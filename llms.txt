@@ -11,7 +11,8 @@
 - [RSS 订阅](https://www.mmfei.com/index.xml): 站点 RSS Feed
 - [JSON Feed](https://www.mmfei.com/index.json): 结构化订阅
 
-## 文章索引（共 91 篇）
+## 文章索引（共 92 篇）
+- [PDF 添加页码免费在线：用 iLovePDF 给文档加上页码（实测）](https://www.mmfei.com/2026/11/pdf%E6%B7%BB%E5%8A%A0%E9%A1%B5%E7%A0%81%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFilovepdf/) — 2026-11-29 · 分类: 办公效率 · 标签: PDF添加页码, iLovePDF, 免费工具, 在线工具
 - [PDF 转 Excel 免费在线：用 iLovePDF 把 PDF 表格转成可再编辑的 Excel（实测）](https://www.mmfei.com/2026/11/pdf%E8%BD%ACexcel%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFilovepdf/) — 2026-11-29 · 分类: 办公效率 · 标签: PDF转Excel, iLovePDF, 免费工具, 在线工具
 - [PPT 转 PDF 免费在线：用 iLovePDF 把演示文稿转成可分发的 PDF（实测）](https://www.mmfei.com/2026/11/ppt%E8%BD%ACpdf%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFilovepdf/) — 2026-11-29 · 分类: 办公效率 · 标签: PPT转PDF, iLovePDF, 免费工具, 在线工具
 - [AI 消除图片多余物体免费在线：用 Cleanup.pictures 涂一涂去掉杂物（实测）](https://www.mmfei.com/2026/11/ai%E6%B6%88%E9%99%A4%E5%9B%BE%E7%89%87%E5%A4%9A%E4%BD%99%E7%89%A9%E4%BD%93cleanuppictures/) — 2026-11-28 · 分类: AI实践 · 标签: AI消除, Cleanup.pictures, 免费工具, 在线工具, AI实践
