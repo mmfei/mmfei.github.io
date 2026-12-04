@@ -4,7 +4,14 @@
         <link>https://www.mmfei.com/posts/</link>
         <description>所有文章 | 木木飞</description>
         <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
-            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Fri, 04 Dec 2026 10:07:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/posts/" rel="self" type="application/rss+xml" /><item>
+            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Fri, 04 Dec 2026 10:21:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/posts/" rel="self" type="application/rss+xml" /><item>
+    <title>网页版音频转文字：用浏览器把短录音转成可核对的文字（实测）</title>
+    <link>https://www.mmfei.com/2026/12/%E7%BD%91%E9%A1%B5%E7%89%88%E9%9F%B3%E9%A2%91%E8%BD%AC%E6%96%87%E5%AD%97whisper/</link>
+    <pubDate>Fri, 04 Dec 2026 10:21:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/%E7%BD%91%E9%A1%B5%E7%89%88%E9%9F%B3%E9%A2%91%E8%BD%AC%E6%96%87%E5%AD%97whisper/</guid>
+    <description><![CDATA[想在浏览器里把一段很短的录音转成可核对的文字，可以用网页演示来做。这篇按本机实测，走通 Hugging Face 上 hf-audio 的 Whisper Large V3 Space：不用注册，不用付费，上传一]]></description>
+</item><item>
     <title>在线旋转照片：用网页工具把方向不对的图片转正（实测）</title>
     <link>https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E6%97%8B%E8%BD%AC%E7%85%A7%E7%89%87iloveimg/</link>
     <pubDate>Fri, 04 Dec 2026 10:07:00 &#43;0700</pubDate>
@@ -67,12 +74,5 @@
     <author>作者</author>
     <guid>https://www.mmfei.com/2026/11/pdf%E6%B7%BB%E5%8A%A0%E9%A1%B5%E7%A0%81%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFilovepdf/</guid>
     <description><![CDATA[打印或转发一份多页 PDF 时，如果文件本身没有页码，对页、装订都会不太方便。很多人会先在网页上给这份文件加上页码，再保存下来。这篇按本机实测，走通]]></description>
-</item><item>
-    <title>PDF 转 Excel 免费在线：用 iLovePDF 把 PDF 表格转成可再编辑的 Excel（实测）</title>
-    <link>https://www.mmfei.com/2026/11/pdf%E8%BD%ACexcel%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFilovepdf/</link>
-    <pubDate>Sun, 29 Nov 2026 09:39:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/11/pdf%E8%BD%ACexcel%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFilovepdf/</guid>
-    <description><![CDATA[把一份带表格的 PDF 发给别人，对方常常没法直接改里面的数字。很多人会先把 PDF 转成 Excel，再自己改数量或合计。这篇按本机实测，走通 iLovePDF 的网页版：不]]></description>
 </item></channel>
 </rss>

@@ -4,7 +4,49 @@
         <link>https://www.mmfei.com/tags/</link>
         <description>Tags - 标签 - 木木飞</description>
         <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
-            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Fri, 04 Dec 2026 10:07:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/tags/" rel="self" type="application/rss+xml" /><item>
+            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Fri, 04 Dec 2026 10:21:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/tags/" rel="self" type="application/rss+xml" /><item>
+    <title>AI实践</title>
+    <link>https://www.mmfei.com/tags/ai%E5%AE%9E%E8%B7%B5/</link>
+    <pubDate>Fri, 04 Dec 2026 10:21:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/tags/ai%E5%AE%9E%E8%B7%B5/</guid>
+    <description><![CDATA[]]></description>
+</item><item>
+    <title>Hugging Face</title>
+    <link>https://www.mmfei.com/tags/hugging-face/</link>
+    <pubDate>Fri, 04 Dec 2026 10:21:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/tags/hugging-face/</guid>
+    <description><![CDATA[]]></description>
+</item><item>
+    <title>Whisper</title>
+    <link>https://www.mmfei.com/tags/whisper/</link>
+    <pubDate>Fri, 04 Dec 2026 10:21:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/tags/whisper/</guid>
+    <description><![CDATA[]]></description>
+</item><item>
+    <title>录音转文字</title>
+    <link>https://www.mmfei.com/tags/%E5%BD%95%E9%9F%B3%E8%BD%AC%E6%96%87%E5%AD%97/</link>
+    <pubDate>Fri, 04 Dec 2026 10:21:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/tags/%E5%BD%95%E9%9F%B3%E8%BD%AC%E6%96%87%E5%AD%97/</guid>
+    <description><![CDATA[]]></description>
+</item><item>
+    <title>语音转文字</title>
+    <link>https://www.mmfei.com/tags/%E8%AF%AD%E9%9F%B3%E8%BD%AC%E6%96%87%E5%AD%97/</link>
+    <pubDate>Fri, 04 Dec 2026 10:21:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/tags/%E8%AF%AD%E9%9F%B3%E8%BD%AC%E6%96%87%E5%AD%97/</guid>
+    <description><![CDATA[]]></description>
+</item><item>
+    <title>音频转文字</title>
+    <link>https://www.mmfei.com/tags/%E9%9F%B3%E9%A2%91%E8%BD%AC%E6%96%87%E5%AD%97/</link>
+    <pubDate>Fri, 04 Dec 2026 10:21:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/tags/%E9%9F%B3%E9%A2%91%E8%BD%AC%E6%96%87%E5%AD%97/</guid>
+    <description><![CDATA[]]></description>
+</item><item>
     <title>iLoveIMG</title>
     <link>https://www.mmfei.com/tags/iloveimg/</link>
     <pubDate>Fri, 04 Dec 2026 10:07:00 &#43;0700</pubDate>
@@ -31,48 +73,6 @@
     <pubDate>Fri, 04 Dec 2026 10:07:00 &#43;0700</pubDate>
     <author>作者</author>
     <guid>https://www.mmfei.com/tags/%E5%9C%A8%E7%BA%BF%E5%B7%A5%E5%85%B7/</guid>
-    <description><![CDATA[]]></description>
-</item><item>
-    <title>在线旋转照片</title>
-    <link>https://www.mmfei.com/tags/%E5%9C%A8%E7%BA%BF%E6%97%8B%E8%BD%AC%E7%85%A7%E7%89%87/</link>
-    <pubDate>Fri, 04 Dec 2026 10:07:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/tags/%E5%9C%A8%E7%BA%BF%E6%97%8B%E8%BD%AC%E7%85%A7%E7%89%87/</guid>
-    <description><![CDATA[]]></description>
-</item><item>
-    <title>CloudConvert</title>
-    <link>https://www.mmfei.com/tags/cloudconvert/</link>
-    <pubDate>Fri, 04 Dec 2026 09:56:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/tags/cloudconvert/</guid>
-    <description><![CDATA[]]></description>
-</item><item>
-    <title>Convertio</title>
-    <link>https://www.mmfei.com/tags/convertio/</link>
-    <pubDate>Fri, 04 Dec 2026 09:56:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/tags/convertio/</guid>
-    <description><![CDATA[]]></description>
-</item><item>
-    <title>Ezgif</title>
-    <link>https://www.mmfei.com/tags/ezgif/</link>
-    <pubDate>Fri, 04 Dec 2026 09:56:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/tags/ezgif/</guid>
-    <description><![CDATA[]]></description>
-</item><item>
-    <title>视频转GIF</title>
-    <link>https://www.mmfei.com/tags/%E8%A7%86%E9%A2%91%E8%BD%ACgif/</link>
-    <pubDate>Fri, 04 Dec 2026 09:56:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/tags/%E8%A7%86%E9%A2%91%E8%BD%ACgif/</guid>
-    <description><![CDATA[]]></description>
-</item><item>
-    <title>iLovePDF</title>
-    <link>https://www.mmfei.com/tags/ilovepdf/</link>
-    <pubDate>Fri, 04 Dec 2026 09:36:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/tags/ilovepdf/</guid>
     <description><![CDATA[]]></description>
 </item></channel>
 </rss>

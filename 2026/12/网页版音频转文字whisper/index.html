@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="robots" content="noodp" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1">
+        <title>网页版音频转文字：用浏览器把短录音转成可核对的文字（实测） - 木木飞</title><meta name="Description" content="想在浏览器里把一段短录音转成可核对的文字时，可以把音频上传到网页演示里处理。本文按 2026 年 12 月 4 日实测，写出免登录在 Hugging Face 的 Whisper Large V3 Space 上传一份约 16.5 秒的自备音频、并对照事先写好的原稿的步骤。两个页面都出字了，但都把原稿里的「产品周会」写成了「餐品周会」，标点也和原稿不完全一样。这次页面上没有语言下拉，也没有时间轴或 SRT 下载。本文写的是网页上传出文字，不是在电脑上安装模型、写命令，也不是生成字幕文件。"><meta property="og:title" content="网页版音频转文字：用浏览器把短录音转成可核对的文字（实测）" />
+<meta property="og:description" content="想在浏览器里把一段短录音转成可核对的文字时，可以把音频上传到网页演示里处理。本文按 2026 年 12 月 4 日实测，写出免登录在 Hugging Face 的 Whisper Large V3 Space 上传一份约 16.5 秒的自备音频、并对照事先写好的原稿的步骤。两个页面都出字了，但都把原稿里的「产品周会」写成了「餐品周会」，标点也和原稿不完全一样。这次页面上没有语言下拉，也没有时间轴或 SRT 下载。本文写的是网页上传出文字，不是在电脑上安装模型、写命令，也不是生成字幕文件。" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.mmfei.com/2026/12/%E7%BD%91%E9%A1%B5%E7%89%88%E9%9F%B3%E9%A2%91%E8%BD%AC%E6%96%87%E5%AD%97whisper/" /><meta property="og:image" content="https://www.mmfei.com/images/avatar.jpg"/><meta property="article:section" content="posts" />
+<meta property="article:published_time" content="2026-12-04T10:21:00&#43;07:00" />
+<meta property="article:modified_time" content="2026-12-04T10:21:00&#43;07:00" />
+
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="https://www.mmfei.com/images/avatar.jpg"/>
+
+<meta name="twitter:title" content="网页版音频转文字：用浏览器把短录音转成可核对的文字（实测）"/>
+<meta name="twitter:description" content="想在浏览器里把一段短录音转成可核对的文字时，可以把音频上传到网页演示里处理。本文按 2026 年 12 月 4 日实测，写出免登录在 Hugging Face 的 Whisper Large V3 Space 上传一份约 16.5 秒的自备音频、并对照事先写好的原稿的步骤。两个页面都出字了，但都把原稿里的「产品周会」写成了「餐品周会」，标点也和原稿不完全一样。这次页面上没有语言下拉，也没有时间轴或 SRT 下载。本文写的是网页上传出文字，不是在电脑上安装模型、写命令，也不是生成字幕文件。"/>
+<meta name="application-name" content="木木飞">
+<meta name="apple-mobile-web-app-title" content="木木飞"><meta name="theme-color" content="#ffffff"><meta name="msapplication-TileColor" content="#da532c"><link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5"><link rel="manifest" href="/site.webmanifest"><link rel="canonical" href="https://www.mmfei.com/2026/12/%E7%BD%91%E9%A1%B5%E7%89%88%E9%9F%B3%E9%A2%91%E8%BD%AC%E6%96%87%E5%AD%97whisper/" /><link rel="prev" href="https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E6%97%8B%E8%BD%AC%E7%85%A7%E7%89%87iloveimg/" /><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/normalize.css@8.0.1/normalize.min.css"><link rel="stylesheet" href="/css/style.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.13.0/css/all.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/animate.css@3.7.2/animate.min.css"><script type="application/ld+json">
+    {
+        "@context": "http://schema.org",
+        "@type": "BlogPosting",
+        "headline": "网页版音频转文字：用浏览器把短录音转成可核对的文字（实测）",
+        "inLanguage": "zh-CN",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https:\/\/www.mmfei.com\/2026\/12\/%E7%BD%91%E9%A1%B5%E7%89%88%E9%9F%B3%E9%A2%91%E8%BD%AC%E6%96%87%E5%AD%97whisper\/"
+        },"image": ["https:\/\/www.mmfei.com\/images\/Apple-Devices-Preview.png"],"genre": "posts","keywords": "音频转文字, 语音转文字, 录音转文字, Whisper, Hugging Face, AI实践","wordcount":  3879 ,
+        "url": "https:\/\/www.mmfei.com\/2026\/12\/%E7%BD%91%E9%A1%B5%E7%89%88%E9%9F%B3%E9%A2%91%E8%BD%AC%E6%96%87%E5%AD%97whisper\/","datePublished": "2026-12-04T10:21:00+07:00","dateModified": "2026-12-04T10:21:00+07:00","publisher": {
+            "@type": "Organization",
+            "name": "mmfei","logo": "https:\/\/www.mmfei.com\/images\/avatar.jpg"},"author": {
+                "@type": "Person",
+                "name": "mmfei"
+            },"description": "想在浏览器里把一段短录音转成可核对的文字时，可以把音频上传到网页演示里处理。本文按 2026 年 12 月 4 日实测，写出免登录在 Hugging Face 的 Whisper Large V3 Space 上传一份约 16.5 秒的自备音频、并对照事先写好的原稿的步骤。两个页面都出字了，但都把原稿里的「产品周会」写成了「餐品周会」，标点也和原稿不完全一样。这次页面上没有语言下拉，也没有时间轴或 SRT 下载。本文写的是网页上传出文字，不是在电脑上安装模型、写命令，也不是生成字幕文件。"
+    }
+    </script></head>
+    <body header-desktop="fixed" header-mobile="auto"><script type="text/javascript">(window.localStorage && localStorage.getItem('theme') ? localStorage.getItem('theme') === 'dark' : ('light' === 'auto' ? window.matchMedia('(prefers-color-scheme: dark)').matches : 'light' === 'dark')) && document.body.setAttribute('theme', 'dark');</script>
+
+        <div id="mask"></div><div class="wrapper"><header class="desktop" id="header-desktop">
+    <div class="header-wrapper">
+        <div class="header-title">
+            <a href="/" title="木木飞"><img
+        class="lazyload logo"
+        src="/svg/loading.min.svg"
+        data-src="/images/avatar.jpg"
+        data-srcset="/images/avatar.jpg, /images/avatar.jpg 1.5x, /images/avatar.jpg 2x"
+        data-sizes="auto"
+        alt="/images/avatar.jpg"
+        title="/images/avatar.jpg" /><span class="header-title-pre"><i class='far fa-kiss-wink-heart fa-fw'></i></span>木木飞</a>
+        </div>
+        <div class="menu">
+            <div class="menu-inner"><a class="menu-item" href="/posts/">所有文章</a><a class="menu-item" href="/tags/">标签</a><a class="menu-item" href="/categories/">分类</a><a class="menu-item" href="/friend/">友链</a><a class="menu-item" href="/about/">关于</a><a class="menu-item" href="/topics/video-processing/">专题</a><div class="menu-item menu-has-sub">
+        <a class="menu-parent-link" href="/tools/" title="工具总览">工具</a>
+        <button type="button" class="menu-sub-toggle" aria-expanded="false" aria-controls="menu-sub-tools-desktop" aria-label="展开工具">
+            <i class="fas fa-chevron-down fa-fw" aria-hidden="true"></i>
+        </button>
+        <div class="menu-sub" id="menu-sub-tools-desktop"><a href="/tools/fonts/" title="用同一段文字比较已核实字体">字体对比</a><a href="/free-resources/" title="域名、服务器、GPU 与设计稿官方入口">免费资源</a></div>
+    </div><span class="menu-item delimiter"></span><a href="javascript:void(0);" class="menu-item search" id="pagefind-trigger-desktop" title="搜索">
+                    <i class="fas fa-search fa-fw"></i>
+                </a>
+                <a href="javascript:void(0);" class="menu-item theme-switch" title="切换主题">
+                    <i class="fas fa-adjust fa-fw"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</header><header class="mobile" id="header-mobile">
+    <div class="header-container">
+        <div class="header-wrapper">
+            <div class="header-title">
+                <a href="/" title="木木飞"><img
+        class="lazyload logo"
+        src="/svg/loading.min.svg"
+        data-src="/images/avatar.jpg"
+        data-srcset="/images/avatar.jpg, /images/avatar.jpg 1.5x, /images/avatar.jpg 2x"
+        data-sizes="auto"
+        alt="/images/avatar.jpg"
+        title="/images/avatar.jpg" /><span class="header-title-pre"><i class='far fa-kiss-wink-heart fa-fw'></i></span>木木飞</a>
+            </div>
+            <div class="menu-toggle" id="menu-toggle-mobile">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="menu" id="menu-mobile">
+                <a href="javascript:void(0);" class="menu-item" id="pagefind-trigger-mobile" title="搜索">
+                    <i class="fas fa-search fa-fw"></i>
+                </a><a class="menu-item" href="/posts/">所有文章</a><a class="menu-item" href="/tags/">标签</a><a class="menu-item" href="/categories/">分类</a><a class="menu-item" href="/friend/">友链</a><a class="menu-item" href="/about/">关于</a><a class="menu-item" href="/topics/video-processing/">专题</a><div class="menu-item menu-has-sub">
+        <a class="menu-parent-link" href="/tools/" title="工具总览">工具</a>
+        <button type="button" class="menu-sub-toggle" aria-expanded="false" aria-controls="menu-sub-tools-mobile" aria-label="展开工具">
+            <i class="fas fa-chevron-down fa-fw" aria-hidden="true"></i>
+        </button>
+        <div class="menu-sub" id="menu-sub-tools-mobile"><a href="/tools/fonts/" title="用同一段文字比较已核实字体">字体对比</a><a href="/free-resources/" title="域名、服务器、GPU 与设计稿官方入口">免费资源</a></div>
+    </div><a href="javascript:void(0);" class="menu-item theme-switch" title="切换主题">
+                <i class="fas fa-adjust fa-fw"></i>
+            </a></div>
+    </div>
+</header>
+<style>
+#header-desktop .header-wrapper .menu { overflow: visible; }
+#header-desktop .menu-has-sub { position: relative; display: inline-block; }
+#header-desktop .menu-parent-link,
+#header-mobile .menu-parent-link { color: inherit; text-decoration: none; }
+#header-desktop .menu-has-sub.active .menu-parent-link { font-weight: 900; }
+#header-desktop .menu-sub-toggle {
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    line-height: 1;
+    padding: 0 2px;
+    cursor: pointer;
+}
+#header-desktop .menu-sub {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    min-width: 8.5rem;
+    margin: 0;
+    padding: 6px 0;
+    text-align: left;
+    background: #f8f8f8;
+    border: 1px solid #f0f0f0;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, .12);
+    z-index: 220;
+}
+#header-desktop .menu-has-sub:hover > .menu-sub,
+#header-desktop .menu-has-sub:focus-within > .menu-sub,
+#header-desktop .menu-has-sub.is-open > .menu-sub { display: block; }
+#header-desktop .menu-sub a { display: block; padding: 6px 14px; white-space: nowrap; color: inherit; text-decoration: none; }
+body[theme=dark] #header-desktop .menu-sub { background: #252627; border-color: #363636; }
+#header-mobile .menu-has-sub,
+#header-mobile .menu-parent-link,
+#header-mobile .menu-sub,
+#header-mobile .menu-sub a { display: block; }
+#header-mobile .menu-parent-link,
+#header-mobile .menu-sub a { line-height: 2.5rem; }
+#header-mobile .menu-sub-toggle { display: none; }
+</style>
+<script>
+(function () {
+    var buttons = document.querySelectorAll(".menu-sub-toggle");
+    Array.prototype.forEach.call(buttons, function (button) {
+        button.addEventListener("click", function () {
+            var item = button.parentNode;
+            var open = item.classList.toggle("is-open");
+            button.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+    });
+    document.addEventListener("keydown", function (event) {
+        if (event.key !== "Escape") return;
+        Array.prototype.forEach.call(buttons, function (button) {
+            button.parentNode.classList.remove("is-open");
+            button.setAttribute("aria-expanded", "false");
+        });
+    });
+})();
+</script>
+<main class="main">
+                <div class="container"><div class="sk-page sk-article"><div class="toc" id="toc-auto">
+                <h2 class="toc-title">目录</h2>
+                <div class="toc-content" id="toc-content-auto"></div>
+            </div><article class="page single sk-single">
+            <header class="sk-single-head"><p class="sk-single-kicker"><a href="/categories/ai/">ai</a></p><h1 class="single-title sk-single-title">网页版音频转文字：用浏览器把短录音转成可核对的文字（实测）</h1><div class="post-meta sk-single-meta">
+                    <div class="post-meta-line"><span class="post-author"><a href="https://www.mmfei.com/" title="Author" target="_blank" rel="noopener noreffer author" class="author"><i class="fas fa-user-circle fa-fw"></i>mmfei</a></span>
+                    </div>
+                    <div class="post-meta-line sk-single-meta-line"><i class="far fa-calendar-alt fa-fw"></i>&nbsp;<time datetime="2026-12-04">2026-12-04</time>&nbsp;<i class="fas fa-pencil-alt fa-fw"></i>&nbsp;约 3879 字&nbsp;
+                        <i class="far fa-clock fa-fw"></i>&nbsp;预计阅读 8 分钟&nbsp;<span id="/2026/12/%E7%BD%91%E9%A1%B5%E7%89%88%E9%9F%B3%E9%A2%91%E8%BD%AC%E6%96%87%E5%AD%97whisper/" class="leancloud_visitors" data-flag-title="网页版音频转文字：用浏览器把短录音转成可核对的文字（实测）">
+                                <i class="far fa-eye fa-fw"></i>&nbsp;<span class=leancloud-visitors-count></span>&nbsp;次阅读
+                            </span>&nbsp;</div>
+                </div>
+            </header><details class="sk-toc-fold" id="toc-static" data-testid="article-toc">
+                    <summary class="toc-title">目录</summary>
+                    <div class="toc-content" id="toc-content-static"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#结论速查">结论速查</a></li>
+    <li><a href="#适合谁">适合谁</a></li>
+    <li><a href="#用到的工具和费用">用到的工具和费用</a></li>
+    <li><a href="#实际怎么操作">实际怎么操作</a></li>
+    <li><a href="#这次结果怎么样">这次结果怎么样</a></li>
+    <li><a href="#常见问题">常见问题</a></li>
+    <li><a href="#替代方案">替代方案</a></li>
+    <li><a href="#隐私与安全">隐私与安全</a></li>
+  </ul>
+</nav></div>
+                </details><div class="content" id="content"><p>想在浏览器里把一段很短的录音转成可核对的文字，可以用网页演示来做。这篇按本机实测，走通 Hugging Face 上 hf-audio 的 Whisper Large V3 Space：不用注册，不用付费，上传一份我们事先写好文稿、再用软件朗读保存下来的短音频，对照页面给出的文字。出字之后必须自己拿原稿核对，不要只看网页上出现了结果。</p>
+<p>这件事和已经上线的<a href="https://www.mmfei.com/2026/11/%e6%9c%ac%e5%9c%b0whisper%e7%94%9f%e6%88%90srt%e5%ad%97%e5%b9%95/" target="_blank" rel="noopener noreffer">whisper 字幕生成：Linux 上用 whisper.cpp 把音视频转成可编辑 SRT</a>不是同一件：那篇是在 Linux 上编译和运行本地工具、用命令生成可编辑的 SRT 字幕；这篇只在浏览器里上传音频、读页面上的文字，不安装软件，不写命令，也不部署模型。这次两个页面上都没有看到时间轴或 SRT 下载，不能把这篇写成「网页版也能导出字幕」。本文也不做各商业会议应用，不承诺自动生成会议纪要，更不要写成文字转语音。</p>
+<p>测试时间是 2026 年 12 月 4 日 10:18–10:20（曼谷时间）。样音是我们自己准备的：先写好一段虚构的办公室通知，再用软件朗读并保存成音频，不是真人录音，也不是会议、电话或内部材料。文稿原文是：「办公室通知：明天下午三点，在三号会议室做产品周会。请提前五分钟到场，并带上本周进度表。谢谢。」上传用的文件名是 <code>sample-notice.wav</code>，大小是 528200 字节，16 kHz 单声道，时长约 16.5 秒。页面上的波形显示为 0:17。</p>
+<h2 id="结论速查">结论速查</h2>
+<ol>
+<li>打开 <a href="https://huggingface.co/spaces/hf-audio/whisper-large-v3" target="_blank" rel="noopener noreffer">Hugging Face 的 Whisper Large V3 Space</a>，从默认的「Microphone」切到「Audio file」，按「Click to Upload」选一份很短的自备音频。Task 保持「transcribe」，再点「Submit」。</li>
+<li>提交后，这次右上角出现过 Info「Waiting for a GPU to become available」，output 区同时写着 processing。等待不长，随后在 output 里出字。</li>
+<li>把页面上的文字原样拷下来，和事先写好的原稿对照。这一次句子大体能对上，但「产品周会」被写成了「餐品周会」，冒号和句号也变成了逗号。</li>
+<li>本机又用同一份音频，在 <a href="https://huggingface.co/spaces/openai/whisper" target="_blank" rel="noopener noreffer">Hugging Face 的 OpenAI Whisper Space</a> 对照走了一遍，同样免登录出字，转写全文和上一站完全相同。</li>
+</ol>
+<p><img
+        class="lazyload"
+        src="/svg/loading.min.svg"
+        data-src="./01b-hf-audio-whisper-large-v3-landing-audio-file-tab.png"
+        data-srcset="./01b-hf-audio-whisper-large-v3-landing-audio-file-tab.png, ./01b-hf-audio-whisper-large-v3-landing-audio-file-tab.png 1.5x, ./01b-hf-audio-whisper-large-v3-landing-audio-file-tab.png 2x"
+        data-sizes="auto"
+        alt="./01b-hf-audio-whisper-large-v3-landing-audio-file-tab.png"
+        title="hf-audio 的 Whisper Large V3 Space「Audio file」页，上传区写着 Drop Audio Here 和 Click to Upload，Task 是 transcribe，主按钮是 Submit" /></p>
+<h2 id="适合谁">适合谁</h2>
+<ul>
+<li>只想在浏览器里上传一段很短、没有隐私内容的音频，得到一份可以自己核对的文字的人；</li>
+<li>不想先安装软件、也不想在这次转换里写命令的人；</li>
+<li>愿意自己对照原稿或录音，而不是把网页结果当成已经完全准确的人。</li>
+</ul>
+<p>音频会上传到这个在线演示里处理。不要上传真实会议录音、电话、内部材料，或含未公开内容的声音。这次没有测方言、长音频、嘈杂环境或多人同时说话，那些情况不能写成已经核过。</p>
+<h2 id="用到的工具和费用">用到的工具和费用</h2>
+<ul>
+<li>主测工具：<a href="https://huggingface.co/spaces/hf-audio/whisper-large-v3" target="_blank" rel="noopener noreffer">Hugging Face 的 hf-audio / whisper-large-v3 Space</a></li>
+<li>对照工具：<a href="https://huggingface.co/spaces/openai/whisper" target="_blank" rel="noopener noreffer">Hugging Face 的 openai / whisper Space</a></li>
+<li>两个页面全程都没有登录，没有注册，没有填邮箱，也没有付款。出字没有要求必须登录。顶栏都能看到「Running on ZERO」和「Get PRO」，本机没有去点「Get PRO」，也没有点「Like」「Agents」「Files」或「Community」。</li>
+<li>hf-audio 这一站打开后，浏览器标题是「Whisper Large V3 - a Hugging Face Space by hf-audio」，页内大标题是「Whisper Large V3: Transcribe Audio」。说明原文是：「Transcribe long-form microphone or audio inputs with the click of a button! Demo uses the checkpoint openai/whisper-large-v3 and 🤗 Transformers to transcribe audio files of arbitrary length.」页上有三个标签：「Microphone」「Audio file」「YouTube」，打开时默认停在「Microphone」。切到「Audio file」后，上传区写着「Drop Audio Here」「or」「Click to Upload」。Task 只有「transcribe」和「translate」两个选项，没有中文或自动检测的下拉。主按钮是「Clear」和「Submit」，output 下方有「Share via Link」，页脚有「Use via API or MCP」「Built with Gradio」「Settings」。本机只用了「Audio file」和默认的「transcribe」，没有用麦克风、YouTube 或「translate」，也没有点「Share via Link」。</li>
+<li>openai 这一站打开后，浏览器标题是「Whisper - a Hugging Face Space by openai」，页内大标题同样是「Whisper Large V3: Transcribe Audio」。说明原文是：「Transcribe long-form microphone or audio inputs with the click of a button! Demo uses the OpenAI Whisper checkpoint openai/whisper-large-v3 and 🤗 Transformers to transcribe audio files of arbitrary length.」这一站没有「Microphone / Audio file / YouTube」三个标签，上传区直接写着「Drop Audio Here」「or」「Click to Upload」，下面还有上传和录音的图标。Task 同样只有「transcribe」和「translate」。本机只点了上传文件，没有点录音图标，也没有改 Task。</li>
+<li>两个页面上都没有看到时间轴、SRT，或单独的文稿下载按钮。音频播放器上能看到下载图标，指向的是已经上传的音频，不是转写结果。页面上也没有看到文件会传到哪里、会留多久的说明，因此不能写成已经核过的保留时间。</li>
+<li>2026 年 12 月 4 日采集搜索联想时，种子「录音转文字免费」能看到「录音转文字免费版在线」「录音转文字免费工具推荐」「录音转文字免费在线」这类补全；种子「音频转文字在线」能看到「音频转文字在线工具」「在线免费」「网页版」，以及「音频转文字在线免费免登入」；种子「语音转文字免费在线」完整，但部分联想会串到「文字转语音」。这些只说明有人这样搜，搜索量全部待验证，不代表热度高低。本文标题没有写「免费」：这一次没有登录、也没有付款，但不等于以后一定不要登录或付费，也不等于排队时一定能马上出字。</li>
+</ul>
+<h2 id="实际怎么操作">实际怎么操作</h2>
+<p>打开上面的 hf-audio 地址。默认停在「Microphone」，这次没有用现场录音，改点「Audio file」，再按「Click to Upload」选中 <code>sample-notice.wav</code>。这次没有用拖放。上传后，左侧出现波形，时间显示从 0:00 到 0:17。Task 保持「transcribe」，点橙色的「Submit」。</p>
+<p><img
+        class="lazyload"
+        src="/svg/loading.min.svg"
+        data-src="./02-hf-audio-whisper-large-v3-uploaded.png"
+        data-srcset="./02-hf-audio-whisper-large-v3-uploaded.png, ./02-hf-audio-whisper-large-v3-uploaded.png 1.5x, ./02-hf-audio-whisper-large-v3-uploaded.png 2x"
+        data-sizes="auto"
+        alt="./02-hf-audio-whisper-large-v3-uploaded.png"
+        title="上传 sample-notice.wav 后，hf-audio 页面左侧出现约 0:17 的波形，Task 仍是 transcribe，主按钮是 Submit" /></p>
+<p>提交后，右上角出现 Info「Waiting for a GPU to become available」，output 区当时写着 processing，截图里的进度是「1.7/9.8s」。这次等待不长，随后 output 里出现转写文字。本机没有再改选项，也没有再点一次「Submit」。</p>
+<p><img
+        class="lazyload"
+        src="/svg/loading.min.svg"
+        data-src="./03-hf-audio-whisper-large-v3-running-gpu-wait.png"
+        data-srcset="./03-hf-audio-whisper-large-v3-running-gpu-wait.png, ./03-hf-audio-whisper-large-v3-running-gpu-wait.png 1.5x, ./03-hf-audio-whisper-large-v3-running-gpu-wait.png 2x"
+        data-sizes="auto"
+        alt="./03-hf-audio-whisper-large-v3-running-gpu-wait.png"
+        title="提交后右上角出现 Waiting for a GPU to become available，output 区写着 processing" /></p>
+<p>output 里给出的全文是：「办公室通知,明天下午三点,在三号会议室做餐品周会,请提前五分钟到场,并带上本周进度表,谢谢。」页面上没有提供把这段文字另存为文件的按钮，所以只能从 output 框里拷贝。</p>
+<p><img
+        class="lazyload"
+        src="/svg/loading.min.svg"
+        data-src="./04-hf-audio-whisper-large-v3-result.png"
+        data-srcset="./04-hf-audio-whisper-large-v3-result.png, ./04-hf-audio-whisper-large-v3-result.png 1.5x, ./04-hf-audio-whisper-large-v3-result.png 2x"
+        data-sizes="auto"
+        alt="./04-hf-audio-whisper-large-v3-result.png"
+        title="hf-audio 的 output 给出转写文字，其中「产品周会」写成了「餐品周会」，下方是 Share via Link" /></p>
+<p>接着用同一份 <code>sample-notice.wav</code>，打开 openai 的 Whisper Space，按「Click to Upload」上传，Task 保持「transcribe」，再点「Submit」。这一站提交后，output 区同样出现 processing，截图里的进度是「1.5/16.5s」，没有再看到等 GPU 的 Info。随后出字，全文与 hf-audio 这一站完全相同，也是把「产品周会」写成「餐品周会」。</p>
+<p><img
+        class="lazyload"
+        src="/svg/loading.min.svg"
+        data-src="./07-openai-whisper-running.png"
+        data-srcset="./07-openai-whisper-running.png, ./07-openai-whisper-running.png 1.5x, ./07-openai-whisper-running.png 2x"
+        data-sizes="auto"
+        alt="./07-openai-whisper-running.png"
+        title="openai 的 Whisper Space 提交后，output 区写着 processing，波形同样是 0:17" /></p>
+<p><img
+        class="lazyload"
+        src="/svg/loading.min.svg"
+        data-src="./08-openai-whisper-result.png"
+        data-srcset="./08-openai-whisper-result.png, ./08-openai-whisper-result.png 1.5x, ./08-openai-whisper-result.png 2x"
+        data-sizes="auto"
+        alt="./08-openai-whisper-result.png"
+        title="openai 的 Whisper Space 给出的转写文字，与 hf-audio 这一站完全相同" /></p>
+<h2 id="这次结果怎么样">这次结果怎么样</h2>
+<p>事先写好的原文是：</p>
+<blockquote>
+<p>办公室通知：明天下午三点，在三号会议室做产品周会。请提前五分钟到场，并带上本周进度表。谢谢。</p>
+</blockquote>
+<p>两个页面给出的文字都是：</p>
+<blockquote>
+<p>办公室通知,明天下午三点,在三号会议室做餐品周会,请提前五分钟到场,并带上本周进度表,谢谢。</p>
+</blockquote>
+<p>对照之后，通知对象、时间、会议室、提前五分钟到场、带上本周进度表这些还能对上；真正写错的是「产品周会」被听成了「餐品周会」。标点也不一样：原稿里的冒号和句号，页面上都变成了逗号。这只是这一份约 16.5 秒、由软件朗读的虚构通知，在这两个页面上的一次观察，不能写成转写一定完全准确，也不能推广到嘈杂会议、多人对话、方言或更长的录音。</p>
+<p>两个页面都没有给出时间轴或 SRT，因此不能核对每一句是从哪一秒开始的，也不能把这次结果当成字幕文件。</p>
+<h2 id="常见问题">常见问题</h2>
+<p><strong>一定要登录或付费吗？</strong> 这一次不用。顶栏看得到「Get PRO」，本机没有去点。以后页面规则或排队情况可能会变，以当时页面为准。</p>
+<p><strong>能导出 SRT 或带时间轴的字幕吗？</strong> 这次两个页面上都没有看到时间轴或 SRT 下载。需要可编辑字幕时，请看已经上线的本地 whisper.cpp 那一篇，不要用这篇的网页步骤去猜。</p>
+<p><strong>要不要选中文？</strong> 这次页面上没有中文或自动检测的下拉，只有 Task 的「transcribe」和「translate」。本机保持「transcribe」，没有测「translate」。</p>
+<p><strong>结果为什么和原稿不完全一样？</strong> 这一次最明显的是把「产品」写成了「餐品」，标点也和原稿不同。出字之后要自己核对，不要把网页上的文字直接当正式记录。换一段音频、换一个时间段，对错可能不一样。</p>
+<p><strong>文件会去哪？</strong> 上传后会到这个在线演示里处理。这次页面上没有写清文件会存到哪里、会留多久，不能写成已经核过的保留规则。不要上传真实会议、电话或未公开内容。</p>
+<p><strong>能处理很长的会议录音吗？</strong> 页上说明写了可以处理 arbitrary length 的音频，但本机只测了约 16.5 秒的短通知，没有测长录音，也不能把这句话当成已经核过的长会议效果。</p>
+<h2 id="替代方案">替代方案</h2>
+<ul>
+<li>如果只是把一段没有隐私内容的短音频，在浏览器里转成一份可以自己核对的文字，可以按本文的步骤先做一次，再对照原稿或原声。</li>
+<li>如果需要在自己的电脑或服务器上生成可编辑的 SRT，请看已经上线的本地 whisper.cpp 那一篇，不要用这篇的网页上传步骤。</li>
+<li>如果要的是会议纪要、多人发言区分，或某个商业会议应用里的转写，本文没有测，不要把这篇当成已经核过的做法。</li>
+<li>真正要处理的私人录音，优先考虑不把文件传到网站的本地做法。本文没有写那些本地安装和命令步骤。</li>
+</ul>
+<h2 id="隐私与安全">隐私与安全</h2>
+<p>样音是虚构通知，只用于演示步骤。真正使用时，上传就等于把录音交给这个在线演示处理。含会议内容、电话、内部讨论或未公开信息的音频，不要用这类网页工具。对方如何存储和删除文件，以当时页面和站点说明为准；本文只记录当天看见的原文，当天页面上没有看到保留时间说明，不代替对方的隐私政策。</p>
+</div><div class="post-footer" id="post-footer">
+    <div class="post-info">
+        <div class="post-info-line">
+            <div class="post-info-mod">
+                <span>更新于 2026-12-04</span>
+            </div>
+            <div class="post-info-license"></div>
+        </div>
+        <div class="post-info-line">
+            <div class="post-info-md"><span>
+                            <a class="link-to-markdown" href="/2026/12/%E7%BD%91%E9%A1%B5%E7%89%88%E9%9F%B3%E9%A2%91%E8%BD%AC%E6%96%87%E5%AD%97whisper/index.md" target="_blank">阅读原始文档</a>
+                        </span></div>
+            <div class="post-info-share">
+                <span><a href="javascript:void(0);" title="分享到 Twitter" data-sharer="twitter" data-url="https://www.mmfei.com/2026/12/%E7%BD%91%E9%A1%B5%E7%89%88%E9%9F%B3%E9%A2%91%E8%BD%AC%E6%96%87%E5%AD%97whisper/" data-title="网页版音频转文字：用浏览器把短录音转成可核对的文字（实测）" data-via="mmfei" data-hashtags="音频转文字,语音转文字,录音转文字,Whisper,Hugging Face,AI实践"><i class="fab fa-twitter fa-fw"></i></a><a href="javascript:void(0);" title="分享到 Facebook" data-sharer="facebook" data-url="https://www.mmfei.com/2026/12/%E7%BD%91%E9%A1%B5%E7%89%88%E9%9F%B3%E9%A2%91%E8%BD%AC%E6%96%87%E5%AD%97whisper/" data-hashtag="音频转文字"><i class="fab fa-facebook-square fa-fw"></i></a><a href="javascript:void(0);" title="分享到 Hacker News" data-sharer="hackernews" data-url="https://www.mmfei.com/2026/12/%E7%BD%91%E9%A1%B5%E7%89%88%E9%9F%B3%E9%A2%91%E8%BD%AC%E6%96%87%E5%AD%97whisper/" data-title="网页版音频转文字：用浏览器把短录音转成可核对的文字（实测）"><i class="fab fa-hacker-news fa-fw"></i></a><a href="javascript:void(0);" title="分享到 Line" data-sharer="line" data-url="https://www.mmfei.com/2026/12/%E7%BD%91%E9%A1%B5%E7%89%88%E9%9F%B3%E9%A2%91%E8%BD%AC%E6%96%87%E5%AD%97whisper/" data-title="网页版音频转文字：用浏览器把短录音转成可核对的文字（实测）"><i data-svg-src="https://cdn.jsdelivr.net/npm/simple-icons@2.14.0/icons/line.svg"></i></a><a href="javascript:void(0);" title="分享到 微博" data-sharer="weibo" data-url="https://www.mmfei.com/2026/12/%E7%BD%91%E9%A1%B5%E7%89%88%E9%9F%B3%E9%A2%91%E8%BD%AC%E6%96%87%E5%AD%97whisper/" data-title="网页版音频转文字：用浏览器把短录音转成可核对的文字（实测）"><i class="fab fa-weibo fa-fw"></i></a></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="post-info-more">
+        <section class="post-tags"><i class="fas fa-tags fa-fw"></i>&nbsp;<a href="/tags/%E9%9F%B3%E9%A2%91%E8%BD%AC%E6%96%87%E5%AD%97/">音频转文字</a>,&nbsp;<a href="/tags/%E8%AF%AD%E9%9F%B3%E8%BD%AC%E6%96%87%E5%AD%97/">语音转文字</a>,&nbsp;<a href="/tags/%E5%BD%95%E9%9F%B3%E8%BD%AC%E6%96%87%E5%AD%97/">录音转文字</a>,&nbsp;<a href="/tags/whisper/">Whisper</a>,&nbsp;<a href="/tags/hugging-face/">Hugging Face</a>,&nbsp;<a href="/tags/ai%E5%AE%9E%E8%B7%B5/">AI实践</a></section>
+        <section>
+            <span><a href="javascript:void(0);" onclick="window.history.back();">返回</a></span>&nbsp;|&nbsp;<span><a href="/">主页</a></span>
+        </section>
+    </div>
+
+    <nav class="sk-nav" aria-label="文章导航"><a href="/2026/12/%E5%9C%A8%E7%BA%BF%E6%97%8B%E8%BD%AC%E7%85%A7%E7%89%87iloveimg/" class="sk-nav-btn sk-nav-prev" rel="prev" title="在线旋转照片：用网页工具把方向不对的图片转正（实测）"><i class="fas fa-angle-left fa-fw"></i>在线旋转照片：用网页工具把方向不对的图片转正（实测）</a></nav>
+</div>
+
+<section class="sk-related">
+                    <h2 class="sk-related-title">相关文章</h2>
+                    <div class="sk-related-grid"><a class="sk-related-card" href="/2026/11/%E6%9C%AC%E5%9C%B0whisper%E7%94%9F%E6%88%90srt%E5%AD%97%E5%B9%95/">
+                                    <span class="sk-related-card-title">whisper 字幕生成：Linux 上用 whisper.cpp 把音视频转成可编辑 SRT</span>
+                                    <span class="sk-related-card-meta">2026-11-25Whisper · 字幕 · SRT · FFmpeg · AI实践</span>
+                                </a><a class="sk-related-card" href="/2026/11/ai%E6%B6%88%E9%99%A4%E5%9B%BE%E7%89%87%E5%A4%9A%E4%BD%99%E7%89%A9%E4%BD%93cleanuppictures/">
+                                    <span class="sk-related-card-title">AI 消除图片多余物体免费在线：用 Cleanup.pictures 涂一涂去掉杂物（实测）</span>
+                                    <span class="sk-related-card-meta">2026-11-28AI消除 · Cleanup.pictures · 免费工具 · 在线工具 · AI实践</span>
+                                </a><a class="sk-related-card" href="/2026/11/%E5%9B%BD%E5%86%85linux%E6%9C%8D%E5%8A%A1%E5%99%A8ollama%E4%B8%8B%E8%BD%BD%E6%85%A2/">
+                                    <span class="sk-related-card-title">国内 Linux 服务器 Ollama 下载慢、镜像源失效怎么办：GitHub 代理与魔搭 GGUF 拉 DeepSeek 1.5B 实测</span>
+                                    <span class="sk-related-card-meta">2026-11-24Ollama · DeepSeek · ModelScope · 大模型本地部署 · AI实践 · Linux</span>
+                                </a></div>
+                </section><div id="comments"><div id="valine" class="comment"></div><noscript>
+                Please enable JavaScript to view the comments powered by <a href="https://valine.js.org/">Valine</a>.
+            </noscript></div></article>
+    </div></div>
+            </main><footer class="footer">
+        <div class="footer-container"><div class="footer-line">由 <a href="https://gohugo.io/" target="_blank" rel="noopener noreffer" title="Hugo 0.83.1">Hugo</a> 强力驱动</div><div class="footer-line"><i class="far fa-copyright fa-fw"></i><span itemprop="copyrightYear">2021 - 2026</span><span class="author" itemprop="copyrightHolder">&nbsp;<a href="https://www.mmfei.com/" target="_blank">mmfei</a></span><span class="icp-splitter">&nbsp;|&nbsp;</span><br class="icp-br"/>
+                    <span class="icp"><a href='https://beian.miit.gov.cn/' target='_blank' >粤ICP备15086948号-1</a></span></div>
+        </div>
+    </footer></div>
+
+        <div id="fixed-buttons"><a href="#" id="back-to-top" class="fixed-button" title="回到顶部">
+                <i class="fas fa-arrow-up fa-fw"></i>
+            </a><a href="#" id="view-comments" class="fixed-button" title="查看评论">
+                <i class="fas fa-comment fa-fw"></i>
+            </a>
+        </div><link rel="stylesheet" href="/lib/valine/valine.min.css"><link rel="stylesheet" href="/css/skin-stripe.css"><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/valine@1.4.14/dist/Valine.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/smooth-scroll@16.1.3/dist/smooth-scroll.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/lazysizes@5.2.2/lazysizes.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/clipboard@2.0.6/dist/clipboard.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/sharer.js@0.4.0/sharer.min.js"></script><script type="text/javascript">window.config={"code":{"copyTitle":"复制到剪贴板","maxShownLines":-1},"comment":{"valine":{"appId":"agrUIy35wmii07cPfX0p0UWx-MdYXbMMI","appKey":"xNDv6FEmi9xqlsf6out3W5c6","avatar":"mp","el":"#valine","emojiCDN":"https://cdn.jsdelivr.net/npm/emoji-datasource-google@5.0.1/img/google/64/","emojiMaps":{"100":"1f4af.png","alien":"1f47d.png","anger":"1f4a2.png","angry":"1f620.png","anguished":"1f627.png","astonished":"1f632.png","black_heart":"1f5a4.png","blue_heart":"1f499.png","blush":"1f60a.png","bomb":"1f4a3.png","boom":"1f4a5.png","broken_heart":"1f494.png","brown_heart":"1f90e.png","clown_face":"1f921.png","cold_face":"1f976.png","cold_sweat":"1f630.png","confounded":"1f616.png","confused":"1f615.png","cry":"1f622.png","crying_cat_face":"1f63f.png","cupid":"1f498.png","dash":"1f4a8.png","disappointed":"1f61e.png","disappointed_relieved":"1f625.png","dizzy":"1f4ab.png","dizzy_face":"1f635.png","drooling_face":"1f924.png","exploding_head":"1f92f.png","expressionless":"1f611.png","face_vomiting":"1f92e.png","face_with_cowboy_hat":"1f920.png","face_with_hand_over_mouth":"1f92d.png","face_with_head_bandage":"1f915.png","face_with_monocle":"1f9d0.png","face_with_raised_eyebrow":"1f928.png","face_with_rolling_eyes":"1f644.png","face_with_symbols_on_mouth":"1f92c.png","face_with_thermometer":"1f912.png","fearful":"1f628.png","flushed":"1f633.png","frowning":"1f626.png","ghost":"1f47b.png","gift_heart":"1f49d.png","green_heart":"1f49a.png","grimacing":"1f62c.png","grin":"1f601.png","grinning":"1f600.png","hankey":"1f4a9.png","hear_no_evil":"1f649.png","heart":"2764-fe0f.png","heart_decoration":"1f49f.png","heart_eyes":"1f60d.png","heart_eyes_cat":"1f63b.png","heartbeat":"1f493.png","heartpulse":"1f497.png","heavy_heart_exclamation_mark_ornament":"2763-fe0f.png","hole":"1f573-fe0f.png","hot_face":"1f975.png","hugging_face":"1f917.png","hushed":"1f62f.png","imp":"1f47f.png","innocent":"1f607.png","japanese_goblin":"1f47a.png","japanese_ogre":"1f479.png","joy":"1f602.png","joy_cat":"1f639.png","kiss":"1f48b.png","kissing":"1f617.png","kissing_cat":"1f63d.png","kissing_closed_eyes":"1f61a.png","kissing_heart":"1f618.png","kissing_smiling_eyes":"1f619.png","laughing":"1f606.png","left_speech_bubble":"1f5e8-fe0f.png","love_letter":"1f48c.png","lying_face":"1f925.png","mask":"1f637.png","money_mouth_face":"1f911.png","nauseated_face":"1f922.png","nerd_face":"1f913.png","neutral_face":"1f610.png","no_mouth":"1f636.png","open_mouth":"1f62e.png","orange_heart":"1f9e1.png","partying_face":"1f973.png","pensive":"1f614.png","persevere":"1f623.png","pleading_face":"1f97a.png","pouting_cat":"1f63e.png","purple_heart":"1f49c.png","rage":"1f621.png","relaxed":"263a-fe0f.png","relieved":"1f60c.png","revolving_hearts":"1f49e.png","right_anger_bubble":"1f5ef-fe0f.png","robot_face":"1f916.png","rolling_on_the_floor_laughing":"1f923.png","scream":"1f631.png","scream_cat":"1f640.png","see_no_evil":"1f648.png","shushing_face":"1f92b.png","skull":"1f480.png","skull_and_crossbones":"2620-fe0f.png","sleeping":"1f634.png","sleepy":"1f62a.png","slightly_frowning_face":"1f641.png","slightly_smiling_face":"1f642.png","smile":"1f604.png","smile_cat":"1f638.png","smiley":"1f603.png","smiley_cat":"1f63a.png","smiling_face_with_3_hearts":"1f970.png","smiling_imp":"1f608.png","smirk":"1f60f.png","smirk_cat":"1f63c.png","sneezing_face":"1f927.png","sob":"1f62d.png","space_invader":"1f47e.png","sparkling_heart":"1f496.png","speak_no_evil":"1f64a.png","speech_balloon":"1f4ac.png","star-struck":"1f929.png","stuck_out_tongue":"1f61b.png","stuck_out_tongue_closed_eyes":"1f61d.png","stuck_out_tongue_winking_eye":"1f61c.png","sunglasses":"1f60e.png","sweat":"1f613.png","sweat_drops":"1f4a6.png","sweat_smile":"1f605.png","thinking_face":"1f914.png","thought_balloon":"1f4ad.png","tired_face":"1f62b.png","triumph":"1f624.png","two_hearts":"1f495.png","unamused":"1f612.png","upside_down_face":"1f643.png","weary":"1f629.png","white_frowning_face":"2639-fe0f.png","white_heart":"1f90d.png","wink":"1f609.png","woozy_face":"1f974.png","worried":"1f61f.png","yawning_face":"1f971.png","yellow_heart":"1f49b.png","yum":"1f60b.png","zany_face":"1f92a.png","zipper_mouth_face":"1f910.png","zzz":"1f4a4.png"},"enableQQ":false,"highlight":true,"lang":"zh-cn","pageSize":10,"placeholder":"你的评论 ...","recordIP":true,"serverURLs":"https://agruiy35.api.lncldglobal.com","visitor":true}}};</script><script type="text/javascript" src="/js/theme.min.js"></script><script type="text/javascript">
+            window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());
+            gtag('config', 'G-JC9GDLXKD6', { 'anonymize_ip': true });
+        </script><script type="text/javascript" src="https://www.googletagmanager.com/gtag/js?id=G-JC9GDLXKD6" async></script><link rel="stylesheet" href="/pagefind/pagefind-ui.css">
+
+<div id="pagefind-overlay" class="pf-overlay" aria-hidden="true">
+    <div class="pf-modal" role="dialog" aria-modal="true" aria-label="搜索">
+        <button type="button" class="pf-close" id="pagefind-close" aria-label="清空">&times;</button>
+        <div id="pagefind-ui"></div>
+    </div>
+</div>
+
+<style>
+.pf-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    background: rgba(15, 23, 42, 0.45);
+    display: none;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 8vh 16px 16px;
+}
+.pf-overlay.open {
+    display: flex;
+}
+.pf-modal {
+    position: relative;
+    width: 560px;
+    max-width: 100%;
+    background: var(--card-background, #fff);
+    border-radius: 12px;
+    box-shadow: 0 16px 48px rgba(15, 23, 42, 0.28);
+    padding: 18px 18px 10px;
+}
+.pf-close {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    border: 0;
+    background: transparent;
+    font-size: 22px;
+    line-height: 1;
+    color: var(--secondary-font-color, #666);
+    cursor: pointer;
+    padding: 6px;
+}
+.pf-close:hover { color: var(--primary-font-color, #111); }
+#pagefind-ui { min-height: 40px; }
+@media (max-width: 680px) {
+    .pf-overlay { padding: 12px 10px; align-items: flex-start; }
+    .pf-modal { padding: 14px 12px 8px; border-radius: 10px; }
+}
+</style>
+
+<script src="/pagefind/pagefind-ui.js"></script>
+<script>
+(function () {
+    var overlay = document.getElementById('pagefind-overlay');
+    var modal = overlay.querySelector('.pf-modal');
+    var closeBtn = document.getElementById('pagefind-close');
+    var uiMount = document.getElementById('pagefind-ui');
+
+    function open() {
+        overlay.classList.add('open');
+        overlay.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        var input = uiMount.querySelector('input');
+        if (input) { setTimeout(function () { input.focus(); }, 60); }
+    }
+    function close() {
+        overlay.classList.remove('open');
+        overlay.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+    }
+
+    function bindTrigger(id) {
+        var el = document.getElementById(id);
+        if (el) { el.addEventListener('click', function (e) { e.preventDefault(); open(); }); }
+    }
+    bindTrigger('pagefind-trigger-desktop');
+    bindTrigger('pagefind-trigger-mobile');
+
+    closeBtn.addEventListener('click', close);
+    overlay.addEventListener('click', function (e) { if (e.target === overlay) close(); });
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && overlay.classList.contains('open')) { close(); }
+    });
+
+    if (typeof PagefindUI !== 'undefined') {
+        new PagefindUI({
+            element: uiMount,
+            showSubResults: true,
+            showImages: false,
+            highlightQuery: true,
+            translations: {
+                placeholder: '搜索文章标题、标签或内容…',
+                clear_search: '清除',
+                load_more: '加载更多结果',
+                search_label: '搜索',
+                filters_label: '筛选',
+                no_results: '没有找到结果'
+            }
+        });
+    }
+})();
+</script>
+</body>
+</html>
