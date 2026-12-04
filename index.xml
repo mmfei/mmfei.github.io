@@ -4,9 +4,16 @@
         <link>https://www.mmfei.com/</link>
         <description>木木飞</description>
         <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
-            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Fri, 04 Dec 2026 09:36:00 &#43;0700</lastBuildDate>
+            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Fri, 04 Dec 2026 10:07:00 &#43;0700</lastBuildDate>
             <atom:link href="https://www.mmfei.com/index.xml" rel="self" type="application/rss+xml" />
         <item>
+    <title>在线旋转照片：用网页工具把方向不对的图片转正（实测）</title>
+    <link>https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E6%97%8B%E8%BD%AC%E7%85%A7%E7%89%87iloveimg/</link>
+    <pubDate>Fri, 04 Dec 2026 10:07:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E6%97%8B%E8%BD%AC%E7%85%A7%E7%89%87iloveimg/</guid>
+    <description><![CDATA[想把拍歪或方向不对的图片转正，可以用网页工具来做。这篇按本机实测，走通 iLoveIMG 的「旋转图片」：不用注册，不用付费，把一张明显转错方向的自建样图转回]]></description>
+</item><item>
     <title>给 PDF 加打开密码：用 iLovePDF 给自己的文档设打开密码（实测）</title>
     <link>https://www.mmfei.com/2026/12/pdf%E5%8A%A0%E6%89%93%E5%BC%80%E5%AF%86%E7%A0%81%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFilovepdf/</link>
     <pubDate>Fri, 04 Dec 2026 09:36:00 &#43;0700</pubDate>
@@ -69,12 +76,5 @@
     <author>作者</author>
     <guid>https://www.mmfei.com/2026/11/ppt%E8%BD%ACpdf%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFilovepdf/</guid>
     <description><![CDATA[要把一份演示文稿发给别人查看或打印，对方电脑里不一定装着 PowerPoint。很多人会先把 PPT 转成 PDF 再发送。这篇按本机实测，走通 iLovePDF 的网页版：不]]></description>
-</item><item>
-    <title>AI 消除图片多余物体免费在线：用 Cleanup.pictures 涂一涂去掉杂物（实测）</title>
-    <link>https://www.mmfei.com/2026/11/ai%E6%B6%88%E9%99%A4%E5%9B%BE%E7%89%87%E5%A4%9A%E4%BD%99%E7%89%A9%E4%BD%93cleanuppictures/</link>
-    <pubDate>Sat, 28 Nov 2026 12:20:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/11/ai%E6%B6%88%E9%99%A4%E5%9B%BE%E7%89%87%E5%A4%9A%E4%BD%99%E7%89%A9%E4%BD%93cleanuppictures/</guid>
-    <description><![CDATA[照片拍得不错，桌上却多了个纸团，或者角落有张糖纸，很多人第一反应是装修图软件。其实现在有网页版的 AI 消除工具：把不想要的东西用画笔涂一下，AI]]></description>
 </item></channel>
 </rss>
