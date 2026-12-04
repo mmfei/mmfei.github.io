@@ -11,8 +11,9 @@
 - [RSS 订阅](https://www.mmfei.com/index.xml): 站点 RSS Feed
 - [JSON Feed](https://www.mmfei.com/index.json): 结构化订阅
 
-## 文章索引（共 99 篇）
+## 文章索引（共 100 篇）
 - [在线旋转照片：用网页工具把方向不对的图片转正（实测）](https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E6%97%8B%E8%BD%AC%E7%85%A7%E7%89%87iloveimg/) — 2026-12-04 · 分类: 办公效率 · 标签: 图片旋转在线, 在线旋转照片, iLoveIMG, 免费工具, 在线工具
+- [视频转 GIF 免费在线：用网页工具把短视频做成动图（实测）](https://www.mmfei.com/2026/12/%E8%A7%86%E9%A2%91%E8%BD%ACgif%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFezgif/) — 2026-12-04 · 分类: 办公效率 · 标签: 视频转GIF, Ezgif, CloudConvert, Convertio, 免费工具
 - [给 PDF 加打开密码：用 iLovePDF 给自己的文档设打开密码（实测）](https://www.mmfei.com/2026/12/pdf%E5%8A%A0%E6%89%93%E5%BC%80%E5%AF%86%E7%A0%81%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFilovepdf/) — 2026-12-04 · 分类: 办公效率 · 标签: 给PDF设置打开密码, iLovePDF, PDF24, 免费工具, 在线工具
 - [CSV 转 Excel 免费在线：用网页工具把表格转成可再打开的 xlsx（实测）](https://www.mmfei.com/2026/12/csv%E8%BD%ACexcel%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/) — 2026-12-04 · 分类: 办公效率 · 标签: CSV转Excel, CloudConvert, Convertio, 免费工具, 在线工具
 - [PDF 转 PPT 免费在线：用网页工具把讲义转成 PPT（实测）](https://www.mmfei.com/2026/12/pdf%E8%BD%ACppt%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFilovepdf/) — 2026-12-02 · 分类: 办公效率 · 标签: PDF转PPT, iLovePDF, PDF24, 免费工具, 在线工具
