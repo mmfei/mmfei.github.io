@@ -39,6 +39,7 @@
     background: var(--nv-page);
     color: var(--nv-ink);
 }
+.nv-kind { font-size: 13px; line-height: 20px; color: var(--nv-mute); }
 .nv-card h3, .nv-name { font-size: 20px; line-height: 30px; font-weight: 700; }
 .nv-body { font-size: 16px; line-height: 24px; }
 .nv-scope { font-size: 13px; line-height: 21px; color: var(--nv-mute); }

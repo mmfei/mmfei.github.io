@@ -1,0 +1,214 @@
+/* GitHub 热榜。只作用于本页，不改工具总览和其他页面。 */
+.gh {
+    --gh-ink: #161209;
+    --gh-mute: #625f59;
+    --gh-faint: #7a766e;
+    --gh-line: #e4e2dc;
+    --gh-page: #fff;
+    --gh-link: #236d87;
+    --gh-stale-bg: #e7f1f6;
+    --gh-stale-ink: #1d4e63;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 72px 0 48px;
+    color: var(--gh-ink);
+    font-family: Inter, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+}
+
+.gh *,
+.gh *::before,
+.gh *::after {
+    box-sizing: border-box;
+}
+
+.gh h1,
+.gh h2,
+.gh h3,
+.gh p {
+    margin: 0;
+}
+
+.gh-crumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--gh-mute);
+}
+
+.gh-crumb a {
+    color: var(--gh-link);
+    text-decoration: none;
+}
+
+.gh-crumb a:hover {
+    text-decoration: underline;
+}
+
+.gh-crumb [aria-current="page"] {
+    color: var(--gh-ink);
+}
+
+.gh h1 {
+    margin-top: 12px;
+    font-size: 28px;
+    line-height: 40px;
+    font-weight: 700;
+}
+
+.gh-intro {
+    margin-top: 8px;
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--gh-mute);
+}
+
+.gh-sources {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin-top: 12px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--gh-faint);
+}
+
+.gh-source a {
+    color: var(--gh-link);
+    text-decoration: none;
+}
+
+.gh-source a:hover {
+    text-decoration: underline;
+}
+
+.gh-stale {
+    margin-top: 16px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    background: var(--gh-stale-bg);
+    color: var(--gh-stale-ink);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.gh-section {
+    margin-top: 28px;
+}
+
+.gh h2 {
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: 700;
+}
+
+.gh-note {
+    margin-top: 4px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--gh-mute);
+}
+
+.gh-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.gh-card {
+    display: grid;
+    grid-template-columns: 2rem minmax(0, 1fr);
+    column-gap: 8px;
+    align-items: start;
+    padding: 14px 16px;
+    border: 1px solid var(--gh-line);
+    border-radius: 8px;
+    background: var(--gh-page);
+}
+
+.gh-rank {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 600;
+    color: var(--gh-faint);
+    font-variant-numeric: tabular-nums;
+}
+
+.gh-main {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.gh-name {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 650;
+}
+
+.gh-name a {
+    color: var(--gh-link);
+    font-weight: 650;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.gh-name a:hover {
+    text-decoration: underline;
+}
+
+.gh-desc {
+    display: -webkit-box;
+    overflow: hidden;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--gh-mute);
+    overflow-wrap: anywhere;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+}
+
+.gh-meta {
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--gh-faint);
+    overflow-wrap: anywhere;
+}
+
+.gh a:focus-visible {
+    outline: 2px solid var(--gh-link);
+    outline-offset: 2px;
+}
+
+@media (max-width: 680px) {
+    .gh {
+        padding: 68px 0 32px;
+    }
+
+    .gh h1 {
+        font-size: 24px;
+        line-height: 34px;
+    }
+
+    .gh-card {
+        padding: 12px;
+        column-gap: 6px;
+    }
+}
+
+body[theme="dark"] .gh {
+    --gh-ink: #f4f1ea;
+    --gh-mute: #c4bfb4;
+    --gh-faint: #b7b1a6;
+    --gh-line: #3a3833;
+    --gh-page: #1c1b18;
+    --gh-link: #8ec8dc;
+    --gh-stale-bg: #243238;
+    --gh-stale-ink: #d5e7ef;
+}
