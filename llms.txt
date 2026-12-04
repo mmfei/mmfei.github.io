@@ -11,7 +11,7 @@
 - [RSS 订阅](https://www.mmfei.com/index.xml): 站点 RSS Feed
 - [JSON Feed](https://www.mmfei.com/index.json): 结构化订阅
 
-## 文章索引（共 101 篇）
+## 文章索引（共 102 篇）
 - [网页版音频转文字：用浏览器把短录音转成可核对的文字（实测）](https://www.mmfei.com/2026/12/%E7%BD%91%E9%A1%B5%E7%89%88%E9%9F%B3%E9%A2%91%E8%BD%AC%E6%96%87%E5%AD%97whisper/) — 2026-12-04 · 分类: AI · 标签: 音频转文字, 语音转文字, 录音转文字, Whisper, Hugging Face, AI实践
 - [在线旋转照片：用网页工具把方向不对的图片转正（实测）](https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E6%97%8B%E8%BD%AC%E7%85%A7%E7%89%87iloveimg/) — 2026-12-04 · 分类: 办公效率 · 标签: 图片旋转在线, 在线旋转照片, iLoveIMG, 免费工具, 在线工具
 - [视频转 GIF 免费在线：用网页工具把短视频做成动图（实测）](https://www.mmfei.com/2026/12/%E8%A7%86%E9%A2%91%E8%BD%ACgif%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFezgif/) — 2026-12-04 · 分类: 办公效率 · 标签: 视频转GIF, Ezgif, CloudConvert, Convertio, 免费工具
@@ -20,6 +20,7 @@
 - [PDF 转 PPT 免费在线：用网页工具把讲义转成 PPT（实测）](https://www.mmfei.com/2026/12/pdf%E8%BD%ACppt%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFilovepdf/) — 2026-12-02 · 分类: 办公效率 · 标签: PDF转PPT, iLovePDF, PDF24, 免费工具, 在线工具
 - [WebP、PNG 转 JPG 免费在线：用网页工具转成普通照片格式（实测）](https://www.mmfei.com/2026/12/webp%E4%B8%8Epng%E8%BD%ACjpg%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFiloveimg/) — 2026-12-01 · 分类: 办公效率 · 标签: WebP转JPG, PNG转JPG, iLoveIMG, 免费工具, 在线工具
 - [在线调整图片尺寸：用网页工具把照片改到指定宽高（实测）](https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E8%B0%83%E6%95%B4%E5%9B%BE%E7%89%87%E5%B0%BA%E5%AF%B8iloveimg/) — 2026-12-01 · 分类: 办公效率 · 标签: 调整图片尺寸, 指定像素, iLoveIMG, 免费工具, 在线工具
+- [PDF 旋转免费在线：用网页工具把页面转正并保存（实测）](https://www.mmfei.com/2026/11/pdf%E6%97%8B%E8%BD%AC%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/) — 2026-11-30 · 分类: 办公效率 · 标签: PDF旋转, PDF转正, PDF24, 免费工具, 在线工具
 - [PDF 加水印免费在线：用 iLovePDF 给文档加上文字水印（实测）](https://www.mmfei.com/2026/11/pdf%E5%8A%A0%E6%B0%B4%E5%8D%B0%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFilovepdf/) — 2026-11-29 · 分类: 办公效率 · 标签: PDF加水印, 文字水印, iLovePDF, 免费工具, 在线工具
 - [PDF 添加页码免费在线：用 iLovePDF 给文档加上页码（实测）](https://www.mmfei.com/2026/11/pdf%E6%B7%BB%E5%8A%A0%E9%A1%B5%E7%A0%81%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFilovepdf/) — 2026-11-29 · 分类: 办公效率 · 标签: PDF添加页码, iLovePDF, 免费工具, 在线工具
 - [PDF 转 Excel 免费在线：用 iLovePDF 把 PDF 表格转成可再编辑的 Excel（实测）](https://www.mmfei.com/2026/11/pdf%E8%BD%ACexcel%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFilovepdf/) — 2026-11-29 · 分类: 办公效率 · 标签: PDF转Excel, iLovePDF, 免费工具, 在线工具
