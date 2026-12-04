@@ -1,0 +1,15 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>CSV转Excel - 标签 - 木木飞</title>
+        <link>https://www.mmfei.com/tags/csv%E8%BD%ACexcel/</link>
+        <description>CSV转Excel - 标签 - 木木飞</description>
+        <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
+            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Fri, 04 Dec 2026 09:20:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/tags/csv%E8%BD%ACexcel/" rel="self" type="application/rss+xml" /><item>
+    <title>CSV 转 Excel 免费在线：用网页工具把表格转成可再打开的 xlsx（实测）</title>
+    <link>https://www.mmfei.com/2026/12/csv%E8%BD%ACexcel%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</link>
+    <pubDate>Fri, 04 Dec 2026 09:20:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/csv%E8%BD%ACexcel%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</guid>
+    <description><![CDATA[手里是一份用逗号分隔的 CSV，想在 Excel 里继续改、筛选或发给同事，就需要先转成 xlsx。这篇按本机实测，走通 CloudConvert 的网页版「CSV to XLSX」：不用]]></description>
+</item></channel>
+</rss>

@@ -11,7 +11,8 @@
 - [RSS 订阅](https://www.mmfei.com/index.xml): 站点 RSS Feed
 - [JSON Feed](https://www.mmfei.com/index.json): 结构化订阅
 
-## 文章索引（共 96 篇）
+## 文章索引（共 97 篇）
+- [CSV 转 Excel 免费在线：用网页工具把表格转成可再打开的 xlsx（实测）](https://www.mmfei.com/2026/12/csv%E8%BD%ACexcel%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/) — 2026-12-04 · 分类: 办公效率 · 标签: CSV转Excel, CloudConvert, Convertio, 免费工具, 在线工具
 - [PDF 转 PPT 免费在线：用网页工具把讲义转成 PPT（实测）](https://www.mmfei.com/2026/12/pdf%E8%BD%ACppt%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFilovepdf/) — 2026-12-02 · 分类: 办公效率 · 标签: PDF转PPT, iLovePDF, PDF24, 免费工具, 在线工具
 - [WebP、PNG 转 JPG 免费在线：用网页工具转成普通照片格式（实测）](https://www.mmfei.com/2026/12/webp%E4%B8%8Epng%E8%BD%ACjpg%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFiloveimg/) — 2026-12-01 · 分类: 办公效率 · 标签: WebP转JPG, PNG转JPG, iLoveIMG, 免费工具, 在线工具
 - [在线调整图片尺寸：用网页工具把照片改到指定宽高（实测）](https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E8%B0%83%E6%95%B4%E5%9B%BE%E7%89%87%E5%B0%BA%E5%AF%B8iloveimg/) — 2026-12-01 · 分类: 办公效率 · 标签: 调整图片尺寸, 指定像素, iLoveIMG, 免费工具, 在线工具
