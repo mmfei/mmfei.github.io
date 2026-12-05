@@ -132,8 +132,8 @@
 
 <section class="tp-pack" aria-labelledby="tp-pack-title">
 <h3 id="tp-pack-title">示例包</h3>
-<p class="tp-only-d">下面三个入口是同一版下载包。点按钮下载，解压后按包内说明运行。</p>
-<p class="tp-only-m">同一版下载包，点按钮下载，解压后按包内说明运行。</p>
+<p>下面三个入口是同一版下载包。点按钮下载，解压后按包内说明运行。上表是此前记录，不把下面这次结果写成表里的 7.1.5 或 Python 3.13.5。</p>
+<p>2026-11-19 从这一版解压目录隔离运行：Python 3.12.3。队列 19 项通过。字幕与音轨在 FFmpeg 6.1.1-3ubuntu5、fc-match 精确返回 Noto Sans CJK SC 时 11 项通过；没有听音，静帧没有做画面阅读，缺字体的默认环境没有重做。HLS 在同一 FFmpeg 与 Python 下 23 项通过，只覆盖本地 TS VOD 和 127.0.0.1 HMAC。</p>
 <div class="tp-pack-item">
 <a class="tp-btn tp-btn-file" href="/downloads/examples/sqlite-task-queue/20261119.1/sqlite-task-queue-20261119.1.zip" download="sqlite-task-queue-20261119.1.zip">下载 sqlite-task-queue-20261119.1.zip</a>
 <p class="tp-sha">SHA-256 b4c36e5f6681d0f417e67daaaa35d66cd20f59edd9c85ea28fd2b59557d8d957</p>
