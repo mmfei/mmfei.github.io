@@ -161,18 +161,16 @@ body[theme=dark] #header-desktop .menu-sub { background: #252627; border-color: 
 })();
 </script>
 <main class="main">
-                <div class="container"><div class="sk-page sk-article"><div class="toc" id="toc-auto">
+                <div class="container"><div class="sk-page sk-article sk-has-toc"><div class="toc" id="toc-auto">
                 <h2 class="toc-title">目录</h2>
                 <div class="toc-content" id="toc-content-auto"></div>
             </div><article class="page single sk-single">
-            <header class="sk-single-head"><p class="sk-single-kicker"><a href="/categories/kafka/">kafka</a><span class="sk-single-kicker-sep">·</span><a href="/categories/openresty/">openresty</a><span class="sk-single-kicker-sep">·</span><a href="/categories/ubuntu/">ubuntu</a><span class="sk-single-kicker-sep">·</span><a href="/categories/nginx/">nginx</a></p><h1 class="single-title sk-single-title">部署openresty和kafka的数据采集系统</h1><div class="post-meta sk-single-meta">
-                    <div class="post-meta-line"><span class="post-author"><a href="https://www.mmfei.com/" title="Author" target="_blank" rel="noopener noreffer author" class="author"><i class="fas fa-user-circle fa-fw"></i>mmfei</a></span>
-                    </div>
-                    <div class="post-meta-line sk-single-meta-line"><i class="far fa-calendar-alt fa-fw"></i>&nbsp;<time datetime="2022-09-10">2022-09-10</time>&nbsp;<i class="fas fa-pencil-alt fa-fw"></i>&nbsp;约 222 字&nbsp;
-                        <i class="far fa-clock fa-fw"></i>&nbsp;预计阅读 1 分钟&nbsp;<span id="/2022/09/%E9%83%A8%E7%BD%B2openresty%E5%92%8Ckafka%E7%9A%84%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86%E7%B3%BB%E7%BB%9F/" class="leancloud_visitors" data-flag-title="部署openresty和kafka的数据采集系统">
-                                <i class="far fa-eye fa-fw"></i>&nbsp;<span class=leancloud-visitors-count></span>&nbsp;次阅读
-                            </span>&nbsp;</div>
-                </div>
+            <header class="sk-single-head"><p class="sk-single-kicker"><a href="/categories/kafka/">kafka</a><span class="sk-single-kicker-sep">·</span><a href="/categories/openresty/">openresty</a><span class="sk-single-kicker-sep">·</span><a href="/categories/ubuntu/">ubuntu</a><span class="sk-single-kicker-sep">·</span><a href="/categories/nginx/">nginx</a></p><h1 class="single-title sk-single-title">部署openresty和kafka的数据采集系统</h1><p class="post-meta sk-single-meta"><a class="author" href="https://www.mmfei.com/" rel="author">mmfei</a>
+                    <span class="sk-single-meta-sep" aria-hidden="true">·</span><time datetime="2022-09-10">2022-09-10</time><span class="sk-single-meta-sep" aria-hidden="true">·</span>
+                    <span>约 222 字</span>
+                    <span class="sk-single-meta-sep" aria-hidden="true">·</span>
+                    <span>1 分钟</span>
+                </p>
             </header><div class="featured-image sk-single-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
@@ -181,7 +179,7 @@ body[theme=dark] #header-desktop .menu-sub { background: #252627; border-color: 
         data-sizes="auto"
         alt="/images/posts/部署openresty和kafka的数据采集系统/featuredImage.png"
         title="/images/posts/部署openresty和kafka的数据采集系统/featuredImage.png" /></div><details class="sk-toc-fold" id="toc-static" data-testid="article-toc">
-                    <summary class="toc-title">目录</summary>
+                    <summary class="toc-title">目录<img src="/img/nav-chevron.svg" alt="" width="16" height="16"></summary>
                     <div class="toc-content" id="toc-content-static"><nav id="TableOfContents">
   <ul>
     <li><a href="#基于openrestyluakafka对日志进行实时的采集">基于Openresty+Lua+Kafka对日志进行实时的采集</a>
@@ -358,25 +356,15 @@ bin/kafka-console-consumer.sh --bootstrap-server localhost:19092 --topic testTop
         </section>
     </div>
 
-    <nav class="sk-nav" aria-label="文章导航"><a href="/2022/07/ubuntu%E5%AE%89%E8%A3%85php8.1%E5%92%8Cswoole/" class="sk-nav-btn sk-nav-prev" rel="prev" title="Ubuntu安装php8.1和swoole"><i class="fas fa-angle-left fa-fw"></i>Ubuntu安装php8.1和swoole</a>
-            <a href="/2022/09/mac%E5%AE%89%E8%A3%85clickhouse/" class="sk-nav-btn sk-nav-next" rel="next" title="Mac安装clickhouse">Mac安装clickhouse<i class="fas fa-angle-right fa-fw"></i></a></nav>
 </div>
 
-<section class="sk-related">
-                    <h2 class="sk-related-title">相关文章</h2>
-                    <div class="sk-related-grid"><a class="sk-related-card" href="/2022/01/%E7%BB%99openresty%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%9A%84%E9%9D%99%E6%80%81%E7%BD%91%E7%AB%99%E5%8A%A0%E4%B8%8A%E8%AE%BF%E9%97%AE%E5%AF%86%E7%A0%81/">
-                                    <span class="sk-related-card-title">给openresty服务器的静态网站加上访问密码</span>
-                                    <span class="sk-related-card-meta">2022-01-20openresty · host · website · nginx</span>
-                                </a><a class="sk-related-card" href="/2024/08/ubuntu%E5%AE%89%E8%A3%85redis/">
-                                    <span class="sk-related-card-title">在 Ubuntu 上用 apt 安装 Redis</span>
-                                    <span class="sk-related-card-meta">2024-08-07ubuntu · redis</span>
-                                </a><a class="sk-related-card" href="/2023/10/%E5%9C%A8ubuntu20%E5%AE%89%E8%A3%85protobuf%E5%AE%A2%E6%88%B7%E7%AB%AFevans/">
-                                    <span class="sk-related-card-title">在ubuntu20安装protobuf客户端evans</span>
-                                    <span class="sk-related-card-meta">2023-10-28ubuntu · protobuf · evans</span>
-                                </a></div>
-                </section><div id="comments"><div id="valine" class="comment"></div><noscript>
+<nav class="sk-reading" aria-label="相关阅读">
+                    <h2 class="sk-reading-title">相关阅读</h2>
+                    <div class="sk-reading-row"><a href="/2022/07/ubuntu%E5%AE%89%E8%A3%85php8.1%E5%92%8Cswoole/" rel="prev" title="Ubuntu安装php8.1和swoole">← 上一篇</a><a href="/2022/09/mac%E5%AE%89%E8%A3%85clickhouse/" rel="next" title="Mac安装clickhouse">下一篇 →</a></div>
+                </nav><section class="sk-comments" aria-label="评论">
+                    <h2 class="sk-comments-title">评论</h2><div id="comments"><div id="valine" class="comment"></div><noscript>
                 Please enable JavaScript to view the comments powered by <a href="https://valine.js.org/">Valine</a>.
-            </noscript></div></article>
+            </noscript></div></section></article>
     </div></div>
             </main><footer class="footer">
         <div class="footer-container"><div class="footer-line">由 <a href="https://gohugo.io/" target="_blank" rel="noopener noreffer" title="Hugo 0.83.1">Hugo</a> 强力驱动</div><div class="footer-line"><i class="far fa-copyright fa-fw"></i><span itemprop="copyrightYear">2021 - 2026</span><span class="author" itemprop="copyrightHolder">&nbsp;<a href="https://www.mmfei.com/" target="_blank">mmfei</a></span><span class="icp-splitter">&nbsp;|&nbsp;</span><br class="icp-br"/>

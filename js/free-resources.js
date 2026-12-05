@@ -3,7 +3,6 @@
   if (!root) return;
   var meta = document.getElementById("fr-meta");
   if (!meta) return;
-  var checked = meta.getAttribute("data-checked") || "";
   var buttons = root.querySelectorAll("[data-filter]");
   var cards = root.querySelectorAll("[data-category]");
 
@@ -23,8 +22,8 @@
       button.setAttribute("aria-pressed", on ? "true" : "false");
     });
     meta.textContent = key === "all"
-      ? count + " 条 · 最近核实 " + checked
-      : count + " 条 · " + label + " · 最近核实 " + checked;
+      ? count + " 条"
+      : count + " 条 · " + label;
   }
 
   Array.prototype.forEach.call(buttons, function (button) {

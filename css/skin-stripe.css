@@ -544,42 +544,62 @@ body:not([theme="dark"]) .sk-page a { text-decoration: none; }
 /* ---------- 详情页 ---------- */
 
 body:not([theme="dark"]) .sk-article {
+    --sk-ink: #161209;
+    --sk-ink-2: #273951;
+    --sk-mute: #625f59;
+    --sk-primary: #236d87;
+    --sk-primary-deep: #1b5670;
+    --sk-primary-sub: #c5d7e1;
+    --sk-canvas: #ffffff;
+    --sk-soft: #f7f7f5;
+    --sk-hairline: #dddcd7;
     width: 100%;
     max-width: 1120px;
     margin-inline: auto;
-    padding: 8px 0 40px;
+    padding: calc(3.5rem + 12px) 0 40px;
     display: grid;
-    grid-template-columns: 1fr;
-    gap: 0 32px;
+    grid-template-columns: minmax(0, 720px);
+    justify-content: center;
+    gap: 40px;
+    align-items: start;
+    font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
 }
 
-/* 宽屏：文章主栏 + 右侧目录侧栏，替代主题绝对定位浮层 */
+body:not([theme="dark"]) .sk-article .page {
+    width: 100%;
+    max-width: 720px;
+    margin-inline: auto;
+    padding-top: 0;
+}
+
+/* 宽屏：主栏和目录作为一组居中。无目录时主栏单独居中。 */
 @media (min-width: 961px) {
-    body:not([theme="dark"]) .sk-article {
-        grid-template-columns: minmax(0, 680px) 240px;
-        justify-content: start;
-        gap: 0 32px;
-        align-items: start;
+    body:not([theme="dark"]) .sk-article.sk-has-toc {
+        grid-template-columns: minmax(0, 720px) 220px;
+        justify-content: center;
     }
 
     body:not([theme="dark"]) .sk-single {
         order: 1;
         width: 100%;
-        max-width: 680px;
-        margin: 0;
-        justify-self: start;
+        max-width: 720px;
+        margin-inline: auto;
+        justify-self: center;
     }
 
-    body:not([theme="dark"]) #toc-auto {
+    body:not([theme="dark"]) .sk-has-toc #toc-auto {
         order: 2;
         position: sticky !important;
-        top: 5rem;
+        top: calc(3.5rem + 12px) !important;
         left: auto !important;
-        width: 240px !important;
-        max-width: none !important;
+        z-index: 20;
+        width: 220px !important;
+        max-width: 220px !important;
+        margin: 0;
         padding: 0 0 0 16px;
         border-left: 1px solid var(--sk-hairline);
         visibility: visible !important;
+        align-self: start;
     }
 
     body:not([theme="dark"]) .sk-toc-fold { display: none; }
@@ -633,9 +653,14 @@ body:not([theme="dark"]) .single-subtitle {
 body:not([theme="dark"]) .sk-single-meta {
     display: flex;
     flex-wrap: wrap;
-    gap: 6px 20px;
+    gap: 6px;
     align-items: center;
+    margin: 0;
     font-size: 13px;
+    color: var(--sk-mute);
+}
+
+body:not([theme="dark"]) .sk-single-meta-sep {
     color: var(--sk-mute);
 }
 
@@ -683,7 +708,78 @@ body:not([theme="dark"]) .sk-single-meta {
     min-width: 0;
     max-width: 100%;
 }
-body:not([theme="dark"]) .sk-article { overflow-x: auto; }
+body:not([theme="dark"]) .sk-article .content { overflow-x: auto; }
+
+body:not([theme="dark"]) .sk-article .content ul {
+    list-style: disc outside;
+}
+
+body:not([theme="dark"]) .sk-article .content ul > li {
+    list-style: disc outside;
+}
+
+body:not([theme="dark"]) .sk-article .content ul > li::before {
+    content: none !important;
+}
+
+body:not([theme="dark"]) .sk-article .content .header-mark::before {
+    content: none !important;
+}
+
+body:not([theme="dark"]) .sk-article #toc-auto .toc-content ul,
+body:not([theme="dark"]) .sk-article .sk-toc-fold .toc-content ul {
+    margin: 0;
+    padding-left: 0;
+    text-indent: 0;
+    list-style: none;
+}
+
+body:not([theme="dark"]) .sk-article #toc-auto .toc-content a::before,
+body:not([theme="dark"]) .sk-article .sk-toc-fold .toc-content a::before {
+    content: none !important;
+}
+
+body:not([theme="dark"]) .sk-article #toc-auto .toc-content a,
+body:not([theme="dark"]) .sk-article .sk-toc-fold .toc-content a {
+    display: block;
+    padding: 3px 0 3px 10px;
+    border-left: 2px solid transparent;
+    font-size: 13px;
+    line-height: 1.45;
+    color: var(--sk-mute);
+}
+
+body:not([theme="dark"]) .sk-article #toc-auto .toc-content a.active,
+body:not([theme="dark"]) .sk-article .sk-toc-fold .toc-content a.active {
+    border-left-color: var(--sk-primary);
+    color: var(--sk-ink);
+    font-weight: 600;
+}
+
+body:not([theme="dark"]) .sk-article #toc-auto .toc-title {
+    margin: 0 0 8px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--sk-mute);
+}
+
+body:not([theme="dark"]) .sk-toc-fold summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+body:not([theme="dark"]) .sk-toc-fold summary img {
+    width: 16px;
+    height: 16px;
+    transition: transform 160ms ease-out;
+}
+
+body:not([theme="dark"]) .sk-toc-fold[open] summary img {
+    transform: rotate(180deg);
+}
 
 body:not([theme="dark"]) .sk-toc-fold {
     margin: 0 0 24px;
@@ -879,58 +975,96 @@ body:not([theme="dark"]) .sk-article .sk-nav-next {
     body:not([theme="dark"]) .sk-article .sk-nav-next { grid-column: 1; }
 }
 
-/* ---------- 相关文章 ---------- */
+/* ---------- 相关阅读 / 评论 ---------- */
 
-body:not([theme="dark"]) .sk-related {
+body:not([theme="dark"]) .sk-reading {
     margin-top: 32px;
     padding-top: 24px;
     border-top: 1px solid var(--sk-hairline);
 }
 
-body:not([theme="dark"]) .sk-related-title {
+body:not([theme="dark"]) .sk-reading-title,
+body:not([theme="dark"]) .sk-comments-title {
     margin: 0 0 14px;
     font-size: 18px;
     font-weight: 700;
     color: var(--sk-ink);
 }
 
-body:not([theme="dark"]) .sk-related-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 12px;
-}
-
-@media (min-width: 720px) {
-    body:not([theme="dark"]) .sk-related-grid { grid-template-columns: repeat(3, 1fr); }
-}
-
-body:not([theme="dark"]) .sk-related-card {
+body:not([theme="dark"]) .sk-reading-row {
     display: flex;
-    flex-direction: column;
-    gap: 6px;
-    padding: 16px;
-    border: 1px solid var(--sk-hairline);
-    border-radius: var(--sk-radius-md);
-    background: var(--sk-canvas);
-    text-decoration: none;
-    transition: border-color 0.2s ease, box-shadow 0.2s ease;
-}
-
-body:not([theme="dark"]) .sk-related-card:hover {
-    border-color: var(--sk-primary-sub);
-    box-shadow: var(--sk-shadow-l1);
-}
-
-body:not([theme="dark"]) .sk-related-card-title {
-    font-size: 15px;
+    justify-content: space-between;
+    gap: 16px;
+    font-size: 14px;
     font-weight: 600;
-    line-height: 1.5;
-    color: var(--sk-ink);
 }
 
-body:not([theme="dark"]) .sk-related-card-meta {
-    font-size: 13px;
-    color: var(--sk-mute);
+body:not([theme="dark"]) .sk-reading-row a {
+    color: var(--sk-primary);
+}
+
+body:not([theme="dark"]) .sk-reading-row a:hover {
+    text-decoration: underline;
+}
+
+body:not([theme="dark"]) .sk-comments {
+    margin-top: 32px;
+    padding-top: 24px;
+    border-top: 1px solid var(--sk-hairline);
+}
+
+/* 暗色同样居中，目录停在顶栏下面。 */
+body[theme="dark"] .sk-article {
+    width: 100%;
+    max-width: 1120px;
+    margin-inline: auto;
+    padding: calc(3.5rem + 12px) 0 40px;
+    display: grid;
+    grid-template-columns: minmax(0, 720px);
+    justify-content: center;
+    gap: 40px;
+    align-items: start;
+}
+
+body[theme="dark"] .sk-article .page {
+    width: 100%;
+    max-width: 720px;
+    margin-inline: auto;
+    padding-top: 0;
+}
+
+@media (min-width: 961px) {
+    body[theme="dark"] .sk-article.sk-has-toc {
+        grid-template-columns: minmax(0, 720px) 220px;
+        justify-content: center;
+    }
+
+    body[theme="dark"] .sk-single {
+        justify-self: center;
+    }
+
+    body[theme="dark"] .sk-has-toc #toc-auto {
+        position: sticky !important;
+        top: calc(3.5rem + 12px) !important;
+        left: auto !important;
+        z-index: 20;
+        width: 220px !important;
+        max-width: 220px !important;
+        visibility: visible !important;
+    }
+
+    body[theme="dark"] .sk-toc-fold { display: none; }
+}
+
+body[theme="dark"] .sk-article .content ul,
+body[theme="dark"] .sk-article .content ul > li {
+    list-style: disc outside;
+}
+
+body[theme="dark"] .sk-article .content ul > li::before,
+body[theme="dark"] .sk-article .content .header-mark::before,
+body[theme="dark"] .sk-article .toc-content a::before {
+    content: none !important;
 }
 
 /* ---------- 分类 / 标签列表 ---------- */
