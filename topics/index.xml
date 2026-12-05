@@ -15,7 +15,7 @@
       <pubDate>Thu, 19 Nov 2026 20:15:00 +0700</pubDate>
       <author>wlfkongl@gmail.com (mmfei)</author>
       <guid>https://www.mmfei.com/topics/video-processing/</guid>
-      <description>从任务提交到媒体处理、再到视频交付，最容易出问题的不是一个API怎么调用，而是失败后是否重复提交、媒体流是否选错、播放列表和片段是否都受保护</description>
+      <description>视频任务与交付：三个可独立复现的技术示例 从任务提交到媒体处理、再到视频交付，最容易出问题的不是一个 API 怎么调用，而是失败后是否重复提交、媒体流</description>
     </item>
     
   </channel>

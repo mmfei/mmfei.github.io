@@ -10,7 +10,7 @@
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://www.mmfei.com/topics/video-processing/" /><meta property="og:image" content="https://www.mmfei.com/images/avatar.jpg"/><meta property="article:section" content="topics" />
 <meta property="article:published_time" content="2026-11-19T20:15:00&#43;07:00" />
-<meta property="article:modified_time" content="2026-11-19T13:53:34&#43;00:00" />
+<meta property="article:modified_time" content="2026-12-05T07:41:51&#43;00:00" />
 
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:image" content="https://www.mmfei.com/images/avatar.jpg"/>
@@ -144,26 +144,85 @@ body[theme=dark] #header-desktop .menu-sub { background: #252627; border-color: 
 })();
 </script>
 <main class="main">
-                <div class="container"><div class="page single special"><h1 class="single-title animated pulse faster">视频任务与交付：三个可独立复现的技术示例</h1><div class="content" id="content"><p>从任务提交到媒体处理、再到视频交付，最容易出问题的不是一个API怎么调用，而是失败后是否重复提交、媒体流是否选错、播放列表和片段是否都受保护。本专题用三个小实验分别解释这些问题。它们不是已经打通的端到端生产流水线，也没有调用真实付费AI服务。</p>
-<h2 id="先选你要解决的问题">先选你要解决的问题</h2>
-<h3 id="1-提交后重试会不会重复产生副作用">1. 提交后重试，会不会重复产生副作用？</h3>
-<p>阅读 <a href="https://www.mmfei.com/2026/11/python-sqlite%e8%a7%86%e9%a2%91%e4%bb%bb%e5%8a%a1%e9%98%9f%e5%88%97/" target="_blank" rel="noopener noreffer">Python＋SQLite视频任务队列</a>。前置知识是Python与基本SQL，运行只需Python标准库。看提交幂等、租约超时、陈旧确认及重试上限。这里的外部服务是独立SQLite模拟，done不表示成片完成；分布式队列与真实供应商接口不在验证范围。</p>
-<h3 id="2-为什么字幕缺字或者音轨与画面时长不一致">2. 为什么字幕缺字，或者音轨与画面时长不一致？</h3>
-<p>阅读 <a href="https://www.mmfei.com/2026/11/ffmpeg%e5%90%88%e6%88%90%e5%ad%97%e5%b9%95%e4%b8%8e%e9%9f%b3%e8%bd%a8/" target="_blank" rel="noopener noreffer">FFmpeg合成字幕与音轨</a>。准备支持libass的FFmpeg与指定中文字体，理解-map选流、烧录字幕、短音补静音和ffprobe核验。素材全部合成，不评价真实配音或播放器效果。若字体检查失败，先解决依赖，不忽略错误强行继续。</p>
-<h3 id="3-m3u8有签名为什么片段仍能被直接访问">3. m3u8有签名，为什么片段仍能被直接访问？</h3>
-<p>阅读 <a href="https://www.mmfei.com/2026/11/ffmpeg-hls%e5%88%87%e7%89%87%e4%b8%8e%e7%ad%be%e5%90%8d%e9%89%b4%e6%9d%83/" target="_blank" rel="noopener noreffer">FFmpeg HLS切片与签名鉴权</a>。需要基础HTTP与Python知识，先理解VOD列表、TS片段与关键帧，再验证逐资源HMAC、过期、篡改及Range。仅验证localhost，不代表生产CDN、浏览器、DRM或付费权益链路通过。</p>
-<h2 id="建议阅读顺序">建议阅读顺序</h2>
-<p>按“任务调度→媒体后处理→分发鉴权”理解职责，但每个示例都可以单独运行，无需先把三个项目接起来。若只排查字幕或播放鉴权，可直接进入对应一篇。</p>
-<h2 id="下载与版本">下载与版本</h2>
-<p>运行步骤与依赖见各篇教程。版本表只列有证据的测试范围，其他环境尚未验证。</p>
-<h2 id="示例版本与验证边界">示例版本与验证边界</h2>
-<table>
+                <div class="container"><link rel="stylesheet" href="/css/topic.css">
+<div class="tp" data-testid="video-topic"><header class="tp-hero">
+<h1>视频任务与交付：三个可独立复现的技术示例</h1>
+<p>从任务提交到媒体处理、再到视频交付，最容易出问题的不是一个 API 怎么调用，而是失败后是否重复提交、媒体流是否选错、播放列表和片段是否都受保护。本专题用三个小实验分别解释这些问题。它们不是已经打通的端到端生产流水线，也没有调用真实付费 AI 服务。</p>
+</header>
+<div class="tp-cards">
+<article class="tp-card">
+<div class="tp-cover">
+<img class="tp-cover-d" src="/img/topics/cover-queue.svg" width="320" height="180" alt="">
+<img class="tp-cover-m" src="/img/topics/cover-queue-mobile.svg" width="320" height="180" alt="">
+</div>
+<div class="tp-card-copy">
+<h2>提交后重试，会不会重复产生副作用？</h2>
+<p>看提交幂等、租约超时、陈旧确认及重试上限。前置 Python 与基本 SQL，标准库即可。<span class="tp-only-d">外部服务是独立 SQLite 模拟。</span></p>
+<a class="tp-btn" href="/2026/11/python-sqlite视频任务队列/">阅读文章<span aria-hidden="true">→</span></a>
+</div>
+</article>
+<article class="tp-card">
+<div class="tp-cover">
+<img class="tp-cover-d" src="/img/topics/cover-subtitle.svg" width="200" height="112" alt="">
+<img class="tp-cover-m" src="/img/topics/cover-subtitle-mobile.svg" width="328" height="140" alt="">
+</div>
+<div class="tp-card-copy">
+<h2>为什么字幕缺字，或者音轨与画面时长不一致？</h2>
+<p>理解 -map 选流、烧录字幕、短音补静音和 ffprobe 核验。需支持 libass 的 FFmpeg 与指定中文字体。</p>
+<a class="tp-btn" href="/2026/11/ffmpeg合成字幕与音轨/">阅读文章<span aria-hidden="true">→</span></a>
+</div>
+</article>
+<article class="tp-card">
+<div class="tp-cover">
+<img class="tp-cover-d" src="/img/topics/cover-hls.svg" width="200" height="112" alt="">
+<img class="tp-cover-m" src="/img/topics/cover-hls-mobile.svg" width="328" height="140" alt="">
+</div>
+<div class="tp-card-copy">
+<h2>m3u8有签名，为什么片段仍能被直接访问？</h2>
+<p>先理解 VOD 列表、TS 片段与关键帧，再验证逐资源 HMAC、过期、篡改及 Range。</p>
+<a class="tp-btn" href="/2026/11/ffmpeg-hls切片与签名鉴权/">阅读文章<span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div>
+<section class="tp-section tp-order" aria-labelledby="tp-order-title">
+<h2 id="tp-order-title">建议阅读顺序</h2>
+<p>按「任务调度 → 媒体后处理 → 分发鉴权」理解职责；每个示例都可单独运行。<span class="tp-only-d">若只排查字幕或播放鉴权，可直接进入对应一篇。</span></p>
+<ol class="tp-steps">
+<li>
+<span class="tp-num">1</span>
+<span class="tp-step-text">
+<span class="tp-step-title">任务调度</span>
+<span class="tp-step-sub">SQLite 任务队列</span>
+</span>
+</li>
+<li>
+<span class="tp-num">2</span>
+<span class="tp-step-text">
+<span class="tp-step-title">媒体后处理</span>
+<span class="tp-step-sub">字幕与音轨</span>
+</span>
+</li>
+<li>
+<span class="tp-num">3</span>
+<span class="tp-step-text">
+<span class="tp-step-title">分发鉴权</span>
+<span class="tp-step-sub">HLS 切片与签名</span>
+</span>
+</li>
+</ol>
+</section>
+<section class="tp-section" aria-labelledby="tp-files-title">
+<h2 id="tp-files-title">下载与版本</h2>
+<p>运行步骤与依赖见各篇教程。下表只列有证据的测试范围<span class="tp-only-d">，其他环境尚未验证</span>。</p>
+<h3>示例版本与验证边界</h3>
+<div class="tp-table-wrap">
+<table class="tp-table">
 <thead>
 <tr>
-<th>示例</th>
-<th>已有实际测试记录</th>
-<th>关键依赖</th>
-<th>未覆盖与失败边界</th>
+<th scope="col">示例</th>
+<th scope="col">已有实际测试记录</th>
+<th scope="col">关键依赖</th>
+<th scope="col">未覆盖与失败边界</th>
 </tr>
 </thead>
 <tbody>
@@ -187,18 +246,46 @@ body[theme=dark] #header-desktop .menu-sub { background: #252627; border-color: 
 </tr>
 </tbody>
 </table>
-<p>核验记录日期为2026-11-19。以上为现有脚本历史实测，重新打包不扩大支持范围。Windows/macOS及未列版本标为未验证；“官方支持”若后续加入，须逐条附官方版本来源，与实测分开。</p>
-<h2 id="示例包">示例包</h2>
-<p>下面三个地址是同一版下载包。解压后按包内说明运行。上面的版本表是此前已审的历史记录，这一节不改那张表，也不把本轮结果写成 7.1.5 或 Python 3.13.5。</p>
-<p>2026-11-19 从这一版解压目录隔离运行：Python 3.12.3。队列 19 项通过。字幕与音轨在 FFmpeg 6.1.1-3ubuntu5、<code>fc-match</code> 精确返回 Noto Sans CJK SC 时 11 项通过；没有听音，静帧没有做画面阅读，缺字体的默认环境没有重做。HLS 在同一 FFmpeg 与 Python 下 23 项通过，只覆盖本地 TS VOD 和 127.0.0.1 HMAC。</p>
-<ul>
-<li><a href="/downloads/examples/sqlite-task-queue/20261119.1/sqlite-task-queue-20261119.1.zip" rel="">SQLite 任务队列</a>，整包 SHA-256 <code>b4c36e5f6681d0f417e67daaaa35d66cd20f59edd9c85ea28fd2b59557d8d957</code></li>
-<li><a href="/downloads/examples/ffmpeg-subtitle-audio/20261119.1/ffmpeg-subtitle-audio-20261119.1.zip" rel="">字幕与音轨</a>，整包 SHA-256 <code>f92c7f08b7391bc10b71f8477b36d5dc1afd4db86093c971c2a4360a491cf2e7</code></li>
-<li><a href="/downloads/examples/hls-signed-vod/20261119.1/hls-signed-vod-20261119.1.zip" rel="">HLS 鉴权</a>，整包 SHA-256 <code>7cba92041e136b9f6fac5452a6af592acf43cdfe7fd33ad0cdb684fc0e3cb8e1</code></li>
-</ul>
-</div><div id="comments"><div id="valine" class="comment"></div><noscript>
-                Please enable JavaScript to view the comments powered by <a href="https://valine.js.org/">Valine</a>.
-            </noscript></div></div></div>
+</div>
+<div class="tp-versions-m">
+<article>
+<h3>SQLite任务队列</h3>
+<p>测试：Python3.13.5，19断言</p>
+<p>依赖：标准库sqlite3</p>
+<p>边界：非真实模型/崩溃/负载；其他运行时未验证</p>
+</article>
+<article>
+<h3>字幕音轨</h3>
+<p>测试：FFmpeg7.1.5/Python3.13.5，11断言</p>
+<p>依赖：libx264/AAC/libass、Fontconfig、Noto Sans CJK SC</p>
+<p>边界：缺字体曾失败；未听音；无浏览器/CDN</p>
+</article>
+<article>
+<h3>HLS鉴权</h3>
+<p>测试：FFmpeg7.1.5/Python3.13.5，23断言</p>
+<p>依赖：libx264/AAC/HLS、Python标准库</p>
+<p>边界：仅本地TS VOD与localhost；无CDN/DRM/订单</p>
+</article>
+</div>
+</section>
+<section class="tp-pack" aria-labelledby="tp-pack-title">
+<h3 id="tp-pack-title">示例包</h3>
+<p class="tp-only-d">下面三个入口是同一版下载包。点按钮下载，解压后按包内说明运行。</p>
+<p class="tp-only-m">同一版下载包，点按钮下载，解压后按包内说明运行。</p>
+<div class="tp-pack-item">
+<a class="tp-btn tp-btn-file" href="/downloads/examples/sqlite-task-queue/20261119.1/sqlite-task-queue-20261119.1.zip" download="sqlite-task-queue-20261119.1.zip">下载 sqlite-task-queue-20261119.1.zip</a>
+<p class="tp-sha">SHA-256 b4c36e5f6681d0f417e67daaaa35d66cd20f59edd9c85ea28fd2b59557d8d957</p>
+</div>
+<div class="tp-pack-item">
+<a class="tp-btn tp-btn-file" href="/downloads/examples/ffmpeg-subtitle-audio/20261119.1/ffmpeg-subtitle-audio-20261119.1.zip" download="ffmpeg-subtitle-audio-20261119.1.zip">下载 ffmpeg-subtitle-audio-20261119.1.zip</a>
+<p class="tp-sha">SHA-256 f92c7f08b7391bc10b71f8477b36d5dc1afd4db86093c971c2a4360a491cf2e7</p>
+</div>
+<div class="tp-pack-item">
+<a class="tp-btn tp-btn-file" href="/downloads/examples/hls-signed-vod/20261119.1/hls-signed-vod-20261119.1.zip" download="hls-signed-vod-20261119.1.zip">下载 hls-signed-vod-20261119.1.zip</a>
+<p class="tp-sha">SHA-256 7cba92041e136b9f6fac5452a6af592acf43cdfe7fd33ad0cdb684fc0e3cb8e1</p>
+</div>
+</section>
+</div></div>
             </main><footer class="footer">
         <div class="footer-container"><div class="footer-line">由 <a href="https://gohugo.io/" target="_blank" rel="noopener noreffer" title="Hugo 0.83.1">Hugo</a> 强力驱动</div><div class="footer-line"><i class="far fa-copyright fa-fw"></i><span itemprop="copyrightYear">2021 - 2026</span><span class="author" itemprop="copyrightHolder">&nbsp;<a href="https://www.mmfei.com/" target="_blank">mmfei</a></span><span class="icp-splitter">&nbsp;|&nbsp;</span><br class="icp-br"/>
                     <span class="icp"><a href='https://beian.miit.gov.cn/' target='_blank' >粤ICP备15086948号-1</a></span></div>
@@ -210,7 +297,7 @@ body[theme=dark] #header-desktop .menu-sub { background: #252627; border-color: 
             </a><a href="#" id="view-comments" class="fixed-button" title="查看评论">
                 <i class="fas fa-comment fa-fw"></i>
             </a>
-        </div><link rel="stylesheet" href="/lib/valine/valine.min.css"><link rel="stylesheet" href="/css/skin-stripe.css"><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/valine@1.4.14/dist/Valine.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/smooth-scroll@16.1.3/dist/smooth-scroll.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/lazysizes@5.2.2/lazysizes.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/clipboard@2.0.6/dist/clipboard.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/sharer.js@0.4.0/sharer.min.js"></script><script type="text/javascript">window.config={"code":{"copyTitle":"复制到剪贴板","maxShownLines":-1},"comment":{"valine":{"appId":"agrUIy35wmii07cPfX0p0UWx-MdYXbMMI","appKey":"xNDv6FEmi9xqlsf6out3W5c6","avatar":"mp","el":"#valine","emojiCDN":"https://cdn.jsdelivr.net/npm/emoji-datasource-google@5.0.1/img/google/64/","emojiMaps":{"100":"1f4af.png","alien":"1f47d.png","anger":"1f4a2.png","angry":"1f620.png","anguished":"1f627.png","astonished":"1f632.png","black_heart":"1f5a4.png","blue_heart":"1f499.png","blush":"1f60a.png","bomb":"1f4a3.png","boom":"1f4a5.png","broken_heart":"1f494.png","brown_heart":"1f90e.png","clown_face":"1f921.png","cold_face":"1f976.png","cold_sweat":"1f630.png","confounded":"1f616.png","confused":"1f615.png","cry":"1f622.png","crying_cat_face":"1f63f.png","cupid":"1f498.png","dash":"1f4a8.png","disappointed":"1f61e.png","disappointed_relieved":"1f625.png","dizzy":"1f4ab.png","dizzy_face":"1f635.png","drooling_face":"1f924.png","exploding_head":"1f92f.png","expressionless":"1f611.png","face_vomiting":"1f92e.png","face_with_cowboy_hat":"1f920.png","face_with_hand_over_mouth":"1f92d.png","face_with_head_bandage":"1f915.png","face_with_monocle":"1f9d0.png","face_with_raised_eyebrow":"1f928.png","face_with_rolling_eyes":"1f644.png","face_with_symbols_on_mouth":"1f92c.png","face_with_thermometer":"1f912.png","fearful":"1f628.png","flushed":"1f633.png","frowning":"1f626.png","ghost":"1f47b.png","gift_heart":"1f49d.png","green_heart":"1f49a.png","grimacing":"1f62c.png","grin":"1f601.png","grinning":"1f600.png","hankey":"1f4a9.png","hear_no_evil":"1f649.png","heart":"2764-fe0f.png","heart_decoration":"1f49f.png","heart_eyes":"1f60d.png","heart_eyes_cat":"1f63b.png","heartbeat":"1f493.png","heartpulse":"1f497.png","heavy_heart_exclamation_mark_ornament":"2763-fe0f.png","hole":"1f573-fe0f.png","hot_face":"1f975.png","hugging_face":"1f917.png","hushed":"1f62f.png","imp":"1f47f.png","innocent":"1f607.png","japanese_goblin":"1f47a.png","japanese_ogre":"1f479.png","joy":"1f602.png","joy_cat":"1f639.png","kiss":"1f48b.png","kissing":"1f617.png","kissing_cat":"1f63d.png","kissing_closed_eyes":"1f61a.png","kissing_heart":"1f618.png","kissing_smiling_eyes":"1f619.png","laughing":"1f606.png","left_speech_bubble":"1f5e8-fe0f.png","love_letter":"1f48c.png","lying_face":"1f925.png","mask":"1f637.png","money_mouth_face":"1f911.png","nauseated_face":"1f922.png","nerd_face":"1f913.png","neutral_face":"1f610.png","no_mouth":"1f636.png","open_mouth":"1f62e.png","orange_heart":"1f9e1.png","partying_face":"1f973.png","pensive":"1f614.png","persevere":"1f623.png","pleading_face":"1f97a.png","pouting_cat":"1f63e.png","purple_heart":"1f49c.png","rage":"1f621.png","relaxed":"263a-fe0f.png","relieved":"1f60c.png","revolving_hearts":"1f49e.png","right_anger_bubble":"1f5ef-fe0f.png","robot_face":"1f916.png","rolling_on_the_floor_laughing":"1f923.png","scream":"1f631.png","scream_cat":"1f640.png","see_no_evil":"1f648.png","shushing_face":"1f92b.png","skull":"1f480.png","skull_and_crossbones":"2620-fe0f.png","sleeping":"1f634.png","sleepy":"1f62a.png","slightly_frowning_face":"1f641.png","slightly_smiling_face":"1f642.png","smile":"1f604.png","smile_cat":"1f638.png","smiley":"1f603.png","smiley_cat":"1f63a.png","smiling_face_with_3_hearts":"1f970.png","smiling_imp":"1f608.png","smirk":"1f60f.png","smirk_cat":"1f63c.png","sneezing_face":"1f927.png","sob":"1f62d.png","space_invader":"1f47e.png","sparkling_heart":"1f496.png","speak_no_evil":"1f64a.png","speech_balloon":"1f4ac.png","star-struck":"1f929.png","stuck_out_tongue":"1f61b.png","stuck_out_tongue_closed_eyes":"1f61d.png","stuck_out_tongue_winking_eye":"1f61c.png","sunglasses":"1f60e.png","sweat":"1f613.png","sweat_drops":"1f4a6.png","sweat_smile":"1f605.png","thinking_face":"1f914.png","thought_balloon":"1f4ad.png","tired_face":"1f62b.png","triumph":"1f624.png","two_hearts":"1f495.png","unamused":"1f612.png","upside_down_face":"1f643.png","weary":"1f629.png","white_frowning_face":"2639-fe0f.png","white_heart":"1f90d.png","wink":"1f609.png","woozy_face":"1f974.png","worried":"1f61f.png","yawning_face":"1f971.png","yellow_heart":"1f49b.png","yum":"1f60b.png","zany_face":"1f92a.png","zipper_mouth_face":"1f910.png","zzz":"1f4a4.png"},"enableQQ":false,"highlight":true,"lang":"zh-cn","pageSize":10,"placeholder":"你的评论 ...","recordIP":true,"serverURLs":"https://agruiy35.api.lncldglobal.com","visitor":true}}};</script><script type="text/javascript" src="/js/theme.min.js"></script><script type="text/javascript">
+        </div><link rel="stylesheet" href="/css/skin-stripe.css"><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/smooth-scroll@16.1.3/dist/smooth-scroll.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/lazysizes@5.2.2/lazysizes.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/clipboard@2.0.6/dist/clipboard.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/sharer.js@0.4.0/sharer.min.js"></script><script type="text/javascript">window.config={"code":{"copyTitle":"复制到剪贴板","maxShownLines":-1}};</script><script type="text/javascript" src="/js/theme.min.js"></script><script type="text/javascript">
             window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());
             gtag('config', 'G-JC9GDLXKD6', { 'anonymize_ip': true });
         </script><script type="text/javascript" src="https://www.googletagmanager.com/gtag/js?id=G-JC9GDLXKD6" async></script><link rel="stylesheet" href="/pagefind/pagefind-ui.css">
