@@ -1,0 +1,15 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Clideo - 标签 - 木木飞</title>
+        <link>https://www.mmfei.com/tags/clideo/</link>
+        <description>Clideo - 标签 - 木木飞</description>
+        <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
+            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Sun, 06 Dec 2026 09:49:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/tags/clideo/" rel="self" type="application/rss+xml" /><item>
+    <title>在线压缩视频：用网页工具把短视频体积压小（实测）</title>
+    <link>https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E5%8E%8B%E7%BC%A9%E8%A7%86%E9%A2%91%E5%85%8D%E8%B4%B9freeconvert/</link>
+    <pubDate>Sun, 06 Dec 2026 09:49:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E5%8E%8B%E7%BC%A9%E8%A7%86%E9%A2%91%E5%85%8D%E8%B4%B9freeconvert/</guid>
+    <description><![CDATA[手里是一段短视频，想先压小再发送或上传，但不想先装软件，也不想为转一次去注册。这篇按本机实测，走通 FreeConvert 的网页版「Video Compressor]]></description>
+</item></channel>
+</rss>

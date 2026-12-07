@@ -11,7 +11,13 @@
 - [RSS 订阅](https://www.mmfei.com/index.xml): 站点 RSS Feed
 - [JSON Feed](https://www.mmfei.com/index.json): 结构化订阅
 
-## 文章索引（共 103 篇）
+## 文章索引（共 109 篇）
+- [PDF 删除其中一页：用网页工具去掉多余页并保留一份文件（实测）](https://www.mmfei.com/2026/12/pdf%E5%88%A0%E9%99%A4%E5%85%B6%E4%B8%AD%E4%B8%80%E9%A1%B5%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/) — 2026-12-07 · 分类: 办公效率 · 标签: PDF删除页面, PDF24, 免费工具, 在线工具
+- [JPG 转 PNG 免费在线：用网页工具把照片转成 PNG（实测）](https://www.mmfei.com/2026/12/jpg%E8%BD%ACpng%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/) — 2026-12-07 · 分类: 办公效率 · 标签: JPG转PNG, CloudConvert, 免费工具, 在线工具
+- [用网页把会议笔记整理成纪要：免登录把草稿变成可核对的要点（实测）](https://www.mmfei.com/2026/12/%E7%94%A8%E7%BD%91%E9%A1%B5%E6%8A%8A%E4%BC%9A%E8%AE%AE%E7%AC%94%E8%AE%B0%E6%95%B4%E7%90%86%E6%88%90%E7%BA%AA%E8%A6%81duckai/) — 2026-12-06 · 分类: AI · 标签: 会议纪要, AI整理会议记录, Duck.ai, DuckDuckGo, AI实践
+- [在线压缩视频：用网页工具把短视频体积压小（实测）](https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E5%8E%8B%E7%BC%A9%E8%A7%86%E9%A2%91%E5%85%8D%E8%B4%B9freeconvert/) — 2026-12-06 · 分类: 办公效率 · 标签: 在线压缩视频, FreeConvert, Clideo, Ezgif, 免费工具, 在线工具
+- [视频提取音频：用网页工具把短视频里的声音存成 MP3（实测）](https://www.mmfei.com/2026/12/%E8%A7%86%E9%A2%91%E6%8F%90%E5%8F%96%E9%9F%B3%E9%A2%91%E8%BD%ACmp3%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFezgif/) — 2026-12-06 · 分类: 办公效率 · 标签: 视频提取音频, 视频转MP3, Ezgif, CloudConvert, 免费工具, 在线工具
+- [从 PDF 提取图片：用网页工具取出嵌在文档里的原图（实测）](https://www.mmfei.com/2026/12/%E4%BB%8Epdf%E6%8F%90%E5%8F%96%E5%9B%BE%E7%89%87%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/) — 2026-12-06 · 分类: 办公效率 · 标签: PDF提取图片, PDF24, iLovePDF, 免费工具, 在线工具
 - [Excel 转 CSV 免费在线：用网页工具把表格导出成逗号分隔文件（实测）](https://www.mmfei.com/2026/12/excel%E8%BD%ACcsv%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/) — 2026-12-06 · 分类: 办公效率 · 标签: Excel转CSV, CloudConvert, Convertio, 免费工具, 在线工具
 - [网页版音频转文字：用浏览器把短录音转成可核对的文字（实测）](https://www.mmfei.com/2026/12/%E7%BD%91%E9%A1%B5%E7%89%88%E9%9F%B3%E9%A2%91%E8%BD%AC%E6%96%87%E5%AD%97whisper/) — 2026-12-04 · 分类: AI · 标签: 音频转文字, 语音转文字, 录音转文字, Whisper, Hugging Face, AI实践
 - [在线旋转照片：用网页工具把方向不对的图片转正（实测）](https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E6%97%8B%E8%BD%AC%E7%85%A7%E7%89%87iloveimg/) — 2026-12-04 · 分类: 办公效率 · 标签: 图片旋转在线, 在线旋转照片, iLoveIMG, 免费工具, 在线工具

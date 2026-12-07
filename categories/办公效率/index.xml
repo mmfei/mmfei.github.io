@@ -4,7 +4,42 @@
         <link>https://www.mmfei.com/categories/%E5%8A%9E%E5%85%AC%E6%95%88%E7%8E%87/</link>
         <description>办公效率 - 分类 - 木木飞</description>
         <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
-            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Sun, 06 Dec 2026 09:20:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/categories/%E5%8A%9E%E5%85%AC%E6%95%88%E7%8E%87/" rel="self" type="application/rss+xml" /><item>
+            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Mon, 07 Dec 2026 09:18:30 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/categories/%E5%8A%9E%E5%85%AC%E6%95%88%E7%8E%87/" rel="self" type="application/rss+xml" /><item>
+    <title>PDF 删除其中一页：用网页工具去掉多余页并保留一份文件（实测）</title>
+    <link>https://www.mmfei.com/2026/12/pdf%E5%88%A0%E9%99%A4%E5%85%B6%E4%B8%AD%E4%B8%80%E9%A1%B5%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/</link>
+    <pubDate>Mon, 07 Dec 2026 09:18:30 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/pdf%E5%88%A0%E9%99%A4%E5%85%B6%E4%B8%AD%E4%B8%80%E9%A1%B5%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/</guid>
+    <description><![CDATA[手里是一份多页 PDF，只想去掉其中一页（比如空白页或多余页），下载后仍是一份文件，而不是拆成好几份，就需要用删页，而不是拆分。这篇按本机实测]]></description>
+</item><item>
+    <title>JPG 转 PNG 免费在线：用网页工具把照片转成 PNG（实测）</title>
+    <link>https://www.mmfei.com/2026/12/jpg%E8%BD%ACpng%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</link>
+    <pubDate>Mon, 07 Dec 2026 09:18:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/jpg%E8%BD%ACpng%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</guid>
+    <description><![CDATA[手里是一张普通的 JPG，想转成 PNG 再发给只要这种格式的人，或者插入只能接受 PNG 的地方，就需要先转格式。这篇按本机实测，走通 CloudConvert 的网页版「JPG to P]]></description>
+</item><item>
+    <title>在线压缩视频：用网页工具把短视频体积压小（实测）</title>
+    <link>https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E5%8E%8B%E7%BC%A9%E8%A7%86%E9%A2%91%E5%85%8D%E8%B4%B9freeconvert/</link>
+    <pubDate>Sun, 06 Dec 2026 09:49:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E5%8E%8B%E7%BC%A9%E8%A7%86%E9%A2%91%E5%85%8D%E8%B4%B9freeconvert/</guid>
+    <description><![CDATA[手里是一段短视频，想先压小再发送或上传，但不想先装软件，也不想为转一次去注册。这篇按本机实测，走通 FreeConvert 的网页版「Video Compressor]]></description>
+</item><item>
+    <title>视频提取音频：用网页工具把短视频里的声音存成 MP3（实测）</title>
+    <link>https://www.mmfei.com/2026/12/%E8%A7%86%E9%A2%91%E6%8F%90%E5%8F%96%E9%9F%B3%E9%A2%91%E8%BD%ACmp3%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFezgif/</link>
+    <pubDate>Sun, 06 Dec 2026 09:38:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/%E8%A7%86%E9%A2%91%E6%8F%90%E5%8F%96%E9%9F%B3%E9%A2%91%E8%BD%ACmp3%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFezgif/</guid>
+    <description><![CDATA[手里是一段很短的视频，只想把里面的声音存成可以播放的 MP3，发给只要音频的人或留作备查，就需要先把音轨取出来。这篇按本机实测，走通 Ezgif 的网页版]]></description>
+</item><item>
+    <title>从 PDF 提取图片：用网页工具取出嵌在文档里的原图（实测）</title>
+    <link>https://www.mmfei.com/2026/12/%E4%BB%8Epdf%E6%8F%90%E5%8F%96%E5%9B%BE%E7%89%87%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/</link>
+    <pubDate>Sun, 06 Dec 2026 09:28:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/%E4%BB%8Epdf%E6%8F%90%E5%8F%96%E5%9B%BE%E7%89%87%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/</guid>
+    <description><![CDATA[PDF 里嵌着的图片，有时只想把原图单独存下来，而不是把整一页（连同页边和文字）存成一张图。这篇按本机实测，走通 PDF24 网页版「从PDF文件中提取图像」]]></description>
+</item><item>
     <title>Excel 转 CSV 免费在线：用网页工具把表格导出成逗号分隔文件（实测）</title>
     <link>https://www.mmfei.com/2026/12/excel%E8%BD%ACcsv%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</link>
     <pubDate>Sun, 06 Dec 2026 09:20:00 &#43;0700</pubDate>
@@ -39,40 +74,5 @@
     <author>作者</author>
     <guid>https://www.mmfei.com/2026/12/csv%E8%BD%ACexcel%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</guid>
     <description><![CDATA[手里是一份用逗号分隔的 CSV，想在 Excel 里继续改、筛选或发给同事，就需要先转成 xlsx。这篇按本机实测，走通 CloudConvert 的网页版「CSV to XLSX」：不用]]></description>
-</item><item>
-    <title>PDF 转 PPT 免费在线：用网页工具把讲义转成 PPT（实测）</title>
-    <link>https://www.mmfei.com/2026/12/pdf%E8%BD%ACppt%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFilovepdf/</link>
-    <pubDate>Wed, 02 Dec 2026 09:32:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/12/pdf%E8%BD%ACppt%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFilovepdf/</guid>
-    <description><![CDATA[讲义或材料常常已经是 PDF。想改里面的标题或条目，或者放进演示文稿里继续用，就需要先转成 PPT。这篇按本机实测，走通两个网页工具：先用 iLo]]></description>
-</item><item>
-    <title>WebP、PNG 转 JPG 免费在线：用网页工具转成普通照片格式（实测）</title>
-    <link>https://www.mmfei.com/2026/12/webp%E4%B8%8Epng%E8%BD%ACjpg%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFiloveimg/</link>
-    <pubDate>Tue, 01 Dec 2026 09:26:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/12/webp%E4%B8%8Epng%E8%BD%ACjpg%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFiloveimg/</guid>
-    <description><![CDATA[网页里保存下来的图有时是 WebP，图标或截图有时是带透明底的 PNG。要插入只能接受 JPG 的文档，或发给只能打开 JPG 的人，就需要先转格式。这篇按本机]]></description>
-</item><item>
-    <title>在线调整图片尺寸：用网页工具把照片改到指定宽高（实测）</title>
-    <link>https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E8%B0%83%E6%95%B4%E5%9B%BE%E7%89%87%E5%B0%BA%E5%AF%B8iloveimg/</link>
-    <pubDate>Tue, 01 Dec 2026 09:19:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E8%B0%83%E6%95%B4%E5%9B%BE%E7%89%87%E5%B0%BA%E5%AF%B8iloveimg/</guid>
-    <description><![CDATA[要把一张偏大的照片改成网页、头像或表格要求的宽高，搜「调整图片尺寸在线」时，需要的是改像素，不是只把文件变小。这篇按本机实测，走通 iLoveIMG 网页版的]]></description>
-</item><item>
-    <title>PDF 旋转免费在线：用网页工具把页面转正并保存（实测）</title>
-    <link>https://www.mmfei.com/2026/11/pdf%E6%97%8B%E8%BD%AC%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/</link>
-    <pubDate>Mon, 30 Nov 2026 09:30:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/11/pdf%E6%97%8B%E8%BD%AC%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/</guid>
-    <description><![CDATA[扫描件或合并后的 PDF，有时只有其中几页是倒的或横着的。整份一起转的话，原来是正的那几页也会跟着歪。这篇按本机实测，走通 PDF24 网页版的「旋转PD]]></description>
-</item><item>
-    <title>PDF 加水印免费在线：用 iLovePDF 给文档加上文字水印（实测）</title>
-    <link>https://www.mmfei.com/2026/11/pdf%E5%8A%A0%E6%B0%B4%E5%8D%B0%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFilovepdf/</link>
-    <pubDate>Sun, 29 Nov 2026 10:01:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/11/pdf%E5%8A%A0%E6%B0%B4%E5%8D%B0%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFilovepdf/</guid>
-    <description><![CDATA[把一份 PDF 发给同事传阅时，有时想先标明「内部传阅」或「样张」，避免被当成正式文件。很多人会先在网页上给这份文件加上文字水印，再保存下来。这篇按]]></description>
 </item></channel>
 </rss>

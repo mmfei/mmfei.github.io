@@ -1,0 +1,15 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>视频转MP3 - 标签 - 木木飞</title>
+        <link>https://www.mmfei.com/tags/%E8%A7%86%E9%A2%91%E8%BD%ACmp3/</link>
+        <description>视频转MP3 - 标签 - 木木飞</description>
+        <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
+            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Sun, 06 Dec 2026 09:38:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/tags/%E8%A7%86%E9%A2%91%E8%BD%ACmp3/" rel="self" type="application/rss+xml" /><item>
+    <title>视频提取音频：用网页工具把短视频里的声音存成 MP3（实测）</title>
+    <link>https://www.mmfei.com/2026/12/%E8%A7%86%E9%A2%91%E6%8F%90%E5%8F%96%E9%9F%B3%E9%A2%91%E8%BD%ACmp3%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFezgif/</link>
+    <pubDate>Sun, 06 Dec 2026 09:38:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/%E8%A7%86%E9%A2%91%E6%8F%90%E5%8F%96%E9%9F%B3%E9%A2%91%E8%BD%ACmp3%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFezgif/</guid>
+    <description><![CDATA[手里是一段很短的视频，只想把里面的声音存成可以播放的 MP3，发给只要音频的人或留作备查，就需要先把音轨取出来。这篇按本机实测，走通 Ezgif 的网页版]]></description>
+</item></channel>
+</rss>
