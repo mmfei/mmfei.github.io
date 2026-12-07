@@ -1086,6 +1086,10 @@ body:not([theme="dark"]) .sk-kicker {
     letter-spacing: 0.04em;
 }
 
+.sk-archive-title > i {
+    margin-right: 0.25em;
+}
+
 body:not([theme="dark"]) .sk-archive-title,
 body:not([theme="dark"]) .sk-terms-title {
     margin: 0 0 8px;

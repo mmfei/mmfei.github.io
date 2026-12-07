@@ -2,8 +2,7 @@
 <html lang="zh-CN">
     <head>
         <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="robots" content="noodp" />
+        <meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noodp" />
         <meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1">
         <title>Mac搭建canal实现mysql同步数据到clickhouse - 木木飞</title><meta name="Description" content="mysql配置 1 2 3 4 5 6 -- 在主库开启slave通道 showvariableslike&amp;#39;log_%&amp;#39;;-- 其中 log_bin 要 on -- 在主库创建canal账号 createuser&amp;#39;canal&amp;#39;@&amp;#39;%&amp;#39;IDENTIFIEDBY&amp;#39;123456&amp;#39;;grantselect,replicationclient,replicationslaveon*.*TO&amp;#39;canal&amp;#39;@&amp;#39;%&amp;#39;;flushPRIVILEGES; canal 安装 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21"><meta property="og:title" content="Mac搭建canal实现mysql同步数据到clickhouse" />
 <meta property="og:description" content="mysql配置 1 2 3 4 5 6 -- 在主库开启slave通道 showvariableslike&#39;log_%&#39;;-- 其中 log_bin 要 on -- 在主库创建canal账号 createuser&#39;canal&#39;@&#39;%&#39;IDENTIFIEDBY&#39;123456&#39;;grantselect,replicationclient,replicationslaveon*.*TO&#39;canal&#39;@&#39;%&#39;;flushPRIVILEGES; canal 安装 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21" />

@@ -2,8 +2,7 @@
 <html lang="zh-CN">
     <head>
         <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="robots" content="noodp" />
+        <meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noodp" />
         <meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1">
         <title>Docker 磁盘满了怎么清理：先用 system df 查占用，再按容器、镜像、卷和构建缓存安全清理 - 木木飞</title><meta name="Description" content="服务器被 Docker 占满磁盘时，先用 docker info 确认数据目录，再用 system df 分清镜像、容器可写层、卷和构建缓存；对照 container/image/volume/builder/system prune 各自删什么，并说明 system prune -a 会删掉未被容器引用的镜像。日志清理见站内另文。"><meta property="og:title" content="Docker 磁盘满了怎么清理：先用 system df 查占用，再按容器、镜像、卷和构建缓存安全清理" />
 <meta property="og:description" content="服务器被 Docker 占满磁盘时，先用 docker info 确认数据目录，再用 system df 分清镜像、容器可写层、卷和构建缓存；对照 container/image/volume/builder/system prune 各自删什么，并说明 system prune -a 会删掉未被容器引用的镜像。日志清理见站内另文。" />

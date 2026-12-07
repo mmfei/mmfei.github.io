@@ -2,8 +2,7 @@
 <html lang="zh-CN">
     <head>
         <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="robots" content="noodp" />
+        <meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noodp" />
         <meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1">
         <title>Redis 内存满了怎么处理？maxmemory、淘汰策略与安全释放（8.0.2 实测） - 木木飞</title><meta name="Description" content="在隔离的 Redis 8.0.2 实例上查看内存占用，设置 maxmemory 与淘汰策略，复现写满后的 OOM，对比 noeviction、allkeys-lru 和 volatile-lru，并说明删除键后 used_memory 与 RSS 的差别。"><meta property="og:title" content="Redis 内存满了怎么处理？maxmemory、淘汰策略与安全释放（8.0.2 实测）" />
 <meta property="og:description" content="在隔离的 Redis 8.0.2 实例上查看内存占用，设置 maxmemory 与淘汰策略，复现写满后的 OOM，对比 noeviction、allkeys-lru 和 volatile-lru，并说明删除键后 used_memory 与 RSS 的差别。" />
