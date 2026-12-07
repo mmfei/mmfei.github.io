@@ -1,14 +1,49 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Topics on 木木飞</title>
+    <title>工具合集 on 木木飞</title>
     <link>https://www.mmfei.com/topics/</link>
-    <description>Recent content in Topics on 木木飞</description>
+    <description>Recent content in 工具合集 on 木木飞</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-CN</language>
     <managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
-    <webMaster>wlfkongl@gmail.com (mmfei)</webMaster>
-    <lastBuildDate>Thu, 19 Nov 2026 20:15:00 +0700</lastBuildDate><atom:link href="https://www.mmfei.com/topics/index.xml" rel="self" type="application/rss+xml" />
+    <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><atom:link href="https://www.mmfei.com/topics/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI 办公实测合集：用网页把草稿、录音和文档整理成能核对的文字</title>
+      <link>https://www.mmfei.com/topics/ai-office/</link>
+      <pubDate>Mon, 07 Dec 2026 10:00:00 +0700</pubDate>
+      <author>wlfkongl@gmail.com (mmfei)</author>
+      <guid>https://www.mmfei.com/topics/ai-office/</guid>
+      <description>AI 办公实测合集：用网页把草稿、录音和文档整理成能核对的文字 要把已经写好的口语草稿改成正式通知、把会议笔记整理成可核对的纪要、把一段短录音转成</description>
+    </item>
+    
+    <item>
+      <title>PDF 工具实测合集：在网页里合并、拆分、转换和压缩</title>
+      <link>https://www.mmfei.com/topics/pdf-tools/</link>
+      <pubDate>Mon, 07 Dec 2026 10:00:00 +0700</pubDate>
+      <author>wlfkongl@gmail.com (mmfei)</author>
+      <guid>https://www.mmfei.com/topics/pdf-tools/</guid>
+      <description>PDF 工具实测合集：在网页里合并、拆分、转换和压缩 要把一份已经有的 PDF 合并、拆开、删掉多余页、压小再发送，或转成 Word、Excel、PPT 和图片</description>
+    </item>
+    
+    <item>
+      <title>图片工具实测合集：在网页里转格式、改尺寸、压缩和去背景</title>
+      <link>https://www.mmfei.com/topics/image-tools/</link>
+      <pubDate>Mon, 07 Dec 2026 10:00:00 +0700</pubDate>
+      <author>wlfkongl@gmail.com (mmfei)</author>
+      <guid>https://www.mmfei.com/topics/image-tools/</guid>
+      <description>图片工具实测合集：在网页里转格式、改尺寸、压缩和去背景 要把照片转成更常用的格式、改到指定宽高、把体积压小、去掉背景或画面里多余的物体，或把一</description>
+    </item>
+    
+    <item>
+      <title>音视频工具实测合集：在网页里裁剪、压缩、取声和转文字</title>
+      <link>https://www.mmfei.com/topics/audio-video-tools/</link>
+      <pubDate>Mon, 07 Dec 2026 10:00:00 +0700</pubDate>
+      <author>wlfkongl@gmail.com (mmfei)</author>
+      <guid>https://www.mmfei.com/topics/audio-video-tools/</guid>
+      <description>音视频工具实测合集：在网页里裁剪、压缩、取声和转文字 要把一段短视频或音频按时间剪开、把体积压小、取出里面的声音、做成可以循环播放的动图，或把</description>
+    </item>
+    
     <item>
       <title>视频任务与交付：三个可独立复现的技术示例</title>
       <link>https://www.mmfei.com/topics/video-processing/</link>
