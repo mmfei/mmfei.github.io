@@ -1,10 +1,17 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <channel>
-        <title>ai - 分类 - 木木飞</title>
+        <title>AI - 分类 - 木木飞</title>
         <link>https://www.mmfei.com/categories/ai/</link>
-        <description>ai - 分类 - 木木飞</description>
+        <description>AI - 分类 - 木木飞</description>
         <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
-            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Sun, 06 Dec 2026 09:56:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/categories/ai/" rel="self" type="application/rss+xml" /><item>
+            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Mon, 07 Dec 2026 09:25:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/categories/ai/" rel="self" type="application/rss+xml" /><item>
+    <title>AI 把口语草稿改成正式通知：网页免登录改写并核对（实测）</title>
+    <link>https://www.mmfei.com/2026/12/ai%E6%8A%8A%E5%8F%A3%E8%AF%AD%E8%8D%89%E7%A8%BF%E6%94%B9%E6%88%90%E6%AD%A3%E5%BC%8F%E9%80%9A%E7%9F%A5duckai/</link>
+    <pubDate>Mon, 07 Dec 2026 09:25:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/ai%E6%8A%8A%E5%8F%A3%E8%AF%AD%E8%8D%89%E7%A8%BF%E6%94%B9%E6%88%90%E6%AD%A3%E5%BC%8F%E9%80%9A%E7%9F%A5duckai/</guid>
+    <description><![CDATA[要把一段已经写好的口语草稿改成正式通知，可以先把提示语和草稿一起贴到网页对话里，再对照原稿看称呼、事项、时间和口气有没有写对。这篇按本机实测]]></description>
+</item><item>
     <title>用网页把会议笔记整理成纪要：免登录把草稿变成可核对的要点（实测）</title>
     <link>https://www.mmfei.com/2026/12/%E7%94%A8%E7%BD%91%E9%A1%B5%E6%8A%8A%E4%BC%9A%E8%AE%AE%E7%AC%94%E8%AE%B0%E6%95%B4%E7%90%86%E6%88%90%E7%BA%AA%E8%A6%81duckai/</link>
     <pubDate>Sun, 06 Dec 2026 09:56:00 &#43;0700</pubDate>

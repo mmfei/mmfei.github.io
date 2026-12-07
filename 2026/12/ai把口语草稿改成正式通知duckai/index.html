@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noodp" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1">
+        <title>AI 把口语草稿改成正式通知：网页免登录改写并核对（实测） - 木木飞</title><meta name="Description" content="要把口语草稿改成正式通知，可以先在网页里改写，再自己核对。本文按 2026 年 12 月 7 日实测，写出免登录在 Duck.ai 粘贴完整提示语和虚构草稿的步骤。回复有通知格式，但落款只有「行政组」，正文多了「通知当天我不在」，也没把「大概下午两点」标成待确认。"><meta property="og:title" content="AI 把口语草稿改成正式通知：网页免登录改写并核对（实测）" />
+<meta property="og:description" content="要把口语草稿改成正式通知，可以先在网页里改写，再自己核对。本文按 2026 年 12 月 7 日实测，写出免登录在 Duck.ai 粘贴完整提示语和虚构草稿的步骤。回复有通知格式，但落款只有「行政组」，正文多了「通知当天我不在」，也没把「大概下午两点」标成待确认。" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.mmfei.com/2026/12/ai%E6%8A%8A%E5%8F%A3%E8%AF%AD%E8%8D%89%E7%A8%BF%E6%94%B9%E6%88%90%E6%AD%A3%E5%BC%8F%E9%80%9A%E7%9F%A5duckai/" /><meta property="og:image" content="https://www.mmfei.com/images/avatar.jpg"/><meta property="article:section" content="posts" />
+<meta property="article:published_time" content="2026-12-07T09:25:00&#43;07:00" />
+<meta property="article:modified_time" content="2026-12-07T09:25:00&#43;07:00" />
+
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="https://www.mmfei.com/images/avatar.jpg"/>
+
+<meta name="twitter:title" content="AI 把口语草稿改成正式通知：网页免登录改写并核对（实测）"/>
+<meta name="twitter:description" content="要把口语草稿改成正式通知，可以先在网页里改写，再自己核对。本文按 2026 年 12 月 7 日实测，写出免登录在 Duck.ai 粘贴完整提示语和虚构草稿的步骤。回复有通知格式，但落款只有「行政组」，正文多了「通知当天我不在」，也没把「大概下午两点」标成待确认。"/>
+<meta name="application-name" content="木木飞">
+<meta name="apple-mobile-web-app-title" content="木木飞"><meta name="theme-color" content="#ffffff"><meta name="msapplication-TileColor" content="#da532c"><link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5"><link rel="manifest" href="/site.webmanifest"><link rel="canonical" href="https://www.mmfei.com/2026/12/ai%E6%8A%8A%E5%8F%A3%E8%AF%AD%E8%8D%89%E7%A8%BF%E6%94%B9%E6%88%90%E6%AD%A3%E5%BC%8F%E9%80%9A%E7%9F%A5duckai/" /><link rel="prev" href="https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E8%A3%81%E5%89%AA%E8%A7%86%E9%A2%91%E5%85%8D%E8%B4%B9online-video-cutter/" /><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/normalize.css@8.0.1/normalize.min.css"><link rel="stylesheet" href="/css/style.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.13.0/css/all.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/animate.css@3.7.2/animate.min.css"><script type="application/ld+json">
+    {
+        "@context": "http://schema.org",
+        "@type": "BlogPosting",
+        "headline": "AI 把口语草稿改成正式通知：网页免登录改写并核对（实测）",
+        "inLanguage": "zh-CN",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https:\/\/www.mmfei.com\/2026\/12\/ai%E6%8A%8A%E5%8F%A3%E8%AF%AD%E8%8D%89%E7%A8%BF%E6%94%B9%E6%88%90%E6%AD%A3%E5%BC%8F%E9%80%9A%E7%9F%A5duckai\/"
+        },"image": ["https:\/\/www.mmfei.com\/images\/Apple-Devices-Preview.png"],"genre": "posts","keywords": "AI改写通知, 口语草稿, Duck.ai, DuckDuckGo, AI实践","wordcount":  3004 ,
+        "url": "https:\/\/www.mmfei.com\/2026\/12\/ai%E6%8A%8A%E5%8F%A3%E8%AF%AD%E8%8D%89%E7%A8%BF%E6%94%B9%E6%88%90%E6%AD%A3%E5%BC%8F%E9%80%9A%E7%9F%A5duckai\/","datePublished": "2026-12-07T09:25:00+07:00","dateModified": "2026-12-07T09:25:00+07:00","publisher": {
+            "@type": "Organization",
+            "name": "mmfei","logo": "https:\/\/www.mmfei.com\/images\/avatar.jpg"},"author": {
+                "@type": "Person",
+                "name": "mmfei"
+            },"description": "要把口语草稿改成正式通知，可以先在网页里改写，再自己核对。本文按 2026 年 12 月 7 日实测，写出免登录在 Duck.ai 粘贴完整提示语和虚构草稿的步骤。回复有通知格式，但落款只有「行政组」，正文多了「通知当天我不在」，也没把「大概下午两点」标成待确认。"
+    }
+    </script></head>
+    <body header-desktop="fixed" header-mobile="auto"><script type="text/javascript">(window.localStorage && localStorage.getItem('theme') ? localStorage.getItem('theme') === 'dark' : ('light' === 'auto' ? window.matchMedia('(prefers-color-scheme: dark)').matches : 'light' === 'dark')) && document.body.setAttribute('theme', 'dark');</script>
+
+        <div id="mask"></div><div class="wrapper"><header class="desktop" id="header-desktop">
+    <div class="header-wrapper">
+        <div class="header-title">
+            <a href="/" title="木木飞"><img
+        class="lazyload logo"
+        src="/svg/loading.min.svg"
+        data-src="/images/avatar.jpg"
+        data-srcset="/images/avatar.jpg, /images/avatar.jpg 1.5x, /images/avatar.jpg 2x"
+        data-sizes="auto"
+        alt="/images/avatar.jpg"
+        title="/images/avatar.jpg" /><span class="header-title-pre"><i class='far fa-kiss-wink-heart fa-fw'></i></span>木木飞</a>
+        </div>
+        <div class="menu">
+            <div class="menu-inner"><a class="menu-item" href="/posts/">所有文章</a><a class="menu-item" href="/tags/">标签</a><a class="menu-item" href="/categories/">分类</a><a class="menu-item" href="/friend/">友链</a><a class="menu-item" href="/about/">关于</a><a class="menu-item" href="/topics/video-processing/">专题</a><div class="menu-item menu-has-sub">
+        <a class="menu-parent-link" href="/tools/" title="工具总览">工具</a>
+        <button type="button" class="menu-sub-toggle" aria-expanded="false" aria-controls="menu-sub-tools-desktop" aria-label="展开工具">
+            <i class="fas fa-chevron-down fa-fw" aria-hidden="true"></i>
+        </button>
+        <div class="menu-sub" id="menu-sub-tools-desktop"><a href="/tools/fonts/" title="用同一段文字比较已核实字体">字体对比</a><a href="/free-resources/" title="域名、服务器、GPU 与设计稿官方入口">免费资源</a></div>
+    </div><a class="menu-item" href="/ai-free-models/" title="免费 API 目录">AI免费大模型</a><span class="menu-item delimiter"></span><a href="javascript:void(0);" class="menu-item search" id="pagefind-trigger-desktop" title="搜索">
+                    <i class="fas fa-search fa-fw"></i>
+                </a>
+                <a href="javascript:void(0);" class="menu-item theme-switch" title="切换主题">
+                    <i class="fas fa-adjust fa-fw"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</header><header class="mobile" id="header-mobile">
+    <div class="header-container">
+        <div class="header-wrapper">
+            <div class="header-title">
+                <a href="/" title="木木飞"><img
+        class="lazyload logo"
+        src="/svg/loading.min.svg"
+        data-src="/images/avatar.jpg"
+        data-srcset="/images/avatar.jpg, /images/avatar.jpg 1.5x, /images/avatar.jpg 2x"
+        data-sizes="auto"
+        alt="/images/avatar.jpg"
+        title="/images/avatar.jpg" /><span class="header-title-pre"><i class='far fa-kiss-wink-heart fa-fw'></i></span>木木飞</a>
+            </div>
+            <div class="menu-toggle" id="menu-toggle-mobile">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="menu" id="menu-mobile">
+                <a href="javascript:void(0);" class="menu-item" id="pagefind-trigger-mobile" title="搜索">
+                    <i class="fas fa-search fa-fw"></i>
+                </a><a class="menu-item" href="/posts/">所有文章</a><a class="menu-item" href="/tags/">标签</a><a class="menu-item" href="/categories/">分类</a><a class="menu-item" href="/friend/">友链</a><a class="menu-item" href="/about/">关于</a><a class="menu-item" href="/topics/video-processing/">专题</a><div class="menu-item menu-has-sub">
+        <a class="menu-parent-link" href="/tools/" title="工具总览">工具</a>
+        <button type="button" class="menu-sub-toggle" aria-expanded="false" aria-controls="menu-sub-tools-mobile" aria-label="展开工具">
+            <i class="fas fa-chevron-down fa-fw" aria-hidden="true"></i>
+        </button>
+        <div class="menu-sub" id="menu-sub-tools-mobile"><a href="/tools/fonts/" title="用同一段文字比较已核实字体">字体对比</a><a href="/free-resources/" title="域名、服务器、GPU 与设计稿官方入口">免费资源</a></div>
+    </div><a class="menu-item" href="/ai-free-models/" title="免费 API 目录">AI免费大模型</a><a href="javascript:void(0);" class="menu-item theme-switch" title="切换主题">
+                <i class="fas fa-adjust fa-fw"></i>
+            </a></div>
+    </div>
+</header>
+<style>
+#header-desktop .header-wrapper .menu { overflow: visible; }
+#header-desktop .menu-has-sub { position: relative; display: inline-block; }
+#header-desktop .menu-parent-link,
+#header-mobile .menu-parent-link { color: inherit; text-decoration: none; }
+#header-desktop .menu-has-sub.active .menu-parent-link { font-weight: 900; }
+#header-desktop .menu-sub-toggle {
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    line-height: 1;
+    padding: 0 2px;
+    cursor: pointer;
+}
+#header-desktop .menu-sub {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    min-width: 8.5rem;
+    margin: 0;
+    padding: 6px 0;
+    text-align: left;
+    background: #f8f8f8;
+    border: 1px solid #f0f0f0;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, .12);
+    z-index: 220;
+}
+#header-desktop .menu-has-sub:hover > .menu-sub,
+#header-desktop .menu-has-sub:focus-within > .menu-sub,
+#header-desktop .menu-has-sub.is-open > .menu-sub { display: block; }
+#header-desktop .menu-sub a { display: block; padding: 6px 14px; white-space: nowrap; color: inherit; text-decoration: none; }
+body[theme=dark] #header-desktop .menu-sub { background: #252627; border-color: #363636; }
+#header-mobile .menu-has-sub,
+#header-mobile .menu-parent-link,
+#header-mobile .menu-sub,
+#header-mobile .menu-sub a { display: block; }
+#header-mobile .menu-parent-link,
+#header-mobile .menu-sub a { line-height: 2.5rem; }
+#header-mobile .menu-sub-toggle { display: none; }
+</style>
+<script>
+(function () {
+    var buttons = document.querySelectorAll(".menu-sub-toggle");
+    Array.prototype.forEach.call(buttons, function (button) {
+        button.addEventListener("click", function () {
+            var item = button.parentNode;
+            var open = item.classList.toggle("is-open");
+            button.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+    });
+    document.addEventListener("keydown", function (event) {
+        if (event.key !== "Escape") return;
+        Array.prototype.forEach.call(buttons, function (button) {
+            button.parentNode.classList.remove("is-open");
+            button.setAttribute("aria-expanded", "false");
+        });
+    });
+})();
+</script>
+<main class="main">
+                <div class="container"><div class="sk-page sk-article sk-has-toc"><div class="toc" id="toc-auto">
+                <h2 class="toc-title">目录</h2>
+                <div class="toc-content" id="toc-content-auto"></div>
+            </div><article class="page single sk-single">
+            <header class="sk-single-head"><p class="sk-single-kicker"><a href="/categories/ai/">AI</a></p><h1 class="single-title sk-single-title">AI 把口语草稿改成正式通知：网页免登录改写并核对（实测）</h1><p class="post-meta sk-single-meta"><a class="author" href="https://www.mmfei.com/" rel="author">mmfei</a>
+                    <span class="sk-single-meta-sep" aria-hidden="true">·</span><time datetime="2026-12-07">2026-12-07</time><span class="sk-single-meta-sep" aria-hidden="true">·</span>
+                    <span>约 3004 字</span>
+                    <span class="sk-single-meta-sep" aria-hidden="true">·</span>
+                    <span>6 分钟</span>
+                </p>
+            </header><details class="sk-toc-fold" id="toc-static" data-testid="article-toc">
+                    <summary class="toc-title">目录<img src="/img/nav-chevron.svg" alt="" width="16" height="16"></summary>
+                    <div class="toc-content" id="toc-content-static"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#结论速查">结论速查</a></li>
+    <li><a href="#适合谁">适合谁</a></li>
+    <li><a href="#用到的工具和费用">用到的工具和费用</a></li>
+    <li><a href="#实际怎么操作">实际怎么操作</a></li>
+    <li><a href="#这次结果怎么样">这次结果怎么样</a></li>
+    <li><a href="#常见问题">常见问题</a></li>
+    <li><a href="#替代方案">替代方案</a></li>
+    <li><a href="#隐私与安全">隐私与安全</a></li>
+  </ul>
+</nav></div>
+                </details><div class="content" id="content"><p>要把一段已经写好的口语草稿改成正式通知，可以先把提示语和草稿一起贴到网页对话里，再对照原稿看称呼、事项、时间和口气有没有写对。这篇按本机实测，走通 <a href="https://duck.ai/" target="_blank" rel="noopener noreffer">Duck.ai</a>：不用注册，不用登录，不用付费，把一段虚构的办公室口语草稿贴进去，就能得到一则可以核对的通知。出结果之后必须自己拿草稿核对，不能只看页面上出现了正式格式。这篇只用虚构草稿做演示，整理的是自己已经写好的文字，不要拿输出去冒充未经说明的代写投稿。</p>
+<p>待上线的<a href="https://www.mmfei.com/2026/12/%e7%94%a8%e7%bd%91%e9%a1%b5%e6%8a%8a%e4%bc%9a%e8%ae%ae%e7%ac%94%e8%ae%b0%e6%95%b4%e7%90%86%e6%88%90%e7%ba%aa%e8%a6%81duckai/" target="_blank" rel="noopener noreffer">用网页把会议笔记整理成纪要：免登录把草稿变成可核对的要点（实测）</a>用的也是 Duck.ai，但任务不同：那一篇是从会议草稿里抽出议题、结论和待办；本文是把一则口语通知改写成正式通知，不总结一场会议。两篇不是同一篇教程。</p>
+<p>测试时间是 2026 年 12 月 7 日 09:21（曼谷时间）。材料是我们事先写好的虚构口语草稿，说的是下周三办公室大扫除、碰头会改期、可能会短暂停水，联系人写成「小周」。没有真实公司名、真实人名或未公开事项，也没有接入邮箱。</p>
+<h2 id="结论速查">结论速查</h2>
+<ol>
+<li>打开 <a href="https://duck.ai/" target="_blank" rel="noopener noreffer">Duck.ai</a>。页面可以输入，没有出现必须同意的条款弹窗，也没有要求先登录或付费才能提问。</li>
+<li>把下面这份完整提示语（含虚构草稿）整段复制，粘贴到输入框里，再发送。</li>
+<li>等回复出现后，对照原稿逐项核对。本机用的是页面默认的 GPT-6 Luna，模式是 Fast，没有改成别的模型。</li>
+<li>这次回复有通知的标题、正文和落款，但落款只写了「行政组」；正文多了一句「通知当天我不在」；待确认项列了「四点多」「不会太久」「一小会儿」和碰头会地点，却没有把「大概下午两点」标成含糊项。发出前要自己再改一遍。</li>
+</ol>
+<h2 id="适合谁">适合谁</h2>
+<ul>
+<li>手里已经有一段口语草稿，想先整理成正式通知的格式，再自己核对的人；</li>
+<li>希望尽量先不注册、不登录就能试一次的人。</li>
+</ul>
+<p>不要把真实人名、公司名、未公开事项或内部联系方式贴进去。本文只用虚构草稿做演示。</p>
+<h2 id="用到的工具和费用">用到的工具和费用</h2>
+<ul>
+<li>主测工具：<a href="https://duck.ai/" target="_blank" rel="noopener noreffer">Duck.ai</a>，由 DuckDuckGo 提供的网页对话。</li>
+<li>全程没有登录，没有注册，没有填邮箱，也没有付款。打开时没有弹出条款窗口。输入和发送时没有要求必须登录。</li>
+<li>首页大标题是「All chats are private」，输入框提示「Ask anything privately」。左侧有「New Chat」「New Voice Chat」「New Image」。左下角「Settings &amp; More」旁边标着「Free」，下面写着「by DuckDuckGo」。</li>
+<li>输入框一带默认显示「Fast」和「6 Luna」。回复上方标明模型是 GPT-6 Luna，说明是「Best for everyday use」。本机没有改模型和模式，也没有使用 Tools，没有上传 PDF。</li>
+<li>对话页顶部写着：「Privacy protected and anonymized by DuckDuckGo. No AI training.」底部写着：「Free」，以及「All chats are private. AI can make mistakes.」</li>
+<li>这是当天操作时的情况，以后如果改了规则，以当时页面为准。</li>
+</ul>
+<h2 id="实际怎么操作">实际怎么操作</h2>
+<p>打开 <a href="https://duck.ai/" target="_blank" rel="noopener noreffer">Duck.ai</a>。这次可以看到输入框「Ask anything privately」，没有被登录或付费挡板拦住。</p>
+<p><img
+        class="lazyload"
+        src="/svg/loading.min.svg"
+        data-src="./00-home-before.png"
+        data-srcset="./00-home-before.png, ./00-home-before.png 1.5x, ./00-home-before.png 2x"
+        data-sizes="auto"
+        alt="./00-home-before.png"
+        title="Duck.ai 首页大标题是 All chats are private，输入框写着 Ask anything privately，可见 Fast、6 Luna 和 Free，没有登录挡板" /></p>
+<p>本机把下面这段提示语连同虚构草稿全文一起贴进输入框。你可以整段复制，直接粘贴到 Duck.ai；草稿是虚构的，用自己的内容时请把「以下是口语草稿原文：」后面的那一部分换掉：</p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre class="chroma"><code><span class="lnt">1
+</span><span class="lnt">2
+</span><span class="lnt">3
+</span></code></pre></td>
+<td class="lntd">
+<pre class="chroma"><code class="language-text" data-lang="text">请把下面这段口语草稿改写成一则正式的内部通知。要求：保留草稿里的全部事实（时间、地点、事项、联系人），不要添加草稿里没有的信息、日期或承诺；语气正式、简洁，用「通知」的格式，包含标题、正文、落款占位（用「行政组」代替署名）；最后另起一行列出「需要我自己再确认的信息」，把草稿里含糊的地方（例如「四点多」「一小会儿」）逐条列出来。以下是口语草稿原文：
+
+各位同事，那个，下周三咱们那个办公室要搞大扫除，大概下午两点开始，到四点多吧，反正不会太久。大家把桌上自己的东西收一收，别放在桌面上，贵重的就带走，丢了不负责啊。还有就是，周三下午的碰头会往后挪到周四上午十点，地点不变。哦对了，打扫的时候可能会停一会儿水，就一小会儿，大家提前接点水。有问题找小周，别找我，我那天不在。就这样。
+</code></pre></td></tr></table>
+</div>
+</div><p>发送后，页面给出一则通知。回复上方标明模型是 GPT-6 Luna。对话标题被写成「办公区大扫除及碰头会时间调整通知」。本机没有点分享或导出。</p>
+<p><img
+        class="lazyload"
+        src="/svg/loading.min.svg"
+        data-src="./01-reply-FINAL.png"
+        data-srcset="./01-reply-FINAL.png, ./01-reply-FINAL.png 1.5x, ./01-reply-FINAL.png 2x"
+        data-sizes="auto"
+        alt="./01-reply-FINAL.png"
+        title="Duck.ai 回复页顶部有 Privacy protected and anonymized by DuckDuckGo. No AI training.，模型标着 GPT-6 Luna，下面是改写后的通知和待确认列表；左下角标着 Free" /></p>
+<h2 id="这次结果怎么样">这次结果怎么样</h2>
+<p>下面是这次回复的原文：</p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre class="chroma"><code><span class="lnt"> 1
+</span><span class="lnt"> 2
+</span><span class="lnt"> 3
+</span><span class="lnt"> 4
+</span><span class="lnt"> 5
+</span><span class="lnt"> 6
+</span><span class="lnt"> 7
+</span><span class="lnt"> 8
+</span><span class="lnt"> 9
+</span><span class="lnt">10
+</span><span class="lnt">11
+</span><span class="lnt">12
+</span><span class="lnt">13
+</span><span class="lnt">14
+</span><span class="lnt">15
+</span><span class="lnt">16
+</span><span class="lnt">17
+</span><span class="lnt">18
+</span></code></pre></td>
+<td class="lntd">
+<pre class="chroma"><code class="language-text" data-lang="text">关于办公室大扫除及碰头会调整的通知
+
+各位同事：
+
+下周三下午两点开始，办公室将进行大扫除，预计持续至四点多。请大家提前收好个人物品，不要放在桌面上；贵重物品请自行带走，遗失不负责。
+
+周三下午的碰头会调整至周四上午十点举行，地点不变。
+
+打扫期间可能会暂停供水一小会儿，请大家提前接好用水。有问题请联系小周。通知当天我不在。
+
+行政组
+
+需要我自己再确认的信息：
+
+大扫除结束时间：「四点多」。
+大扫除持续时间：「不会太久」。
+停水时长：「一小会儿」。
+碰头会的具体地点未写明，仅注明「地点不变」。
+</code></pre></td></tr></table>
+</div>
+</div><p>对照虚构草稿后，可以按下面这份清单自己再核一遍：</p>
+<ol>
+<li><strong>事实有没有保住。</strong> 下周三办公室大扫除、下午开始、收好桌上的个人物品、贵重物品自行带走、遗失不负责、周三下午的碰头会改到周四上午十点、地点不变、打扫期间可能会停水、提前接水、有问题联系小周，这些都还在。</li>
+<li><strong>落款只写了「行政组」。</strong> 没有日期，也没有具体署名。如果实际发出时需要日期或署名，要自己补上。</li>
+<li><strong>正文多了一句「通知当天我不在」。</strong> 这是把草稿里「别找我，我那天不在」写进了正式通知。以「行政组」的名义发出时，这一句通常应删掉。</li>
+<li><strong>待确认项列了四条：</strong> 「四点多」「不会太久」「一小会儿」，以及碰头会地点只写了「地点不变」。这些确实是草稿里比较含糊的地方。</li>
+<li><strong>「大概下午两点」没有被标成待确认。</strong> 回复把开始时间写成了确定的「下午两点」。发出前要自己决定：是就定在下午两点，还是开始时间也要再确认。</li>
+</ol>
+<p>这只是这一次、这一段虚构草稿、这一个默认模型的结果。换一段草稿，或换一个模型，输出都会不同，仍要自己对照原稿核对后再用。</p>
+<h2 id="常见问题">常见问题</h2>
+<p><strong>和「用网页把会议笔记整理成纪要」是同一篇吗？</strong> 不是。那一篇同样用 Duck.ai，但是从会议草稿里抽出议题、结论和待办。本文是把一则口语通知改写成正式通知，不总结一场会议。对照请看<a href="https://www.mmfei.com/2026/12/%e7%94%a8%e7%bd%91%e9%a1%b5%e6%8a%8a%e4%bc%9a%e8%ae%ae%e7%ac%94%e8%ae%b0%e6%95%b4%e7%90%86%e6%88%90%e7%ba%aa%e8%a6%81duckai/" target="_blank" rel="noopener noreffer">用网页把会议笔记整理成纪要：免登录把草稿变成可核对的要点（实测）</a>。</p>
+<p><strong>一定要登录或付费吗？</strong> 这一次不用。打开时没有条款弹窗，左下角标着「Free」，发送和查看回复都没有要求必须登录。以后页面规则可能会变，以当时页面为准。</p>
+<p><strong>输出可以直接当正式通知发出吗？</strong> 这一次还不行。至少要先删掉「通知当天我不在」，确认落款和日期够不够，并决定「大概下午两点」是写成确定时间，还是也列入待确认。</p>
+<p><strong>会不会添加草稿里没有的信息？</strong> 这一次没有看到新的日期或额外承诺。但把「大概下午两点」写成了确定的「下午两点」，并把「我那天不在」写进了正文，所以仍要逐句对照。</p>
+<p><strong>能不能用来代写投稿？</strong> 本文演示的是整理自己已经写好的草稿。不要拿输出去冒充未经说明的代写投稿。</p>
+<h2 id="替代方案">替代方案</h2>
+<ul>
+<li>如果只要把口语草稿改成可核对的正式通知，可以按本文的提示语先做一遍，再对照上面的清单自己改。</li>
+<li>如果要把会议草稿整理成议题、结论和待办，请看「用网页把会议笔记整理成纪要」一文，不要用这篇的通知提示语去归纳一场会议。</li>
+<li>含真实人名、未公开事项或内部联系方式的内容，不要粘贴到网页对话里。</li>
+</ul>
+<h2 id="隐私与安全">隐私与安全</h2>
+<p>本文用的是虚构草稿。真正使用时，粘贴就等于把文字交给该网站处理。含真实人名、公司名、未公开事项或内部联系方式的内容，不要用这类网页工具。该网站的具体存储和删除规则，以它当时的说明为准。</p>
+</div><div class="post-footer" id="post-footer">
+    <div class="post-info">
+        <div class="post-info-line">
+            <div class="post-info-mod">
+                <span>更新于 2026-12-07</span>
+            </div>
+            <div class="post-info-license"></div>
+        </div>
+        <div class="post-info-line">
+            <div class="post-info-md"><span>
+                            <a class="link-to-markdown" href="/2026/12/ai%E6%8A%8A%E5%8F%A3%E8%AF%AD%E8%8D%89%E7%A8%BF%E6%94%B9%E6%88%90%E6%AD%A3%E5%BC%8F%E9%80%9A%E7%9F%A5duckai/index.md" target="_blank">阅读原始文档</a>
+                        </span></div>
+            <div class="post-info-share">
+                <span><a href="javascript:void(0);" title="分享到 Twitter" data-sharer="twitter" data-url="https://www.mmfei.com/2026/12/ai%E6%8A%8A%E5%8F%A3%E8%AF%AD%E8%8D%89%E7%A8%BF%E6%94%B9%E6%88%90%E6%AD%A3%E5%BC%8F%E9%80%9A%E7%9F%A5duckai/" data-title="AI 把口语草稿改成正式通知：网页免登录改写并核对（实测）" data-via="mmfei" data-hashtags="AI改写通知,口语草稿,Duck.ai,DuckDuckGo,AI实践"><i class="fab fa-twitter fa-fw"></i></a><a href="javascript:void(0);" title="分享到 Facebook" data-sharer="facebook" data-url="https://www.mmfei.com/2026/12/ai%E6%8A%8A%E5%8F%A3%E8%AF%AD%E8%8D%89%E7%A8%BF%E6%94%B9%E6%88%90%E6%AD%A3%E5%BC%8F%E9%80%9A%E7%9F%A5duckai/" data-hashtag="AI改写通知"><i class="fab fa-facebook-square fa-fw"></i></a><a href="javascript:void(0);" title="分享到 Hacker News" data-sharer="hackernews" data-url="https://www.mmfei.com/2026/12/ai%E6%8A%8A%E5%8F%A3%E8%AF%AD%E8%8D%89%E7%A8%BF%E6%94%B9%E6%88%90%E6%AD%A3%E5%BC%8F%E9%80%9A%E7%9F%A5duckai/" data-title="AI 把口语草稿改成正式通知：网页免登录改写并核对（实测）"><i class="fab fa-hacker-news fa-fw"></i></a><a href="javascript:void(0);" title="分享到 Line" data-sharer="line" data-url="https://www.mmfei.com/2026/12/ai%E6%8A%8A%E5%8F%A3%E8%AF%AD%E8%8D%89%E7%A8%BF%E6%94%B9%E6%88%90%E6%AD%A3%E5%BC%8F%E9%80%9A%E7%9F%A5duckai/" data-title="AI 把口语草稿改成正式通知：网页免登录改写并核对（实测）"><i data-svg-src="https://cdn.jsdelivr.net/npm/simple-icons@2.14.0/icons/line.svg"></i></a><a href="javascript:void(0);" title="分享到 微博" data-sharer="weibo" data-url="https://www.mmfei.com/2026/12/ai%E6%8A%8A%E5%8F%A3%E8%AF%AD%E8%8D%89%E7%A8%BF%E6%94%B9%E6%88%90%E6%AD%A3%E5%BC%8F%E9%80%9A%E7%9F%A5duckai/" data-title="AI 把口语草稿改成正式通知：网页免登录改写并核对（实测）"><i class="fab fa-weibo fa-fw"></i></a></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="post-info-more">
+        <section class="post-tags"><i class="fas fa-tags fa-fw"></i>&nbsp;<a href="/tags/ai%E6%94%B9%E5%86%99%E9%80%9A%E7%9F%A5/">AI改写通知</a>,&nbsp;<a href="/tags/%E5%8F%A3%E8%AF%AD%E8%8D%89%E7%A8%BF/">口语草稿</a>,&nbsp;<a href="/tags/duck.ai/">Duck.ai</a>,&nbsp;<a href="/tags/duckduckgo/">DuckDuckGo</a>,&nbsp;<a href="/tags/ai%E5%AE%9E%E8%B7%B5/">AI实践</a></section>
+        <section>
+            <span><a href="javascript:void(0);" onclick="window.history.back();">返回</a></span>&nbsp;|&nbsp;<span><a href="/">主页</a></span>
+        </section>
+    </div>
+
+</div>
+
+<nav class="sk-reading" aria-label="相关阅读">
+                    <h2 class="sk-reading-title">相关阅读</h2>
+                    <div class="sk-reading-row"><a href="/2026/12/%E5%9C%A8%E7%BA%BF%E8%A3%81%E5%89%AA%E8%A7%86%E9%A2%91%E5%85%8D%E8%B4%B9online-video-cutter/" rel="prev" title="在线裁剪视频：用网页工具剪出需要的片段（实测）">← 上一篇</a></div>
+                </nav><section class="sk-comments" aria-label="评论">
+                    <h2 class="sk-comments-title">评论</h2><div id="comments"><div id="valine" class="comment"></div><noscript>
+                Please enable JavaScript to view the comments powered by <a href="https://valine.js.org/">Valine</a>.
+            </noscript></div></section></article>
+    </div></div>
+            </main><footer class="footer">
+        <div class="footer-container"><div class="footer-line">由 <a href="https://gohugo.io/" target="_blank" rel="noopener noreffer" title="Hugo 0.83.1">Hugo</a> 强力驱动</div><div class="footer-line"><i class="far fa-copyright fa-fw"></i><span itemprop="copyrightYear">2021 - 2026</span><span class="author" itemprop="copyrightHolder">&nbsp;<a href="https://www.mmfei.com/" target="_blank">mmfei</a></span><span class="icp-splitter">&nbsp;|&nbsp;</span><br class="icp-br"/>
+                    <span class="icp"><a href='https://beian.miit.gov.cn/' target='_blank' >粤ICP备15086948号-1</a></span></div>
+        </div>
+    </footer></div>
+
+        <div id="fixed-buttons"><a href="#" id="back-to-top" class="fixed-button" title="回到顶部">
+                <i class="fas fa-arrow-up fa-fw"></i>
+            </a><a href="#" id="view-comments" class="fixed-button" title="查看评论">
+                <i class="fas fa-comment fa-fw"></i>
+            </a>
+        </div><link rel="stylesheet" href="/lib/valine/valine.min.css"><link rel="stylesheet" href="/css/skin-stripe.css"><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/valine@1.4.14/dist/Valine.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/smooth-scroll@16.1.3/dist/smooth-scroll.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/lazysizes@5.2.2/lazysizes.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/clipboard@2.0.6/dist/clipboard.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/sharer.js@0.4.0/sharer.min.js"></script><script type="text/javascript">window.config={"code":{"copyTitle":"复制到剪贴板","maxShownLines":-1},"comment":{"valine":{"appId":"agrUIy35wmii07cPfX0p0UWx-MdYXbMMI","appKey":"xNDv6FEmi9xqlsf6out3W5c6","avatar":"mp","el":"#valine","emojiCDN":"https://cdn.jsdelivr.net/npm/emoji-datasource-google@5.0.1/img/google/64/","emojiMaps":{"100":"1f4af.png","alien":"1f47d.png","anger":"1f4a2.png","angry":"1f620.png","anguished":"1f627.png","astonished":"1f632.png","black_heart":"1f5a4.png","blue_heart":"1f499.png","blush":"1f60a.png","bomb":"1f4a3.png","boom":"1f4a5.png","broken_heart":"1f494.png","brown_heart":"1f90e.png","clown_face":"1f921.png","cold_face":"1f976.png","cold_sweat":"1f630.png","confounded":"1f616.png","confused":"1f615.png","cry":"1f622.png","crying_cat_face":"1f63f.png","cupid":"1f498.png","dash":"1f4a8.png","disappointed":"1f61e.png","disappointed_relieved":"1f625.png","dizzy":"1f4ab.png","dizzy_face":"1f635.png","drooling_face":"1f924.png","exploding_head":"1f92f.png","expressionless":"1f611.png","face_vomiting":"1f92e.png","face_with_cowboy_hat":"1f920.png","face_with_hand_over_mouth":"1f92d.png","face_with_head_bandage":"1f915.png","face_with_monocle":"1f9d0.png","face_with_raised_eyebrow":"1f928.png","face_with_rolling_eyes":"1f644.png","face_with_symbols_on_mouth":"1f92c.png","face_with_thermometer":"1f912.png","fearful":"1f628.png","flushed":"1f633.png","frowning":"1f626.png","ghost":"1f47b.png","gift_heart":"1f49d.png","green_heart":"1f49a.png","grimacing":"1f62c.png","grin":"1f601.png","grinning":"1f600.png","hankey":"1f4a9.png","hear_no_evil":"1f649.png","heart":"2764-fe0f.png","heart_decoration":"1f49f.png","heart_eyes":"1f60d.png","heart_eyes_cat":"1f63b.png","heartbeat":"1f493.png","heartpulse":"1f497.png","heavy_heart_exclamation_mark_ornament":"2763-fe0f.png","hole":"1f573-fe0f.png","hot_face":"1f975.png","hugging_face":"1f917.png","hushed":"1f62f.png","imp":"1f47f.png","innocent":"1f607.png","japanese_goblin":"1f47a.png","japanese_ogre":"1f479.png","joy":"1f602.png","joy_cat":"1f639.png","kiss":"1f48b.png","kissing":"1f617.png","kissing_cat":"1f63d.png","kissing_closed_eyes":"1f61a.png","kissing_heart":"1f618.png","kissing_smiling_eyes":"1f619.png","laughing":"1f606.png","left_speech_bubble":"1f5e8-fe0f.png","love_letter":"1f48c.png","lying_face":"1f925.png","mask":"1f637.png","money_mouth_face":"1f911.png","nauseated_face":"1f922.png","nerd_face":"1f913.png","neutral_face":"1f610.png","no_mouth":"1f636.png","open_mouth":"1f62e.png","orange_heart":"1f9e1.png","partying_face":"1f973.png","pensive":"1f614.png","persevere":"1f623.png","pleading_face":"1f97a.png","pouting_cat":"1f63e.png","purple_heart":"1f49c.png","rage":"1f621.png","relaxed":"263a-fe0f.png","relieved":"1f60c.png","revolving_hearts":"1f49e.png","right_anger_bubble":"1f5ef-fe0f.png","robot_face":"1f916.png","rolling_on_the_floor_laughing":"1f923.png","scream":"1f631.png","scream_cat":"1f640.png","see_no_evil":"1f648.png","shushing_face":"1f92b.png","skull":"1f480.png","skull_and_crossbones":"2620-fe0f.png","sleeping":"1f634.png","sleepy":"1f62a.png","slightly_frowning_face":"1f641.png","slightly_smiling_face":"1f642.png","smile":"1f604.png","smile_cat":"1f638.png","smiley":"1f603.png","smiley_cat":"1f63a.png","smiling_face_with_3_hearts":"1f970.png","smiling_imp":"1f608.png","smirk":"1f60f.png","smirk_cat":"1f63c.png","sneezing_face":"1f927.png","sob":"1f62d.png","space_invader":"1f47e.png","sparkling_heart":"1f496.png","speak_no_evil":"1f64a.png","speech_balloon":"1f4ac.png","star-struck":"1f929.png","stuck_out_tongue":"1f61b.png","stuck_out_tongue_closed_eyes":"1f61d.png","stuck_out_tongue_winking_eye":"1f61c.png","sunglasses":"1f60e.png","sweat":"1f613.png","sweat_drops":"1f4a6.png","sweat_smile":"1f605.png","thinking_face":"1f914.png","thought_balloon":"1f4ad.png","tired_face":"1f62b.png","triumph":"1f624.png","two_hearts":"1f495.png","unamused":"1f612.png","upside_down_face":"1f643.png","weary":"1f629.png","white_frowning_face":"2639-fe0f.png","white_heart":"1f90d.png","wink":"1f609.png","woozy_face":"1f974.png","worried":"1f61f.png","yawning_face":"1f971.png","yellow_heart":"1f49b.png","yum":"1f60b.png","zany_face":"1f92a.png","zipper_mouth_face":"1f910.png","zzz":"1f4a4.png"},"enableQQ":false,"highlight":true,"lang":"zh-cn","pageSize":10,"placeholder":"你的评论 ...","recordIP":true,"serverURLs":"https://agruiy35.api.lncldglobal.com","visitor":true}}};</script><script type="text/javascript" src="/js/theme.min.js"></script><script type="text/javascript">
+            window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());
+            gtag('config', 'G-JC9GDLXKD6', { 'anonymize_ip': true });
+        </script><script type="text/javascript" src="https://www.googletagmanager.com/gtag/js?id=G-JC9GDLXKD6" async></script><link rel="stylesheet" href="/pagefind/pagefind-ui.css">
+
+<div id="pagefind-overlay" class="pf-overlay" aria-hidden="true">
+    <div class="pf-modal" role="dialog" aria-modal="true" aria-label="搜索">
+        <button type="button" class="pf-close" id="pagefind-close" aria-label="清空">&times;</button>
+        <div id="pagefind-ui"></div>
+    </div>
+</div>
+
+<style>
+.pf-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    background: rgba(15, 23, 42, 0.45);
+    display: none;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 8vh 16px 16px;
+}
+.pf-overlay.open {
+    display: flex;
+}
+.pf-modal {
+    position: relative;
+    width: 560px;
+    max-width: 100%;
+    background: var(--card-background, #fff);
+    border-radius: 12px;
+    box-shadow: 0 16px 48px rgba(15, 23, 42, 0.28);
+    padding: 18px 18px 10px;
+}
+.pf-close {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    border: 0;
+    background: transparent;
+    font-size: 22px;
+    line-height: 1;
+    color: var(--secondary-font-color, #666);
+    cursor: pointer;
+    padding: 6px;
+}
+.pf-close:hover { color: var(--primary-font-color, #111); }
+#pagefind-ui { min-height: 40px; }
+@media (max-width: 680px) {
+    .pf-overlay { padding: 12px 10px; align-items: flex-start; }
+    .pf-modal { padding: 14px 12px 8px; border-radius: 10px; }
+}
+</style>
+
+<script src="/pagefind/pagefind-ui.js"></script>
+<script>
+(function () {
+    var overlay = document.getElementById('pagefind-overlay');
+    var modal = overlay.querySelector('.pf-modal');
+    var closeBtn = document.getElementById('pagefind-close');
+    var uiMount = document.getElementById('pagefind-ui');
+
+    function open() {
+        overlay.classList.add('open');
+        overlay.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        var input = uiMount.querySelector('input');
+        if (input) { setTimeout(function () { input.focus(); }, 60); }
+    }
+    function close() {
+        overlay.classList.remove('open');
+        overlay.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+    }
+
+    function bindTrigger(id) {
+        var el = document.getElementById(id);
+        if (el) { el.addEventListener('click', function (e) { e.preventDefault(); open(); }); }
+    }
+    bindTrigger('pagefind-trigger-desktop');
+    bindTrigger('pagefind-trigger-mobile');
+
+    closeBtn.addEventListener('click', close);
+    overlay.addEventListener('click', function (e) { if (e.target === overlay) close(); });
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && overlay.classList.contains('open')) { close(); }
+    });
+
+    if (typeof PagefindUI !== 'undefined') {
+        new PagefindUI({
+            element: uiMount,
+            showSubResults: true,
+            showImages: false,
+            highlightQuery: true,
+            translations: {
+                placeholder: '搜索文章标题、标签或内容…',
+                clear_search: '清除',
+                load_more: '加载更多结果',
+                search_label: '搜索',
+                filters_label: '筛选',
+                no_results: '没有找到结果'
+            }
+        });
+    }
+})();
+</script>
+</body>
+</html>
