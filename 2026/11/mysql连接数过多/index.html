@@ -657,7 +657,16 @@ app-after-kill  24
 <li>未实测：专用管理接口（<code>admin_address</code> 为空）；<code>SET PERSIST</code> 写 <code>mysqld-auto.cnf</code>；应用连接池在真实框架里的泄漏形态；生产环境“合适的 <code>max_connections</code> / <code>wait_timeout</code>”；把公式估算与容器实际 RSS 做逐字节对照</li>
 <li>官方文档读取日期：2026-11-25，链接见文首</li>
 </ul>
-</div><div class="post-footer" id="post-footer">
+</div><section class="related-tools" data-pagefind-ignore="all">
+            <h2 class="related-tools-title">同类工具实测</h2>
+            <ul class="related-tools-list"><li class="related-tools-item">
+                        <a class="related-tools-link" href="/2026/11/mysql%E6%85%A2%E6%9F%A5%E8%AF%A2%E6%97%A5%E5%BF%97%E6%80%8E%E4%B9%88%E7%9C%8B/">MySQL 慢查询日志怎么看？开启、mysqldumpslow 分析与日志文件太大清理（MySQL 8 实测）</a>
+                        <time class="related-tools-date" datetime="2026-11-24">2026-11-24</time><p class="related-tools-summary">MySQL 8 慢查询日志从开启、找文件、读懂每条记录，到用 mysqldumpslow 汇总、EXPLAIN ANALYZE 定位并加索引，再到日志文件太大时怎样安全清理和轮转。附 8.4 与 8.0 实测输出。</p></li><li class="related-tools-item">
+                        <a class="related-tools-link" href="/2026/11/docker%E7%A3%81%E7%9B%98%E6%BB%A1%E4%BA%86%E6%80%8E%E4%B9%88%E6%B8%85%E7%90%86/">Docker 磁盘满了怎么清理：先用 system df 查占用，再按容器、镜像、卷和构建缓存安全清理</a>
+                        <time class="related-tools-date" datetime="2026-11-25">2026-11-25</time><p class="related-tools-summary">服务器被 Docker 占满磁盘时，先用 docker info 确认数据目录，再用 system df 分清镜像、容器可写层、卷和构建缓存；对照 container/image/volume/builder/system prune 各自删什么，并说明 system prune -a 会删掉未被容器引用的镜像。日志清</p></li><li class="related-tools-item">
+                        <a class="related-tools-link" href="/2026/11/docker%E6%97%A5%E5%BF%97%E6%B8%85%E7%90%86%E4%B8%8E%E9%99%90%E5%88%B6%E5%A4%A7%E5%B0%8F/">Docker 日志清理与限制大小：日志在哪、怎么查看、应急清空与 max-size 根治</a>
+                        <time class="related-tools-date" datetime="2026-11-24">2026-11-24</time><p class="related-tools-summary">Docker 容器日志把磁盘写满时，先找到 json-file 日志位置并用 docker logs 查看，再选择重建容器或应急清空，最后用 max-size、max-file 限制大小。附实测输出和回滚方法。</p></li></ul>
+        </section><div class="post-footer" id="post-footer">
     <div class="post-info">
         <div class="post-info-line">
             <div class="post-info-mod">

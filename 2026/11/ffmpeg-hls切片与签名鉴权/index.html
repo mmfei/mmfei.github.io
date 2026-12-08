@@ -695,7 +695,16 @@ ffmpeg -hide_banner -nostdin -v error -i index.m3u8 -f null - 2&gt;decode-errors
 <p>在线手册会更新，本例还核对了实际安装版本的<code>ffmpeg -h muxer=hls</code>输出。没有把合成样例的成功推断为真实CDN成本、首屏时间、抗盗链强度或高并发能力。</p>
 <h2 id="同专题">同专题</h2>
 <p>这三篇可以单独阅读。说明见 <a href="/topics/video-processing/" rel="">视频任务与交付：三个可独立复现的技术示例</a>。上一篇是 <a href="/2026/11/ffmpeg%e5%90%88%e6%88%90%e5%ad%97%e5%b9%95%e4%b8%8e%e9%9f%b3%e8%bd%a8/" rel="">FFmpeg 合成字幕与音轨：显式选流、中文字体和时长对齐</a>。</p>
-</div><div class="post-footer" id="post-footer">
+</div><section class="related-tools" data-pagefind-ignore="all">
+            <h2 class="related-tools-title">同类工具实测</h2>
+            <ul class="related-tools-list"><li class="related-tools-item">
+                        <a class="related-tools-link" href="/2026/11/%E6%9C%AC%E5%9C%B0whisper%E7%94%9F%E6%88%90srt%E5%AD%97%E5%B9%95/">whisper 字幕生成：Linux 上用 whisper.cpp 把音视频转成可编辑 SRT</a>
+                        <time class="related-tools-date" datetime="2026-11-25">2026-11-25</time><p class="related-tools-summary">在 Linux 服务器上编译社区移植 whisper.cpp，下载并校验 OpenAI Whisper 的多语种 base 模型，用 FFmpeg 从视频抽出 16 kHz 单声道 WAV，在 CPU 上生成可编辑 SRT。文中记录本机耗时、字幕格式核验，以及中文场景和小模型的限制。不调用付费云 API。</p></li><li class="related-tools-item">
+                        <a class="related-tools-link" href="/2026/11/ffmpeg%E5%90%88%E6%88%90%E5%AD%97%E5%B9%95%E4%B8%8E%E9%9F%B3%E8%BD%A8/">FFmpeg 合成字幕与音轨：显式选流、中文字体和时长对齐</a>
+                        <time class="related-tools-date" datetime="2026-11-19">2026-11-19</time><p class="related-tools-summary">以短剧后期为场景，用FFmpeg与libass烧录中文字幕、显式选择视频和配音音轨，并通过ffprobe、完整解码与尾部静音检查验证合成结果。</p></li><li class="related-tools-item">
+                        <a class="related-tools-link" href="/2026/11/python-sqlite%E8%A7%86%E9%A2%91%E4%BB%BB%E5%8A%A1%E9%98%9F%E5%88%97/">Python &#43; SQLite 实现视频任务队列：幂等、重试与租约恢复</a>
+                        <time class="related-tools-date" datetime="2026-11-19">2026-11-19</time><p class="related-tools-summary">用Python标准库与SQLite实现一个可复现的单机任务队列，以模拟视频生成接口演示重复提交、退避重试、租约过期恢复和旧worker确认隔离，明确外部幂等的边界。</p></li></ul>
+        </section><div class="post-footer" id="post-footer">
     <div class="post-info">
         <div class="post-info-line">
             <div class="post-info-mod">

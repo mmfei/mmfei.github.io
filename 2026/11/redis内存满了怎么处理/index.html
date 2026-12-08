@@ -754,7 +754,14 @@ redis-cli -h 127.0.0.1 -p <span class="m">26379</span> CONFIG SET activedefrag n
 <li>未实测：32 位的 3GB 隐含上限；复制/AOF 场景下 <code>mem_not_counted_for_evict</code> 对容量规划的具体影响；<code>allkeys-lfu</code> / <code>volatile-ttl</code> 等其它策略的淘汰效果；主动碎片整理实际回收效果（命令已执行，约 8 秒内未启动）；带密码或 ACL 时 <code>CONFIG REWRITE</code> 的完整文件内容；生产数据上的“合适上限”</li>
 <li>官方文档读取日期：2026-11-25，链接见文首</li>
 </ul>
-</div><div class="post-footer" id="post-footer">
+</div><section class="related-tools" data-pagefind-ignore="all">
+            <h2 class="related-tools-title">同类工具实测</h2>
+            <ul class="related-tools-list"><li class="related-tools-item">
+                        <a class="related-tools-link" href="/2024/08/ubuntu%E5%AE%89%E8%A3%85redis/">在 Ubuntu 上用 apt 安装 Redis</a>
+                        <time class="related-tools-date" datetime="2024-08-07">2024-08-07</time><p class="related-tools-summary">在 Ubuntu 上用发行版软件源安装 redis-server：先核验系统与仓库版本，再完成安装、状态检查、绑定地址与保护模式核验，并说明回滚注意。</p></li><li class="related-tools-item">
+                        <a class="related-tools-link" href="/2023/11/phpredis%E7%9A%84%E4%BD%BF%E7%94%A8/">phpredis的使用</a>
+                        <time class="related-tools-date" datetime="2023-11-07">2023-11-07</time><p class="related-tools-summary">1、redis的5种数据类型： string 字符串（可以为整形、浮点型和字符串，统称为元素） list 列表（实现队列,元素不唯一，先入先出原则）-- 理解成水管 set</p></li></ul>
+        </section><div class="post-footer" id="post-footer">
     <div class="post-info">
         <div class="post-info-line">
             <div class="post-info-mod">

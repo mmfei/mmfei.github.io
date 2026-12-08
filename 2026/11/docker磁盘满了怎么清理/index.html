@@ -604,7 +604,16 @@ Containers      3         3         31.46MB   0B (0%)
 </ul>
 </li>
 </ul>
-</div><div class="post-footer" id="post-footer">
+</div><section class="related-tools" data-pagefind-ignore="all">
+            <h2 class="related-tools-title">同类工具实测</h2>
+            <ul class="related-tools-list"><li class="related-tools-item">
+                        <a class="related-tools-link" href="/2026/11/docker%E6%97%A5%E5%BF%97%E6%B8%85%E7%90%86%E4%B8%8E%E9%99%90%E5%88%B6%E5%A4%A7%E5%B0%8F/">Docker 日志清理与限制大小：日志在哪、怎么查看、应急清空与 max-size 根治</a>
+                        <time class="related-tools-date" datetime="2026-11-24">2026-11-24</time><p class="related-tools-summary">Docker 容器日志把磁盘写满时，先找到 json-file 日志位置并用 docker logs 查看，再选择重建容器或应急清空，最后用 max-size、max-file 限制大小。附实测输出和回滚方法。</p></li><li class="related-tools-item">
+                        <a class="related-tools-link" href="/2026/11/mysql%E8%BF%9E%E6%8E%A5%E6%95%B0%E8%BF%87%E5%A4%9A/">MySQL 连接数过多（too many connections）怎么处理？查看占用、KILL 与 max_connections（8.4 实测）</a>
+                        <time class="related-tools-date" datetime="2026-11-25">2026-11-25</time><p class="related-tools-summary">在官方 MySQL 8.4.13 一次性容器里查看当前连接，复现 1040 Too many connections，验证为 CONNECTION_ADMIN 预留的额外连接，用 PROCESSLIST 定位并 KILL 会话，并说明 SET GLOBAL 与配置文件、重启的关系。</p></li><li class="related-tools-item">
+                        <a class="related-tools-link" href="/2026/11/gitlab%E5%A4%87%E4%BB%BD%E8%BF%98%E5%8E%9F%E5%88%B0%E5%8F%A6%E4%B8%80%E5%8F%B0%E6%9C%8D%E5%8A%A1%E5%99%A8/">GitLab 备份还原到另一台服务器：gitlab-backup、gitlab-secrets.json 和版本一致性实测（Docker 部署）</a>
+                        <time class="related-tools-date" datetime="2026-11-24">2026-11-24</time><p class="related-tools-summary">把 Docker 部署的 GitLab CE 迁移到新服务器：旧机 gitlab-backup create，连同 gitlab-secrets.json、gitlab.rb 一起带走，新机装完全相同的版本后按顺序还原，再用 doctor:secrets、gitlab:check 校验。附忘带密钥文件、版本不一致、备份</p></li></ul>
+        </section><div class="post-footer" id="post-footer">
     <div class="post-info">
         <div class="post-info-line">
             <div class="post-info-mod">
