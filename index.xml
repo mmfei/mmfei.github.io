@@ -28,6 +28,13 @@
     <guid>https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E5%90%88%E5%B9%B6%E9%9F%B3%E9%A2%91%E5%85%8D%E8%B4%B9audio-joiner/</guid>
     <description><![CDATA[手里有两段已经录好的短音频，想按顺序接成一段再保存，而不是从一段里剪出中间，就需要合并。这篇按本机实测，走通 audio-joiner.com]]></description>
 </item><item>
+    <title>MOV 转 MP4 免费在线：用网页工具把 MOV 视频转成 MP4（实测）</title>
+    <link>https://www.mmfei.com/2026/12/mov%E8%BD%ACmp4%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFconvertio/</link>
+    <pubDate>Tue, 08 Dec 2026 09:44:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/mov%E8%BD%ACmp4%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFconvertio/</guid>
+    <description><![CDATA[苹果设备导出的 MOV，在部分电脑或网页上不好打开，想先转成更常见的 MP4 再发给别人或上传，就需要换容器。这篇按本机实测：当天先试 CloudCon]]></description>
+</item><item>
     <title>M4A 转 MP3 免费在线：用网页工具把录音文件转成 MP3（实测）</title>
     <link>https://www.mmfei.com/2026/12/m4a%E8%BD%ACmp3%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</link>
     <pubDate>Tue, 08 Dec 2026 09:40:00 &#43;0700</pubDate>
@@ -69,12 +76,5 @@
     <author>作者</author>
     <guid>https://www.mmfei.com/2026/12/jpg%E8%BD%ACpng%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</guid>
     <description><![CDATA[手里是一张普通的 JPG，想转成 PNG 再发给只要这种格式的人，或者插入只能接受 PNG 的地方，就需要先转格式。这篇按本机实测，走通 CloudConvert 的网页版「JPG to P]]></description>
-</item><item>
-    <title>用网页把会议笔记整理成纪要：免登录把草稿变成可核对的要点（实测）</title>
-    <link>https://www.mmfei.com/2026/12/%E7%94%A8%E7%BD%91%E9%A1%B5%E6%8A%8A%E4%BC%9A%E8%AE%AE%E7%AC%94%E8%AE%B0%E6%95%B4%E7%90%86%E6%88%90%E7%BA%AA%E8%A6%81duckai/</link>
-    <pubDate>Sun, 06 Dec 2026 09:56:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/12/%E7%94%A8%E7%BD%91%E9%A1%B5%E6%8A%8A%E4%BC%9A%E8%AE%AE%E7%AC%94%E8%AE%B0%E6%95%B4%E7%90%86%E6%88%90%E7%BA%AA%E8%A6%81duckai/</guid>
-    <description><![CDATA[用网页 AI 把会议草稿整理成纪要，可以先把已经写好的文字粘贴到对话里，再对照原稿看议题、结论和待办是否写对。这篇按本机实测，走通 Duck.ai：]]></description>
 </item></channel>
 </rss>
