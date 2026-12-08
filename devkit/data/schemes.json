@@ -1,0 +1,136 @@
+{
+  "siteNote": "本站自配示例，没有外部经典出处。",
+  "classicNote": "有来源的配色。预览里的背景、表面、正文、次要文字和强调色是本站为了小界面预览做的角色对应，不是原作者公布的官方界面角色。",
+  "sitePresets": [
+    {
+      "id": "light-blue",
+      "name": "清爽蓝白",
+      "background": "#f8f9fa",
+      "text": "#212529",
+      "primary": "#1971c2",
+      "accent": "#0ca678"
+    },
+    {
+      "id": "dark-violet",
+      "name": "深色紫青",
+      "background": "#212529",
+      "text": "#f8f9fa",
+      "primary": "#b197fc",
+      "accent": "#66d9e8"
+    },
+    {
+      "id": "warm-orange",
+      "name": "暖橙中性",
+      "background": "#fff4e6",
+      "text": "#343a40",
+      "primary": "#d9480f",
+      "accent": "#087f5b"
+    }
+  ],
+  "classic": [
+    {
+      "id": "solarized-light",
+      "name": "Solarized Light",
+      "palette": {
+        "base03": "#002b36",
+        "base02": "#073642",
+        "base01": "#586e75",
+        "base00": "#657b83",
+        "base0": "#839496",
+        "base1": "#93a1a1",
+        "base2": "#eee8d5",
+        "base3": "#fdf6e3",
+        "yellow": "#b58900",
+        "orange": "#cb4b16",
+        "red": "#dc322f",
+        "magenta": "#d33682",
+        "violet": "#6c71c4",
+        "blue": "#268bd2",
+        "cyan": "#2aa198",
+        "green": "#859900"
+      },
+      "preview_roles": {
+        "background": "#fdf6e3",
+        "surface": "#eee8d5",
+        "text": "#657b83",
+        "muted": "#93a1a1",
+        "accent": "#268bd2"
+      },
+      "author": "Ethan Schoonover",
+      "source": "https://github.com/altercation/solarized/blob/master/README.md",
+      "license": "MIT",
+      "license_source": "https://github.com/altercation/solarized/blob/master/LICENSE",
+      "application_note": "官方用于终端和GUI的明暗双模式方案。App卡片/按钮的角色映射为本站预览适配，不冒称官方App设计规范。"
+    },
+    {
+      "id": "solarized-dark",
+      "name": "Solarized Dark",
+      "palette": {
+        "base03": "#002b36",
+        "base02": "#073642",
+        "base01": "#586e75",
+        "base00": "#657b83",
+        "base0": "#839496",
+        "base1": "#93a1a1",
+        "base2": "#eee8d5",
+        "base3": "#fdf6e3",
+        "yellow": "#b58900",
+        "orange": "#cb4b16",
+        "red": "#dc322f",
+        "magenta": "#d33682",
+        "violet": "#6c71c4",
+        "blue": "#268bd2",
+        "cyan": "#2aa198",
+        "green": "#859900"
+      },
+      "preview_roles": {
+        "background": "#002b36",
+        "surface": "#073642",
+        "text": "#839496",
+        "muted": "#586e75",
+        "accent": "#268bd2"
+      },
+      "author": "Ethan Schoonover",
+      "source": "https://github.com/altercation/solarized/blob/master/README.md",
+      "license": "MIT",
+      "license_source": "https://github.com/altercation/solarized/blob/master/LICENSE",
+      "application_note": "保留官方base03背景/base0正文的关系，不能把base00误作深色正文。App角色映射为本站适配。"
+    },
+    {
+      "id": "dracula-oss",
+      "name": "Dracula OSS",
+      "palette": {
+        "Background": "#282a36",
+        "Current Line": "#44475a",
+        "Selection": "#44475a",
+        "Foreground": "#f8f8f2",
+        "Comment": "#6272a4",
+        "Cyan": "#8be9fd",
+        "Green": "#50fa7b",
+        "Orange": "#ffb86c",
+        "Pink": "#ff79c6",
+        "Purple": "#bd93f9",
+        "Red": "#ff5555",
+        "Yellow": "#f1fa8c"
+      },
+      "preview_roles": {
+        "background": "#282a36",
+        "surface": "#44475a",
+        "text": "#f8f8f2",
+        "muted": "#6272a4",
+        "accent": "#bd93f9"
+      },
+      "author": "Dracula Theme",
+      "source": "https://github.com/dracula/dracula-theme/blob/master/README.md",
+      "license": "MIT",
+      "license_source": "https://github.com/dracula/dracula-theme/blob/master/LICENSE",
+      "application_note": "只收录Color Palette (OSS)的Dracula，不包括付费产品素材；不要将整个网站、其他移植或付费主题默认视作MIT。"
+    }
+  ],
+  "rules": [
+    "改色后的方案标自定义变体，不再直接标为未修改官方方案。",
+    "保留来源与完整版权许可；不复制Logo或冒称品牌官方合作。",
+    "按钮、禁用态、细小字、边框等每组实际前景/背景仍须对比度检查，不以主题名代替验收。",
+    "前一批清爽蓝白等3套是本站拟定组合，与本文件的有来源经典方案分开。"
+  ]
+}

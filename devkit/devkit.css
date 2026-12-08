@@ -1,0 +1,62 @@
+.devkit { color: inherit; padding-top: 2.5rem; }
+.devkit h1 { font-size: 1.75rem; font-weight: 700; line-height: 1.25; margin: 0.2rem 0 0.8rem; }
+.devkit-label { margin: 1.15rem 0 0.35rem; font-size: 1rem; font-weight: 650; line-height: 1.4; }
+.devkit-kicker { margin: 0; }
+.devkit-nav { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1rem; }
+.devkit-nav a { display: inline-block; padding: 0.35rem 0.6rem; border: 1px solid currentColor; border-radius: 999px; text-decoration: none; }
+.devkit-nav a[aria-current="page"] { font-weight: 700; }
+.devkit-prose { margin-bottom: 1rem; }
+.devkit-prose p, .devkit-note { max-width: 42rem; }
+.devkit-grid { display: grid; gap: 0.8rem; }
+.devkit-field { display: grid; gap: 0.3rem; font-weight: 600; }
+.devkit input, .devkit select, .devkit textarea, .devkit button {
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.devkit textarea, .devkit input[type="text"], .devkit input[type="number"], .devkit select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid currentColor;
+  border-radius: 0.4rem;
+  background: transparent;
+  color: inherit;
+}
+.devkit textarea { min-height: 9rem; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-weight: 400; }
+.devkit-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.devkit button {
+  min-height: 44px;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid currentColor;
+  border-radius: 0.4rem;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+.devkit button:focus-visible, .devkit a:focus-visible, .devkit input:focus-visible, .devkit select:focus-visible, .devkit textarea:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
+}
+.devkit-out {
+  white-space: pre-wrap;
+  word-break: break-word;
+  padding: 0.8rem;
+  border: 1px solid currentColor;
+  border-radius: 0.4rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+.devkit-status { min-height: 1.4rem; }
+.devkit-fail { font-weight: 700; }
+.devkit-row { padding: 0.7rem 0; border-top: 1px solid currentColor; }
+.devkit-swatches { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.devkit-swatch { width: 11rem; display: grid; gap: 0.25rem; padding: 0.4rem; border: 1px solid currentColor; border-radius: 0.4rem; }
+.devkit-swatch input[type="color"] { width: 100%; height: 44px; padding: 0; border: 0; background: transparent; }
+.devkit-preview { border: 1px solid currentColor; border-radius: 0.6rem; padding: 0.8rem; }
+.devkit-card { border-radius: 0.5rem; padding: 0.8rem; margin-top: 0.6rem; }
+.devkit-chips { display: flex; flex-wrap: wrap; gap: 0.35rem; max-height: 11rem; overflow: auto; }
+.devkit-chips button { min-height: 36px; }
+@media (max-width: 700px) {
+  .devkit h1 { font-size: 1.4rem; }
+  .devkit-swatch { width: 100%; }
+}

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>本地开发小工具 on 木木飞</title>
+    <link>https://www.mmfei.com/tools/devkit/</link>
+    <description>Recent content in 本地开发小工具 on 木木飞</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh-CN</language>
+    <managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
+    <webMaster>wlfkongl@gmail.com (mmfei)</webMaster>
+    <lastBuildDate>Thu, 19 Nov 2026 18:00:00 +0700</lastBuildDate><atom:link href="https://www.mmfei.com/tools/devkit/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>格式化 JSON</title>
+      <link>https://www.mmfei.com/tools/devkit/json/</link>
+      <pubDate>Thu, 19 Nov 2026 18:00:00 +0700</pubDate>
+      <author>wlfkongl@gmail.com (mmfei)</author>
+      <guid>https://www.mmfei.com/tools/devkit/json/</guid>
+      <description>粘贴文本，或选择本机上的文本文件。这一页不会检测其他网页。</description>
+    </item>
+    
+    <item>
+      <title>URL 与 Base64 编码</title>
+      <link>https://www.mmfei.com/tools/devkit/encode/</link>
+      <pubDate>Thu, 19 Nov 2026 18:00:00 +0700</pubDate>
+      <author>wlfkongl@gmail.com (mmfei)</author>
+      <guid>https://www.mmfei.com/tools/devkit/encode/</guid>
+      <description>只转换你输入的文本。URL 编码和 Base64 都不是加密。</description>
+    </item>
+    
+    <item>
+      <title>转换 Unix 时间戳</title>
+      <link>https://www.mmfei.com/tools/devkit/time/</link>
+      <pubDate>Thu, 19 Nov 2026 18:00:00 +0700</pubDate>
+      <author>wlfkongl@gmail.com (mmfei)</author>
+      <guid>https://www.mmfei.com/tools/devkit/time/</guid>
+      <description>可以指定秒或毫秒。选自动时，绝对值小于 100000000000 的整数按秒，结果里会写明。</description>
+    </item>
+    
+    <item>
+      <title>生成 UUID</title>
+      <link>https://www.mmfei.com/tools/devkit/uuid/</link>
+      <pubDate>Thu, 19 Nov 2026 18:00:00 +0700</pubDate>
+      <author>wlfkongl@gmail.com (mmfei)</author>
+      <guid>https://www.mmfei.com/tools/devkit/uuid/</guid>
+      <description>使用这台设备的随机数。不生成雪花 ID。</description>
+    </item>
+    
+    <item>
+      <title>整数进制转换</title>
+      <link>https://www.mmfei.com/tools/devkit/radix/</link>
+      <pubDate>Thu, 19 Nov 2026 18:00:00 +0700</pubDate>
+      <author>wlfkongl@gmail.com (mmfei)</author>
+      <guid>https://www.mmfei.com/tools/devkit/radix/</guid>
+      <description>输入整数和两个进制。超长内容会停。</description>
+    </item>
+    
+    <item>
+      <title>测试正则表达式</title>
+      <link>https://www.mmfei.com/tools/devkit/regex/</link>
+      <pubDate>Thu, 19 Nov 2026 18:00:00 +0700</pubDate>
+      <author>wlfkongl@gmail.com (mmfei)</author>
+      <guid>https://www.mmfei.com/tools/devkit/regex/</guid>
+      <description>点按钮后才运行。替换内容不会被当成函数执行。</description>
+    </item>
+    
+    <item>
+      <title>生成二维码</title>
+      <link>https://www.mmfei.com/tools/devkit/qrcode/</link>
+      <pubDate>Thu, 19 Nov 2026 18:00:00 +0700</pubDate>
+      <author>wlfkongl@gmail.com (mmfei)</author>
+      <guid>https://www.mmfei.com/tools/devkit/qrcode/</guid>
+      <description>生成使用 Project Nayuki 的 MIT 二维码库，许可见 /devkit/licenses/qrcodegen.txt。</description>
+    </item>
+    
+    <item>
+      <title>配色与对比度</title>
+      <link>https://www.mmfei.com/tools/devkit/color/</link>
+      <pubDate>Thu, 19 Nov 2026 18:00:00 +0700</pubDate>
+      <author>wlfkongl@gmail.com (mmfei)</author>
+      <guid>https://www.mmfei.com/tools/devkit/color/</guid>
+      <description>先改颜色，再看预览和这一对的对比度。整套方案没有一个总的通过标记。</description>
+    </item>
+    
+    <item>
+      <title>这批工具做到哪</title>
+      <link>https://www.mmfei.com/tools/devkit/scope/</link>
+      <pubDate>Thu, 19 Nov 2026 18:00:00 +0700</pubDate>
+      <author>wlfkongl@gmail.com (mmfei)</author>
+      <guid>https://www.mmfei.com/tools/devkit/scope/</guid>
+      <description>FeHelper 的许可是 MIT，版权属于 zhaoxianlie（2019），全文在 /devkit/licenses/fehelper.txt。README</description>
+    </item>
+    
+  </channel>
+</rss>
