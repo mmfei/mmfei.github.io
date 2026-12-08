@@ -11,7 +11,8 @@
 - [RSS 订阅](https://www.mmfei.com/index.xml): 站点 RSS Feed
 - [JSON Feed](https://www.mmfei.com/index.json): 结构化订阅
 
-## 文章索引（共 113 篇）
+## 文章索引（共 114 篇）
+- [AI 把零散工作记录整理成周报：网页免登录整理并核对（实测）](https://www.mmfei.com/2026/12/ai%E6%8A%8A%E9%9B%B6%E6%95%A3%E5%B7%A5%E4%BD%9C%E8%AE%B0%E5%BD%95%E6%95%B4%E7%90%86%E6%88%90%E5%91%A8%E6%8A%A5duckai/) — 2026-12-08 · 分类: AI · 标签: AI周报, 工作记录, Duck.ai, DuckDuckGo, AI实践
 - [在线合并音频：用网页工具把两段音频接成一段（实测）](https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E5%90%88%E5%B9%B6%E9%9F%B3%E9%A2%91%E5%85%8D%E8%B4%B9audio-joiner/) — 2026-12-08 · 分类: 办公效率 · 标签: 在线合并音频, Audio Joiner, 免费工具, 在线工具
 - [AI 把口语草稿改成正式通知：网页免登录改写并核对（实测）](https://www.mmfei.com/2026/12/ai%E6%8A%8A%E5%8F%A3%E8%AF%AD%E8%8D%89%E7%A8%BF%E6%94%B9%E6%88%90%E6%AD%A3%E5%BC%8F%E9%80%9A%E7%9F%A5duckai/) — 2026-12-07 · 分类: AI · 标签: AI改写通知, 口语草稿, Duck.ai, DuckDuckGo, AI实践
 - [在线裁剪视频：用网页工具剪出需要的片段（实测）](https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E8%A3%81%E5%89%AA%E8%A7%86%E9%A2%91%E5%85%8D%E8%B4%B9online-video-cutter/) — 2026-12-07 · 分类: 办公效率 · 标签: 在线裁剪视频, 视频剪辑, online-video-cutter, Clideo, 免费工具, 在线工具
