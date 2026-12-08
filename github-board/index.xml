@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>GitHub 分类观察榜 on 木木飞</title>
+    <link>https://www.mmfei.com/github-board/</link>
+    <description>Recent content in GitHub 分类观察榜 on 木木飞</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh-CN</language>
+    <managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
+    <webMaster>wlfkongl@gmail.com (mmfei)</webMaster>
+    <lastBuildDate>Thu, 19 Nov 2026 12:00:00 +0700</lastBuildDate><atom:link href="https://www.mmfei.com/github-board/index.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>

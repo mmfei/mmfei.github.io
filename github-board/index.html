@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noodp" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1">
+        <title>GitHub 分类观察榜 - 木木飞</title><meta name="Description" content="收录 GitHub Trending 官方 today 窗口的公开仓库，按源页面顺序排列，并标出语言、许可证和归档状态。本站还没有可比的 Star 快照，不显示日增量；许可证未知不会写成可商用。"><meta property="og:title" content="GitHub 分类观察榜" />
+<meta property="og:description" content="收录 GitHub Trending 官方 today 窗口的公开仓库，按源页面顺序排列，并标出语言、许可证和归档状态。本站还没有可比的 Star 快照，不显示日增量；许可证未知不会写成可商用。" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.mmfei.com/github-board/" /><meta property="og:image" content="https://www.mmfei.com/images/avatar.jpg"/>
+
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="https://www.mmfei.com/images/avatar.jpg"/>
+
+<meta name="twitter:title" content="GitHub 分类观察榜"/>
+<meta name="twitter:description" content="收录 GitHub Trending 官方 today 窗口的公开仓库，按源页面顺序排列，并标出语言、许可证和归档状态。本站还没有可比的 Star 快照，不显示日增量；许可证未知不会写成可商用。"/>
+<meta name="application-name" content="木木飞">
+<meta name="apple-mobile-web-app-title" content="木木飞"><meta name="theme-color" content="#ffffff"><meta name="msapplication-TileColor" content="#da532c"><link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5"><link rel="manifest" href="/site.webmanifest"><link rel="canonical" href="https://www.mmfei.com/github-board/" /><link rel="alternate" href="/github-board/index.xml" type="application/rss+xml" title="木木飞">
+    <link rel="feed" href="/github-board/index.xml" type="application/rss+xml" title="木木飞"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/normalize.css@8.0.1/normalize.min.css"><link rel="stylesheet" href="/css/style.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.13.0/css/all.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/animate.css@3.7.2/animate.min.css"></head>
+    <body header-desktop="fixed" header-mobile="auto"><script type="text/javascript">(window.localStorage && localStorage.getItem('theme') ? localStorage.getItem('theme') === 'dark' : ('light' === 'auto' ? window.matchMedia('(prefers-color-scheme: dark)').matches : 'light' === 'dark')) && document.body.setAttribute('theme', 'dark');</script>
+
+        <div id="mask"></div><div class="wrapper"><header class="desktop" id="header-desktop">
+    <div class="header-wrapper">
+        <div class="header-title">
+            <a href="/" title="木木飞"><img
+        class="lazyload logo"
+        src="/svg/loading.min.svg"
+        data-src="/images/avatar.jpg"
+        data-srcset="/images/avatar.jpg, /images/avatar.jpg 1.5x, /images/avatar.jpg 2x"
+        data-sizes="auto"
+        alt="/images/avatar.jpg"
+        title="/images/avatar.jpg" /><span class="header-title-pre"><i class='far fa-kiss-wink-heart fa-fw'></i></span>木木飞</a>
+        </div>
+        <div class="menu">
+            <div class="menu-inner"><a class="menu-item" href="/posts/">所有文章</a><a class="menu-item" href="/tags/">标签</a><a class="menu-item" href="/categories/">分类</a><a class="menu-item" href="/friend/">友链</a><a class="menu-item" href="/about/">关于</a><a class="menu-item" href="/topics/video-processing/">专题</a><div class="menu-item menu-has-sub">
+        <a class="menu-parent-link" href="/tools/" title="工具总览">工具</a>
+        <button type="button" class="menu-sub-toggle" aria-expanded="false" aria-controls="menu-sub-tools-desktop" aria-label="展开工具">
+            <i class="fas fa-chevron-down fa-fw" aria-hidden="true"></i>
+        </button>
+        <div class="menu-sub" id="menu-sub-tools-desktop"><a href="/tools/fonts/" title="用同一段文字比较已核实字体">字体对比</a><a href="/free-resources/" title="域名、服务器、GPU 与设计稿官方入口">免费资源</a></div>
+    </div><a class="menu-item" href="/ai-free-models/" title="免费 API 目录">AI免费大模型</a><span class="menu-item delimiter"></span><a href="javascript:void(0);" class="menu-item search" id="pagefind-trigger-desktop" title="搜索">
+                    <i class="fas fa-search fa-fw"></i>
+                </a>
+                <a href="javascript:void(0);" class="menu-item theme-switch" title="切换主题">
+                    <i class="fas fa-adjust fa-fw"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</header><header class="mobile" id="header-mobile">
+    <div class="header-container">
+        <div class="header-wrapper">
+            <div class="header-title">
+                <a href="/" title="木木飞"><img
+        class="lazyload logo"
+        src="/svg/loading.min.svg"
+        data-src="/images/avatar.jpg"
+        data-srcset="/images/avatar.jpg, /images/avatar.jpg 1.5x, /images/avatar.jpg 2x"
+        data-sizes="auto"
+        alt="/images/avatar.jpg"
+        title="/images/avatar.jpg" /><span class="header-title-pre"><i class='far fa-kiss-wink-heart fa-fw'></i></span>木木飞</a>
+            </div>
+            <div class="menu-toggle" id="menu-toggle-mobile">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="menu" id="menu-mobile">
+                <a href="javascript:void(0);" class="menu-item" id="pagefind-trigger-mobile" title="搜索">
+                    <i class="fas fa-search fa-fw"></i>
+                </a><a class="menu-item" href="/posts/">所有文章</a><a class="menu-item" href="/tags/">标签</a><a class="menu-item" href="/categories/">分类</a><a class="menu-item" href="/friend/">友链</a><a class="menu-item" href="/about/">关于</a><a class="menu-item" href="/topics/video-processing/">专题</a><div class="menu-item menu-has-sub">
+        <a class="menu-parent-link" href="/tools/" title="工具总览">工具</a>
+        <button type="button" class="menu-sub-toggle" aria-expanded="false" aria-controls="menu-sub-tools-mobile" aria-label="展开工具">
+            <i class="fas fa-chevron-down fa-fw" aria-hidden="true"></i>
+        </button>
+        <div class="menu-sub" id="menu-sub-tools-mobile"><a href="/tools/fonts/" title="用同一段文字比较已核实字体">字体对比</a><a href="/free-resources/" title="域名、服务器、GPU 与设计稿官方入口">免费资源</a></div>
+    </div><a class="menu-item" href="/ai-free-models/" title="免费 API 目录">AI免费大模型</a><a href="javascript:void(0);" class="menu-item theme-switch" title="切换主题">
+                <i class="fas fa-adjust fa-fw"></i>
+            </a></div>
+    </div>
+</header>
+<style>
+#header-desktop .header-wrapper .menu { overflow: visible; }
+#header-desktop .menu-has-sub { position: relative; display: inline-block; }
+#header-desktop .menu-parent-link,
+#header-mobile .menu-parent-link { color: inherit; text-decoration: none; }
+#header-desktop .menu-has-sub.active .menu-parent-link { font-weight: 900; }
+#header-desktop .menu-sub-toggle {
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    line-height: 1;
+    padding: 0 2px;
+    cursor: pointer;
+}
+#header-desktop .menu-sub {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    min-width: 8.5rem;
+    margin: 0;
+    padding: 6px 0;
+    text-align: left;
+    background: #f8f8f8;
+    border: 1px solid #f0f0f0;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, .12);
+    z-index: 220;
+}
+#header-desktop .menu-has-sub:hover > .menu-sub,
+#header-desktop .menu-has-sub:focus-within > .menu-sub,
+#header-desktop .menu-has-sub.is-open > .menu-sub { display: block; }
+#header-desktop .menu-sub a { display: block; padding: 6px 14px; white-space: nowrap; color: inherit; text-decoration: none; }
+body[theme=dark] #header-desktop .menu-sub { background: #252627; border-color: #363636; }
+#header-mobile .menu-has-sub,
+#header-mobile .menu-parent-link,
+#header-mobile .menu-sub,
+#header-mobile .menu-sub a { display: block; }
+#header-mobile .menu-parent-link,
+#header-mobile .menu-sub a { line-height: 2.5rem; }
+#header-mobile .menu-sub-toggle { display: none; }
+</style>
+<script>
+(function () {
+    var buttons = document.querySelectorAll(".menu-sub-toggle");
+    Array.prototype.forEach.call(buttons, function (button) {
+        button.addEventListener("click", function () {
+            var item = button.parentNode;
+            var open = item.classList.toggle("is-open");
+            button.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+    });
+    document.addEventListener("keydown", function (event) {
+        if (event.key !== "Escape") return;
+        Array.prototype.forEach.call(buttons, function (button) {
+            button.parentNode.classList.remove("is-open");
+            button.setAttribute("aria-expanded", "false");
+        });
+    });
+})();
+</script>
+<main class="main">
+                <div class="container"><style>
+.gb { box-sizing: border-box; width: 100%; max-width: 1120px; margin: 0 auto; padding: 4.75rem 0 3rem; color: #0d253d; font-family: Inter, "SF Pro Display", "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+.gb *, .gb *::before, .gb *::after { box-sizing: border-box; }
+.gb h1, .gb h2, .gb p { margin: 0; }
+.gb a { color: #4434d4; }
+.gb-kicker { margin: 0 0 .75rem; color: #533afd; font-size: .82rem; font-weight: 700; letter-spacing: .04em; }
+.gb h1 { font-size: clamp(1.8rem, 3vw, 2.6rem); line-height: 1.15; letter-spacing: -.03em; }
+.gb-lead, .gb-note { margin-top: .9rem; color: #273951; line-height: 1.65; }
+.gb-facts, .gb-card { margin-top: 1rem; background: #f6f9fc; border: 1px solid #e3e8ee; border-radius: 16px; }
+.gb-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: .75rem; padding: 1rem; }
+.gb-facts div { min-width: 0; }
+.gb-facts dt { color: #64748d; font-size: .78rem; }
+.gb-facts dd { margin: .2rem 0 0; font-variant-numeric: tabular-nums; }
+.gb-alert { margin-top: 1rem; padding: .85rem 1rem; border-radius: 12px; background: #fff4f2; border: 1px solid #f3c7c0; }
+.gb-filters { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.25rem 0 .5rem; }
+.gb-filters button { min-height: 44px; padding: .45rem .8rem; border-radius: 999px; border: 1px solid #e3e8ee; background: #fff; color: #0d253d; font: inherit; }
+.gb-filters button[aria-pressed="true"] { background: #533afd; border-color: #533afd; color: #fff; }
+.gb-list { list-style: none; margin: .5rem 0 0; padding: 0; display: grid; gap: .85rem; }
+.gb-card { padding: 1rem 1.05rem 1.1rem; }
+.gb-card h2 { font-size: 1.15rem; line-height: 1.35; }
+.gb-pos { display: inline-block; margin-right: .4rem; color: #64748d; font-variant-numeric: tabular-nums; }
+.gb-tags { display: flex; flex-wrap: wrap; gap: .35rem; margin: .55rem 0; padding: 0; list-style: none; }
+.gb-tags li, .gb-unk { display: inline-block; padding: .12rem .45rem; border-radius: 999px; background: #fff; border: 1px solid #e3e8ee; font-size: .78rem; }
+.gb-meta { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: .35rem .8rem; margin: .7rem 0 0; }
+.gb-meta div { min-width: 0; }
+.gb-meta dt { color: #64748d; font-size: .75rem; }
+.gb-meta dd { margin: .15rem 0 0; font-variant-numeric: tabular-nums; }
+.gb-links { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: .75rem; }
+.gb details { margin-top: .7rem; }
+.gb summary { cursor: pointer; }
+@media (max-width: 680px) {
+  .gb { padding-top: 4.25rem; }
+  .gb-facts, .gb-meta { grid-template-columns: 1fr; }
+}
+</style>
+<div class="gb" id="gb"><p class="gb-kicker">官方 Trending 观察 · 不是本站 Star 快照增量</p>
+    <h1>GitHub 分类观察榜</h1>
+    <p class="gb-lead">收录 GitHub Trending 官方 today 窗口的公开仓库，按源页面顺序排列，并标出语言、许可证和归档状态。本站还没有可比的 Star 快照，不显示日增量；许可证未知不会写成可商用。</p>
+    <p class="gb-note">从中文菜单的「专题」进入 <a href="/topics/video-processing/">视频任务与交付</a>，页末「相关资源」链回这里。GitHub Trending 页面的 today/daily 窗口，不是曼谷自然日，也不是本站两次采样的时间差。 按官方 Trending 页面源顺序。不用累计 Star 冒充日增长。本站增量只有在两次仓库 API 星标快照可比时才计算，并标明实际时间窗。 上游页面没有给出生成时间；响应可能带缓存。开源仓库、托管服务是否免费、以及能否商用，是三件不同的事。游戏的代码许可和素材许可要分开看；这一期没有填游戏条目，也不把素材写成可商用。</p><p class="gb-note">这次取回不在每天曼谷 08/12/16/19 前后 15 分钟的例行窗口里。页面时间用实际取回时间，不改写成邻近的例行时刻。</p><dl class="gb-facts">
+        <div><dt>来源</dt><dd><a href="https://github.com/trending?since=daily" rel="noopener noreferrer">GitHub Trending</a></dd></div>
+        <div><dt>源窗口</dt><dd>today（参数 daily）</dd></div>
+        <div><dt>本次取回</dt><dd>2026-11-19 20:58:59 &#43;07</dd></div>
+        <div><dt>最后成功更新</dt><dd>2026-11-19 20:58:59 &#43;07</dd></div>
+        <div><dt>最近一次尝试</dt><dd>2026-11-19 20:58:59 &#43;07，成功</dd></div>
+        <div><dt>上游生成时间</dt><dd>未知</dd></div>
+        <div><dt>候选范围</dt><dd>Trending 页面实际解析 16 行，不用搜索接口补仓</dd></div>
+        <div><dt>排序</dt><dd>源页面顺序。本站采样差还没有可比基线，不排序、不显示 0。</dd></div>
+    </dl>
+    <div class="gb-filters" role="group" aria-label="按分类筛选">
+        <button type="button" data-gb-filter="all" aria-pressed="true">全部（16）</button><button type="button" data-gb-filter="AI" aria-pressed="false">AI（12）</button><button type="button" data-gb-filter="开发工具" aria-pressed="false">开发工具（11）</button><button type="button" data-gb-filter="视频处理" aria-pressed="false">视频处理（1）</button><button type="button" data-gb-filter="自托管" aria-pressed="false">自托管（1）</button><button type="button" data-gb-filter="游戏开发" aria-pressed="false">游戏开发（0）</button><button type="button" data-gb-filter="开源游戏" aria-pressed="false">开源游戏（0）</button><button type="button" data-gb-filter="未归类" aria-pressed="false">未归类（1）</button></div>
+    <p class="gb-note" id="gb-empty" hidden>这个分类在本期官方 Trending 观察里没有候选。页面不补造条目。</p>
+    <noscript><p class="gb-note">浏览器不运行脚本时，下面按源顺序列出全部条目。</p></noscript>
+    <ol class="gb-list"><li class="gb-card" data-gb-cats="AI|开发工具">
+                <h2><span class="gb-pos">1</span><a href="https://github.com/elementalsouls/Claude-BugHunter" rel="noopener noreferrer">elementalsouls/Claude-BugHunter</a></h2><p class="gb-lead">给 Claude Code 用的漏洞排查技能包，说明里包含外部红队场景；安全测试需要授权。</p><ul class="gb-tags"><li>AI</li><li>开发工具</li></ul>
+                <dl class="gb-meta">
+                    <div><dt>语言</dt><dd>Python</dd></div>
+                    <div><dt>仓库许可证</dt><dd>MIT</dd></div>
+                    <div><dt>商用</dt><dd>未评估</dd></div>
+                    <div><dt>归档</dt><dd>未归档</dd></div>
+                    <div><dt>活跃依据</dt><dd>API pushed_at 2026-11-19 13:21:35 UTC</dd></div>
+                    <div><dt>官方窗口报告的星标</dt><dd>1353</dd></div>
+                    <div><dt>Trending 页累计星标</dt><dd>11853</dd></div>
+                    <div><dt>Trending 页 fork</dt><dd>1555</dd></div>
+                    <div><dt>仓库 API 星标</dt><dd>11853</dd></div>
+                    <div><dt>本站采样差</dt><dd>无基线</dd></div>
+                </dl><p class="gb-links">
+                    <a href="https://github.com/elementalsouls/Claude-BugHunter" rel="noopener noreferrer">打开仓库</a><a href="https://elementalsouls.github.io/Claude-BugHunter" rel="noopener noreferrer">仓库填写的主页</a></p><details>
+                        <summary>分类依据</summary>
+                        <ul><li>AI · topics · [ai-security claude claude-code claude-skills]</li><li>AI · desc_agent · Claude Code</li><li>开发工具 · topics · [security-tools]</li></ul>
+                    </details></li><li class="gb-card" data-gb-cats="AI|开发工具">
+                <h2><span class="gb-pos">2</span><a href="https://github.com/obra/superpowers" rel="noopener noreferrer">obra/superpowers</a></h2><p class="gb-lead">面向编码代理的技能框架和软件开发流程。</p><ul class="gb-tags"><li>AI</li><li>开发工具</li></ul>
+                <dl class="gb-meta">
+                    <div><dt>语言</dt><dd>Shell</dd></div>
+                    <div><dt>仓库许可证</dt><dd>MIT</dd></div>
+                    <div><dt>商用</dt><dd>未评估</dd></div>
+                    <div><dt>归档</dt><dd>未归档</dd></div>
+                    <div><dt>活跃依据</dt><dd>API pushed_at 2026-11-03 23:24:58 UTC</dd></div>
+                    <div><dt>官方窗口报告的星标</dt><dd>2029</dd></div>
+                    <div><dt>Trending 页累计星标</dt><dd>321744</dd></div>
+                    <div><dt>Trending 页 fork</dt><dd>28601</dd></div>
+                    <div><dt>仓库 API 星标</dt><dd>321744</dd></div>
+                    <div><dt>本站采样差</dt><dd>无基线</dd></div>
+                </dl><p class="gb-links">
+                    <a href="https://github.com/obra/superpowers" rel="noopener noreferrer">打开仓库</a></p><details>
+                        <summary>分类依据</summary>
+                        <ul><li>AI · topics · [ai]</li><li>开发工具 · topics · [sdlc]</li></ul>
+                    </details></li><li class="gb-card" data-gb-cats="AI|开发工具">
+                <h2><span class="gb-pos">3</span><a href="https://github.com/HKUDS/CLI-Anything" rel="noopener noreferrer">HKUDS/CLI-Anything</a></h2><p class="gb-lead">把现有软件做成便于智能体调用的命令行。</p><ul class="gb-tags"><li>AI</li><li>开发工具</li></ul>
+                <dl class="gb-meta">
+                    <div><dt>语言</dt><dd>Python</dd></div>
+                    <div><dt>仓库许可证</dt><dd>Apache-2.0</dd></div>
+                    <div><dt>商用</dt><dd>未评估</dd></div>
+                    <div><dt>归档</dt><dd>未归档</dd></div>
+                    <div><dt>活跃依据</dt><dd>API pushed_at 2026-09-22 02:01:29 UTC</dd></div>
+                    <div><dt>官方窗口报告的星标</dt><dd>899</dd></div>
+                    <div><dt>Trending 页累计星标</dt><dd>60273</dd></div>
+                    <div><dt>Trending 页 fork</dt><dd>5467</dd></div>
+                    <div><dt>仓库 API 星标</dt><dd>60273</dd></div>
+                    <div><dt>本站采样差</dt><dd>无基线</dd></div>
+                </dl><p class="gb-links">
+                    <a href="https://github.com/HKUDS/CLI-Anything" rel="noopener noreferrer">打开仓库</a><a href="https://clianything.cc/" rel="noopener noreferrer">仓库填写的主页</a></p><details>
+                        <summary>分类依据</summary>
+                        <ul><li>AI · desc_agent · Agent</li><li>开发工具 · desc_devtool · CLI</li></ul>
+                    </details></li><li class="gb-card" data-gb-cats="AI">
+                <h2><span class="gb-pos">4</span><a href="https://github.com/jingyaogong/minimind" rel="noopener noreferrer">jingyaogong/minimind</a></h2><p class="gb-lead">从零训练一个约 64M 参数的语言模型，作者给出大约两小时的训练说明。</p><ul class="gb-tags"><li>AI</li></ul>
+                <dl class="gb-meta">
+                    <div><dt>语言</dt><dd>Python</dd></div>
+                    <div><dt>仓库许可证</dt><dd>Apache-2.0</dd></div>
+                    <div><dt>商用</dt><dd>未评估</dd></div>
+                    <div><dt>归档</dt><dd>未归档</dd></div>
+                    <div><dt>活跃依据</dt><dd>API pushed_at 2026-11-18 15:09:40 UTC</dd></div>
+                    <div><dt>官方窗口报告的星标</dt><dd>687</dd></div>
+                    <div><dt>Trending 页累计星标</dt><dd>66670</dd></div>
+                    <div><dt>Trending 页 fork</dt><dd>8760</dd></div>
+                    <div><dt>仓库 API 星标</dt><dd>66670</dd></div>
+                    <div><dt>本站采样差</dt><dd>无基线</dd></div>
+                </dl><p class="gb-links">
+                    <a href="https://github.com/jingyaogong/minimind" rel="noopener noreferrer">打开仓库</a><a href="https://jingyaogong.github.io/minimind" rel="noopener noreferrer">仓库填写的主页</a></p><details>
+                        <summary>分类依据</summary>
+                        <ul><li>AI · topics · [artificial-intelligence large-language-model]</li><li>AI · desc_agent · 大模型</li></ul>
+                    </details></li><li class="gb-card" data-gb-cats="开发工具">
+                <h2><span class="gb-pos">5</span><a href="https://github.com/cursor/plugins" rel="noopener noreferrer">cursor/plugins</a></h2><p class="gb-lead">Cursor 的插件规范和官方插件。</p><ul class="gb-tags"><li>开发工具</li></ul>
+                <dl class="gb-meta">
+                    <div><dt>语言</dt><dd>TypeScript</dd></div>
+                    <div><dt>仓库许可证</dt><dd>未知</dd></div>
+                    <div><dt>商用</dt><dd>未评估</dd></div>
+                    <div><dt>归档</dt><dd>未归档</dd></div>
+                    <div><dt>活跃依据</dt><dd>API pushed_at 2026-11-19 06:52:20 UTC</dd></div>
+                    <div><dt>官方窗口报告的星标</dt><dd>383</dd></div>
+                    <div><dt>Trending 页累计星标</dt><dd>17438</dd></div>
+                    <div><dt>Trending 页 fork</dt><dd>1925</dd></div>
+                    <div><dt>仓库 API 星标</dt><dd>17438</dd></div>
+                    <div><dt>本站采样差</dt><dd>无基线</dd></div>
+                </dl><p class="gb-links">
+                    <a href="https://github.com/cursor/plugins" rel="noopener noreferrer">打开仓库</a></p><details>
+                        <summary>分类依据</summary>
+                        <ul><li>开发工具 · desc_devtool · plugin specification</li></ul>
+                    </details></li><li class="gb-card" data-gb-cats="AI|开发工具">
+                <h2><span class="gb-pos">6</span><a href="https://github.com/firecrawl/firecrawl" rel="noopener noreferrer">firecrawl/firecrawl</a></h2><p class="gb-lead">给智能体做网页搜索、抓取和数据接入的接口。仓库开源不等于托管服务免费。</p><ul class="gb-tags"><li>AI</li><li>开发工具</li></ul>
+                <dl class="gb-meta">
+                    <div><dt>语言</dt><dd>TypeScript</dd></div>
+                    <div><dt>仓库许可证</dt><dd>AGPL-3.0</dd></div>
+                    <div><dt>商用</dt><dd>未评估</dd></div>
+                    <div><dt>归档</dt><dd>未归档</dd></div>
+                    <div><dt>活跃依据</dt><dd>API pushed_at 2026-11-19 13:04:14 UTC</dd></div>
+                    <div><dt>官方窗口报告的星标</dt><dd>795</dd></div>
+                    <div><dt>Trending 页累计星标</dt><dd>203669</dd></div>
+                    <div><dt>Trending 页 fork</dt><dd>10671</dd></div>
+                    <div><dt>仓库 API 星标</dt><dd>203669</dd></div>
+                    <div><dt>本站采样差</dt><dd>无基线</dd></div>
+                </dl><p class="gb-links">
+                    <a href="https://github.com/firecrawl/firecrawl" rel="noopener noreferrer">打开仓库</a><a href="https://firecrawl.dev" rel="noopener noreferrer">仓库填写的主页</a></p><details>
+                        <summary>分类依据</summary>
+                        <ul><li>AI · topics · [ai ai-agents ai-crawler ai-scraping ai-search llm]</li><li>AI · desc_agent · agents</li><li>开发工具 · api_for_agents · description contains API</li></ul>
+                    </details></li><li class="gb-card" data-gb-cats="自托管">
+                <h2><span class="gb-pos">7</span><a href="https://github.com/nginx/nginx" rel="noopener noreferrer">nginx/nginx</a></h2><p class="gb-lead">NGINX 开源版的官方仓库。</p><ul class="gb-tags"><li>自托管</li></ul>
+                <dl class="gb-meta">
+                    <div><dt>语言</dt><dd>C</dd></div>
+                    <div><dt>仓库许可证</dt><dd>BSD-2-Clause</dd></div>
+                    <div><dt>商用</dt><dd>未评估</dd></div>
+                    <div><dt>归档</dt><dd>未归档</dd></div>
+                    <div><dt>活跃依据</dt><dd>API pushed_at 2026-11-18 16:40:14 UTC</dd></div>
+                    <div><dt>官方窗口报告的星标</dt><dd>66</dd></div>
+                    <div><dt>Trending 页累计星标</dt><dd>32243</dd></div>
+                    <div><dt>Trending 页 fork</dt><dd>8408</dd></div>
+                    <div><dt>仓库 API 星标</dt><dd>32243</dd></div>
+                    <div><dt>本站采样差</dt><dd>无基线</dd></div>
+                </dl><p class="gb-links">
+                    <a href="https://github.com/nginx/nginx" rel="noopener noreferrer">打开仓库</a><a href="https://nginx.org/" rel="noopener noreferrer">仓库填写的主页</a></p><details>
+                        <summary>分类依据</summary>
+                        <ul><li>自托管 · server_software_topics · [web-server reverse-proxy]</li></ul>
+                    </details></li><li class="gb-card" data-gb-cats="AI|开发工具">
+                <h2><span class="gb-pos">8</span><a href="https://github.com/openvinotoolkit/openvino" rel="noopener noreferrer">openvinotoolkit/openvino</a></h2><p class="gb-lead">用来优化和部署 AI 推理的开源工具套件。</p><ul class="gb-tags"><li>AI</li><li>开发工具</li></ul>
+                <dl class="gb-meta">
+                    <div><dt>语言</dt><dd>C&#43;&#43;</dd></div>
+                    <div><dt>仓库许可证</dt><dd>Apache-2.0</dd></div>
+                    <div><dt>商用</dt><dd>未评估</dd></div>
+                    <div><dt>归档</dt><dd>未归档</dd></div>
+                    <div><dt>活跃依据</dt><dd>API pushed_at 2026-11-19 13:57:35 UTC</dd></div>
+                    <div><dt>官方窗口报告的星标</dt><dd>246</dd></div>
+                    <div><dt>Trending 页累计星标</dt><dd>11473</dd></div>
+                    <div><dt>Trending 页 fork</dt><dd>3611</dd></div>
+                    <div><dt>仓库 API 星标</dt><dd>11473</dd></div>
+                    <div><dt>本站采样差</dt><dd>无基线</dd></div>
+                </dl><p class="gb-links">
+                    <a href="https://github.com/openvinotoolkit/openvino" rel="noopener noreferrer">打开仓库</a><a href="https://docs.openvino.ai" rel="noopener noreferrer">仓库填写的主页</a></p><details>
+                        <summary>分类依据</summary>
+                        <ul><li>AI · topics · [ai deep-learning generative-ai llm-inference]</li><li>开发工具 · desc_devtool · toolkit</li></ul>
+                    </details></li><li class="gb-card" data-gb-cats="AI|开发工具">
+                <h2><span class="gb-pos">9</span><a href="https://github.com/cathrynlavery/diagram-design" rel="noopener noreferrer">cathrynlavery/diagram-design</a></h2><p class="gb-lead">给多种编码助手用的图解资源，输出独立的 HTML 和 SVG。</p><ul class="gb-tags"><li>AI</li><li>开发工具</li></ul>
+                <dl class="gb-meta">
+                    <div><dt>语言</dt><dd>HTML</dd></div>
+                    <div><dt>仓库许可证</dt><dd>MIT</dd></div>
+                    <div><dt>商用</dt><dd>未评估</dd></div>
+                    <div><dt>归档</dt><dd>未归档</dd></div>
+                    <div><dt>活跃依据</dt><dd>API pushed_at 2026-11-19 00:17:05 UTC</dd></div>
+                    <div><dt>官方窗口报告的星标</dt><dd>332</dd></div>
+                    <div><dt>Trending 页累计星标</dt><dd>68399</dd></div>
+                    <div><dt>Trending 页 fork</dt><dd>4602</dd></div>
+                    <div><dt>仓库 API 星标</dt><dd>68399</dd></div>
+                    <div><dt>本站采样差</dt><dd>无基线</dd></div>
+                </dl><p class="gb-links">
+                    <a href="https://github.com/cathrynlavery/diagram-design" rel="noopener noreferrer">打开仓库</a><a href="https://diagramdesign.dev" rel="noopener noreferrer">仓库填写的主页</a></p><details>
+                        <summary>分类依据</summary>
+                        <ul><li>AI · topics · [agent-skills claude-code]</li><li>AI · desc_agent · Claude Code</li><li>开发工具 · topics · [agent-skills]</li></ul>
+                    </details></li><li class="gb-card" data-gb-cats="AI">
+                <h2><span class="gb-pos">10</span><a href="https://github.com/mvanhorn/last30days-skill" rel="noopener noreferrer">mvanhorn/last30days-skill</a></h2><p class="gb-lead">让智能体检索近期公开讨论并整理成摘要的技能。</p><ul class="gb-tags"><li>AI</li></ul>
+                <dl class="gb-meta">
+                    <div><dt>语言</dt><dd>Python</dd></div>
+                    <div><dt>仓库许可证</dt><dd>MIT</dd></div>
+                    <div><dt>商用</dt><dd>未评估</dd></div>
+                    <div><dt>归档</dt><dd>未归档</dd></div>
+                    <div><dt>活跃依据</dt><dd>API pushed_at 2026-11-19 08:23:36 UTC</dd></div>
+                    <div><dt>官方窗口报告的星标</dt><dd>952</dd></div>
+                    <div><dt>Trending 页累计星标</dt><dd>70550</dd></div>
+                    <div><dt>Trending 页 fork</dt><dd>6281</dd></div>
+                    <div><dt>仓库 API 星标</dt><dd>70550</dd></div>
+                    <div><dt>本站采样差</dt><dd>无基线</dd></div>
+                </dl><p class="gb-links">
+                    <a href="https://github.com/mvanhorn/last30days-skill" rel="noopener noreferrer">打开仓库</a></p><details>
+                        <summary>分类依据</summary>
+                        <ul><li>AI · topics · [ai-skill claude claude-code]</li><li>AI · desc_agent · agent</li></ul>
+                    </details></li><li class="gb-card" data-gb-cats="AI|开发工具">
+                <h2><span class="gb-pos">11</span><a href="https://github.com/google-labs-code/stitch-skills" rel="noopener noreferrer">google-labs-code/stitch-skills</a></h2><p class="gb-lead">配合 Stitch MCP 的智能体技能库，可用于多种编码代理。</p><ul class="gb-tags"><li>AI</li><li>开发工具</li></ul>
+                <dl class="gb-meta">
+                    <div><dt>语言</dt><dd>TypeScript</dd></div>
+                    <div><dt>仓库许可证</dt><dd>Apache-2.0</dd></div>
+                    <div><dt>商用</dt><dd>未评估</dd></div>
+                    <div><dt>归档</dt><dd>未归档</dd></div>
+                    <div><dt>活跃依据</dt><dd>API pushed_at 2026-11-18 05:00:25 UTC</dd></div>
+                    <div><dt>官方窗口报告的星标</dt><dd>303</dd></div>
+                    <div><dt>Trending 页累计星标</dt><dd>10595</dd></div>
+                    <div><dt>Trending 页 fork</dt><dd>1377</dd></div>
+                    <div><dt>仓库 API 星标</dt><dd>10595</dd></div>
+                    <div><dt>本站采样差</dt><dd>无基线</dd></div>
+                </dl><p class="gb-links">
+                    <a href="https://github.com/google-labs-code/stitch-skills" rel="noopener noreferrer">打开仓库</a><a href="https://stitch.withgoogle.com/docs/mcp/setup" rel="noopener noreferrer">仓库填写的主页</a></p><details>
+                        <summary>分类依据</summary>
+                        <ul><li>AI · desc_agent · Agent</li><li>开发工具 · desc_devtool · coding agents</li></ul>
+                    </details></li><li class="gb-card" data-gb-cats="AI|开发工具">
+                <h2><span class="gb-pos">12</span><a href="https://github.com/mjmirza/app-store-compliance" rel="noopener noreferrer">mjmirza/app-store-compliance</a></h2><p class="gb-lead">应用商店提交前的检查清单。不能代替法律意见。</p><ul class="gb-tags"><li>AI</li><li>开发工具</li></ul>
+                <dl class="gb-meta">
+                    <div><dt>语言</dt><dd>Shell</dd></div>
+                    <div><dt>仓库许可证</dt><dd>未知（API 返回 NOASSERTION）</dd></div>
+                    <div><dt>商用</dt><dd>未评估</dd></div>
+                    <div><dt>归档</dt><dd>未归档</dd></div>
+                    <div><dt>活跃依据</dt><dd>API pushed_at 2026-11-15 20:08:41 UTC</dd></div>
+                    <div><dt>官方窗口报告的星标</dt><dd>542</dd></div>
+                    <div><dt>Trending 页累计星标</dt><dd>1550</dd></div>
+                    <div><dt>Trending 页 fork</dt><dd>115</dd></div>
+                    <div><dt>仓库 API 星标</dt><dd>1550</dd></div>
+                    <div><dt>本站采样差</dt><dd>无基线</dd></div>
+                </dl><p class="gb-links">
+                    <a href="https://github.com/mjmirza/app-store-compliance" rel="noopener noreferrer">打开仓库</a><a href="https://mjmirza.github.io/app-store-compliance/" rel="noopener noreferrer">仓库填写的主页</a></p><details>
+                        <summary>分类依据</summary>
+                        <ul><li>AI · topics · [ai-agents claude-code]</li><li>AI · desc_agent · agents</li><li>开发工具 · desc_devtool · pre-submission</li></ul>
+                    </details></li><li class="gb-card" data-gb-cats="AI|开发工具">
+                <h2><span class="gb-pos">13</span><a href="https://github.com/Tracer-Cloud/opensre" rel="noopener noreferrer">Tracer-Cloud/opensre</a></h2><p class="gb-lead">面向 CI/CD 可靠性的开源智能体。</p><ul class="gb-tags"><li>AI</li><li>开发工具</li></ul>
+                <dl class="gb-meta">
+                    <div><dt>语言</dt><dd>Python</dd></div>
+                    <div><dt>仓库许可证</dt><dd>Apache-2.0</dd></div>
+                    <div><dt>商用</dt><dd>未评估</dd></div>
+                    <div><dt>归档</dt><dd>未归档</dd></div>
+                    <div><dt>活跃依据</dt><dd>API pushed_at 2026-11-19 00:55:26 UTC</dd></div>
+                    <div><dt>官方窗口报告的星标</dt><dd>25</dd></div>
+                    <div><dt>Trending 页累计星标</dt><dd>12934</dd></div>
+                    <div><dt>Trending 页 fork</dt><dd>1891</dd></div>
+                    <div><dt>仓库 API 星标</dt><dd>12934</dd></div>
+                    <div><dt>本站采样差</dt><dd>无基线</dd></div>
+                </dl><p class="gb-links">
+                    <a href="https://github.com/Tracer-Cloud/opensre" rel="noopener noreferrer">打开仓库</a><a href="https://opensre.com" rel="noopener noreferrer">仓库填写的主页</a></p><details>
+                        <summary>分类依据</summary>
+                        <ul><li>AI · topics · [llm]</li><li>AI · desc_agent · agent</li><li>开发工具 · topics · [ci-cd cli devops]</li></ul>
+                    </details></li><li class="gb-card" data-gb-cats="未归类">
+                <h2><span class="gb-pos">14</span><a href="https://github.com/toeverything/AFFiNE" rel="noopener noreferrer">toeverything/AFFiNE</a></h2><p class="gb-lead">把计划、整理和创作放在一起的知识库。</p><ul class="gb-tags"><li>未归入本期规则</li></ul>
+                <dl class="gb-meta">
+                    <div><dt>语言</dt><dd>TypeScript</dd></div>
+                    <div><dt>仓库许可证</dt><dd>未知（API 返回 NOASSERTION）</dd></div>
+                    <div><dt>商用</dt><dd>未评估</dd></div>
+                    <div><dt>归档</dt><dd>未归档</dd></div>
+                    <div><dt>活跃依据</dt><dd>API pushed_at 2026-11-18 09:58:41 UTC</dd></div>
+                    <div><dt>官方窗口报告的星标</dt><dd>170</dd></div>
+                    <div><dt>Trending 页累计星标</dt><dd>74857</dd></div>
+                    <div><dt>Trending 页 fork</dt><dd>5547</dd></div>
+                    <div><dt>仓库 API 星标</dt><dd>74858</dd></div>
+                    <div><dt>本站采样差</dt><dd>无基线</dd></div>
+                </dl><p class="gb-links">
+                    <a href="https://github.com/toeverything/AFFiNE" rel="noopener noreferrer">打开仓库</a><a href="https://affine.pro" rel="noopener noreferrer">仓库填写的主页</a></p></li><li class="gb-card" data-gb-cats="开发工具">
+                <h2><span class="gb-pos">15</span><a href="https://github.com/XiaoYouChR/Ghost-Downloader-3" rel="noopener noreferrer">XiaoYouChR/Ghost-Downloader-3</a></h2><p class="gb-lead">支持多种协议的下载管理器。</p><ul class="gb-tags"><li>开发工具</li></ul>
+                <dl class="gb-meta">
+                    <div><dt>语言</dt><dd>Python</dd></div>
+                    <div><dt>仓库许可证</dt><dd>GPL-3.0</dd></div>
+                    <div><dt>商用</dt><dd>未评估</dd></div>
+                    <div><dt>归档</dt><dd>未归档</dd></div>
+                    <div><dt>活跃依据</dt><dd>API pushed_at 2026-11-19 13:58:25 UTC</dd></div>
+                    <div><dt>官方窗口报告的星标</dt><dd>432</dd></div>
+                    <div><dt>Trending 页累计星标</dt><dd>12362</dd></div>
+                    <div><dt>Trending 页 fork</dt><dd>779</dd></div>
+                    <div><dt>仓库 API 星标</dt><dd>12362</dd></div>
+                    <div><dt>本站采样差</dt><dd>无基线</dd></div>
+                </dl><p class="gb-links">
+                    <a href="https://github.com/XiaoYouChR/Ghost-Downloader-3" rel="noopener noreferrer">打开仓库</a><a href="https://gd.xychr.com/" rel="noopener noreferrer">仓库填写的主页</a></p><details>
+                        <summary>分类依据</summary>
+                        <ul><li>开发工具 · topics · [download-manager downloader]</li></ul>
+                    </details></li><li class="gb-card" data-gb-cats="AI|视频处理">
+                <h2><span class="gb-pos">16</span><a href="https://github.com/zhouxiaoka/autoclip" rel="noopener noreferrer">zhouxiaoka/autoclip</a></h2><p class="gb-lead">把长视频剪成短视频，并生成字幕和发布文案的桌面工具。</p><ul class="gb-tags"><li>AI</li><li>视频处理</li></ul>
+                <dl class="gb-meta">
+                    <div><dt>语言</dt><dd>Python</dd></div>
+                    <div><dt>仓库许可证</dt><dd>MIT</dd></div>
+                    <div><dt>商用</dt><dd>未评估</dd></div>
+                    <div><dt>归档</dt><dd>未归档</dd></div>
+                    <div><dt>活跃依据</dt><dd>API pushed_at 2026-11-19 11:35:13 UTC</dd></div>
+                    <div><dt>官方窗口报告的星标</dt><dd>110</dd></div>
+                    <div><dt>Trending 页累计星标</dt><dd>10944</dd></div>
+                    <div><dt>Trending 页 fork</dt><dd>1919</dd></div>
+                    <div><dt>仓库 API 星标</dt><dd>10944</dd></div>
+                    <div><dt>本站采样差</dt><dd>无基线</dd></div>
+                </dl><p class="gb-links">
+                    <a href="https://github.com/zhouxiaoka/autoclip" rel="noopener noreferrer">打开仓库</a><a href="https://zhouxiaoka.github.io/autoclip_intro/" rel="noopener noreferrer">仓库填写的主页</a></p><details>
+                        <summary>分类依据</summary>
+                        <ul><li>AI · topics · [ai-agent ai-video-editor]</li><li>视频处理 · topics · [subtitles video-clipping video-editing-software]</li><li>视频处理 · desc_video · 视频剪辑</li></ul>
+                    </details></li></ol>
+    <p class="gb-note">筛选只隐藏当前分类以外的条目，不把官方 Trending 总列表重排成分类名次。官方 today 窗口的星标数不能当成曼谷当天的本站增量。数据文件里给 AI 导航、游戏素材和新闻留了空位。大模型只保留来源入口，不是本站模型榜，也没有导入分数。</p></div>
+<script>
+(function () {
+    var root = document.getElementById("gb");
+    if (!root) return;
+    var buttons = root.querySelectorAll("[data-gb-filter]");
+    var cards = root.querySelectorAll("[data-gb-cats]");
+    var empty = document.getElementById("gb-empty");
+    function apply(key) {
+        var shown = 0;
+        for (var i = 0; i < cards.length; i++) {
+            var cats = (cards[i].getAttribute("data-gb-cats") || "").split("|");
+            var ok = key === "all" || cats.indexOf(key) !== -1;
+            cards[i].hidden = !ok;
+            if (ok) shown++;
+        }
+        if (empty) empty.hidden = shown !== 0;
+        for (var j = 0; j < buttons.length; j++) {
+            buttons[j].setAttribute("aria-pressed", buttons[j].getAttribute("data-gb-filter") === key ? "true" : "false");
+        }
+    }
+    for (var k = 0; k < buttons.length; k++) {
+        buttons[k].addEventListener("click", function () {
+            apply(this.getAttribute("data-gb-filter"));
+        });
+    }
+})();
+</script></div>
+            </main><footer class="footer">
+        <div class="footer-container"><div class="footer-line">由 <a href="https://gohugo.io/" target="_blank" rel="noopener noreffer" title="Hugo 0.83.1">Hugo</a> 强力驱动</div><div class="footer-line"><i class="far fa-copyright fa-fw"></i><span itemprop="copyrightYear">2021 - 2026</span><span class="author" itemprop="copyrightHolder">&nbsp;<a href="https://www.mmfei.com/" target="_blank">mmfei</a></span><span class="icp-splitter">&nbsp;|&nbsp;</span><br class="icp-br"/>
+                    <span class="icp"><a href='https://beian.miit.gov.cn/' target='_blank' >粤ICP备15086948号-1</a></span></div>
+        </div>
+    </footer></div>
+
+        <div id="fixed-buttons"><a href="#" id="back-to-top" class="fixed-button" title="回到顶部">
+                <i class="fas fa-arrow-up fa-fw"></i>
+            </a><a href="#" id="view-comments" class="fixed-button" title="查看评论">
+                <i class="fas fa-comment fa-fw"></i>
+            </a>
+        </div><link rel="stylesheet" href="/css/skin-stripe.css"><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/smooth-scroll@16.1.3/dist/smooth-scroll.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/lazysizes@5.2.2/lazysizes.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/clipboard@2.0.6/dist/clipboard.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/sharer.js@0.4.0/sharer.min.js"></script><script type="text/javascript">window.config={"code":{"copyTitle":"复制到剪贴板","maxShownLines":-1}};</script><script type="text/javascript" src="/js/theme.min.js"></script><script type="text/javascript">
+            window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());
+            gtag('config', 'G-JC9GDLXKD6', { 'anonymize_ip': true });
+        </script><script type="text/javascript" src="https://www.googletagmanager.com/gtag/js?id=G-JC9GDLXKD6" async></script><link rel="stylesheet" href="/pagefind/pagefind-ui.css">
+
+<div id="pagefind-overlay" class="pf-overlay" aria-hidden="true">
+    <div class="pf-modal" role="dialog" aria-modal="true" aria-label="搜索">
+        <button type="button" class="pf-close" id="pagefind-close" aria-label="清空">&times;</button>
+        <div id="pagefind-ui"></div>
+    </div>
+</div>
+
+<style>
+.pf-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    background: rgba(15, 23, 42, 0.45);
+    display: none;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 8vh 16px 16px;
+}
+.pf-overlay.open {
+    display: flex;
+}
+.pf-modal {
+    position: relative;
+    width: 560px;
+    max-width: 100%;
+    background: var(--card-background, #fff);
+    border-radius: 12px;
+    box-shadow: 0 16px 48px rgba(15, 23, 42, 0.28);
+    padding: 18px 18px 10px;
+}
+.pf-close {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    border: 0;
+    background: transparent;
+    font-size: 22px;
+    line-height: 1;
+    color: var(--secondary-font-color, #666);
+    cursor: pointer;
+    padding: 6px;
+}
+.pf-close:hover { color: var(--primary-font-color, #111); }
+#pagefind-ui { min-height: 40px; }
+@media (max-width: 680px) {
+    .pf-overlay { padding: 12px 10px; align-items: flex-start; }
+    .pf-modal { padding: 14px 12px 8px; border-radius: 10px; }
+}
+</style>
+
+<script src="/pagefind/pagefind-ui.js"></script>
+<script>
+(function () {
+    var overlay = document.getElementById('pagefind-overlay');
+    var modal = overlay.querySelector('.pf-modal');
+    var closeBtn = document.getElementById('pagefind-close');
+    var uiMount = document.getElementById('pagefind-ui');
+
+    function open() {
+        overlay.classList.add('open');
+        overlay.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        var input = uiMount.querySelector('input');
+        if (input) { setTimeout(function () { input.focus(); }, 60); }
+    }
+    function close() {
+        overlay.classList.remove('open');
+        overlay.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+    }
+
+    function bindTrigger(id) {
+        var el = document.getElementById(id);
+        if (el) { el.addEventListener('click', function (e) { e.preventDefault(); open(); }); }
+    }
+    bindTrigger('pagefind-trigger-desktop');
+    bindTrigger('pagefind-trigger-mobile');
+
+    closeBtn.addEventListener('click', close);
+    overlay.addEventListener('click', function (e) { if (e.target === overlay) close(); });
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && overlay.classList.contains('open')) { close(); }
+    });
+
+    if (typeof PagefindUI !== 'undefined') {
+        new PagefindUI({
+            element: uiMount,
+            showSubResults: true,
+            showImages: false,
+            highlightQuery: true,
+            translations: {
+                placeholder: '搜索文章标题、标签或内容…',
+                clear_search: '清除',
+                load_more: '加载更多结果',
+                search_label: '搜索',
+                filters_label: '筛选',
+                no_results: '没有找到结果'
+            }
+        });
+    }
+})();
+</script>
+</body>
+</html>

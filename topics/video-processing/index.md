@@ -148,3 +148,8 @@
 </div>
 </section>
 
+<section class="tp-section" aria-labelledby="tp-related-title">
+<h2 id="tp-related-title">相关资源</h2>
+<p><a href="/github-board/">GitHub 分类观察榜</a>收录官方 Trending today 窗口里的公开仓库。视频处理只是其中一类，页面按源顺序保留，不是本站的 Star 日增量，也不替代上面三篇教程。</p>
+</section>
+
