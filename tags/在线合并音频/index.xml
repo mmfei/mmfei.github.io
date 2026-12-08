@@ -1,0 +1,15 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>在线合并音频 - 标签 - 木木飞</title>
+        <link>https://www.mmfei.com/tags/%E5%9C%A8%E7%BA%BF%E5%90%88%E5%B9%B6%E9%9F%B3%E9%A2%91/</link>
+        <description>在线合并音频 - 标签 - 木木飞</description>
+        <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
+            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Tue, 08 Dec 2026 09:53:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/tags/%E5%9C%A8%E7%BA%BF%E5%90%88%E5%B9%B6%E9%9F%B3%E9%A2%91/" rel="self" type="application/rss+xml" /><item>
+    <title>在线合并音频：用网页工具把两段音频接成一段（实测）</title>
+    <link>https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E5%90%88%E5%B9%B6%E9%9F%B3%E9%A2%91%E5%85%8D%E8%B4%B9audio-joiner/</link>
+    <pubDate>Tue, 08 Dec 2026 09:53:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E5%90%88%E5%B9%B6%E9%9F%B3%E9%A2%91%E5%85%8D%E8%B4%B9audio-joiner/</guid>
+    <description><![CDATA[手里有两段已经录好的短音频，想按顺序接成一段再保存，而不是从一段里剪出中间，就需要合并。这篇按本机实测，走通 audio-joiner.com]]></description>
+</item></channel>
+</rss>

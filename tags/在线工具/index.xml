@@ -4,7 +4,14 @@
         <link>https://www.mmfei.com/tags/%E5%9C%A8%E7%BA%BF%E5%B7%A5%E5%85%B7/</link>
         <description>在线工具 - 标签 - 木木飞</description>
         <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
-            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Mon, 07 Dec 2026 09:24:30 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/tags/%E5%9C%A8%E7%BA%BF%E5%B7%A5%E5%85%B7/" rel="self" type="application/rss+xml" /><item>
+            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Tue, 08 Dec 2026 09:53:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/tags/%E5%9C%A8%E7%BA%BF%E5%B7%A5%E5%85%B7/" rel="self" type="application/rss+xml" /><item>
+    <title>在线合并音频：用网页工具把两段音频接成一段（实测）</title>
+    <link>https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E5%90%88%E5%B9%B6%E9%9F%B3%E9%A2%91%E5%85%8D%E8%B4%B9audio-joiner/</link>
+    <pubDate>Tue, 08 Dec 2026 09:53:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E5%90%88%E5%B9%B6%E9%9F%B3%E9%A2%91%E5%85%8D%E8%B4%B9audio-joiner/</guid>
+    <description><![CDATA[手里有两段已经录好的短音频，想按顺序接成一段再保存，而不是从一段里剪出中间，就需要合并。这篇按本机实测，走通 audio-joiner.com]]></description>
+</item><item>
     <title>在线裁剪视频：用网页工具剪出需要的片段（实测）</title>
     <link>https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E8%A3%81%E5%89%AA%E8%A7%86%E9%A2%91%E5%85%8D%E8%B4%B9online-video-cutter/</link>
     <pubDate>Mon, 07 Dec 2026 09:24:30 &#43;0700</pubDate>
@@ -67,12 +74,5 @@
     <author>作者</author>
     <guid>https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E6%97%8B%E8%BD%AC%E7%85%A7%E7%89%87iloveimg/</guid>
     <description><![CDATA[想把拍歪或方向不对的图片转正，可以用网页工具来做。这篇按本机实测，走通 iLoveIMG 的「旋转图片」：不用注册，不用付费，把一张明显转错方向的自建样图转回]]></description>
-</item><item>
-    <title>给 PDF 加打开密码：用 iLovePDF 给自己的文档设打开密码（实测）</title>
-    <link>https://www.mmfei.com/2026/12/pdf%E5%8A%A0%E6%89%93%E5%BC%80%E5%AF%86%E7%A0%81%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFilovepdf/</link>
-    <pubDate>Fri, 04 Dec 2026 09:36:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/12/pdf%E5%8A%A0%E6%89%93%E5%BC%80%E5%AF%86%E7%A0%81%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFilovepdf/</guid>
-    <description><![CDATA[想把自己的一份 PDF 设成打开时要输入密码，可以用网页工具来做。这篇按本机实测，走通 iLovePDF 的「保护 PDF」：不用注册，不用付费，给一份自建的虚构通知加]]></description>
 </item></channel>
 </rss>
