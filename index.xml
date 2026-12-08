@@ -14,6 +14,13 @@
     <guid>https://www.mmfei.com/2026/12/ai%E6%8A%8A%E9%9B%B6%E6%95%A3%E5%B7%A5%E4%BD%9C%E8%AE%B0%E5%BD%95%E6%95%B4%E7%90%86%E6%88%90%E5%91%A8%E6%8A%A5duckai/</guid>
     <description><![CDATA[一周里随手记了几条工作，想整理成「本周完成 / 进行中 / 下周计划」的周报，再自己核对有没有把计划写成已完成，可以用网页对话先整理一遍。这篇按本机]]></description>
 </item><item>
+    <title>GIF 压缩在线：用网页工具把动图体积压小（实测）</title>
+    <link>https://www.mmfei.com/2026/12/gif%E5%8E%8B%E7%BC%A9%E5%9C%A8%E7%BA%BF%E5%85%8D%E8%B4%B9ezgif/</link>
+    <pubDate>Tue, 08 Dec 2026 09:56:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/gif%E5%8E%8B%E7%BC%A9%E5%9C%A8%E7%BA%BF%E5%85%8D%E8%B4%B9ezgif/</guid>
+    <description><![CDATA[手里已经有一份 GIF 动图，体积偏大，想在网页上压小再保存或发出去，而不是把视频做成动图，也不是压缩普通静态图，就需要专门压 GIF。这篇按本机实测]]></description>
+</item><item>
     <title>在线合并音频：用网页工具把两段音频接成一段（实测）</title>
     <link>https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E5%90%88%E5%B9%B6%E9%9F%B3%E9%A2%91%E5%85%8D%E8%B4%B9audio-joiner/</link>
     <pubDate>Tue, 08 Dec 2026 09:53:00 &#43;0700</pubDate>
@@ -69,12 +76,5 @@
     <author>作者</author>
     <guid>https://www.mmfei.com/2026/12/%E7%94%A8%E7%BD%91%E9%A1%B5%E6%8A%8A%E4%BC%9A%E8%AE%AE%E7%AC%94%E8%AE%B0%E6%95%B4%E7%90%86%E6%88%90%E7%BA%AA%E8%A6%81duckai/</guid>
     <description><![CDATA[用网页 AI 把会议草稿整理成纪要，可以先把已经写好的文字粘贴到对话里，再对照原稿看议题、结论和待办是否写对。这篇按本机实测，走通 Duck.ai：]]></description>
-</item><item>
-    <title>在线压缩视频：用网页工具把短视频体积压小（实测）</title>
-    <link>https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E5%8E%8B%E7%BC%A9%E8%A7%86%E9%A2%91%E5%85%8D%E8%B4%B9freeconvert/</link>
-    <pubDate>Sun, 06 Dec 2026 09:49:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E5%8E%8B%E7%BC%A9%E8%A7%86%E9%A2%91%E5%85%8D%E8%B4%B9freeconvert/</guid>
-    <description><![CDATA[手里是一段短视频，想先压小再发送或上传，但不想先装软件，也不想为转一次去注册。这篇按本机实测，走通 FreeConvert 的网页版「Video Compressor]]></description>
 </item></channel>
 </rss>
