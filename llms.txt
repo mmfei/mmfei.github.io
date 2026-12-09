@@ -11,7 +11,7 @@
 - [RSS 订阅](https://www.mmfei.com/index.xml): 站点 RSS Feed
 - [JSON Feed](https://www.mmfei.com/index.json): 结构化订阅
 
-## 文章索引（共 120 篇）
+## 文章索引（共 121 篇）
 - [AI 把零散工作记录整理成周报：网页免登录整理并核对（实测）](https://www.mmfei.com/2026/12/ai%E6%8A%8A%E9%9B%B6%E6%95%A3%E5%B7%A5%E4%BD%9C%E8%AE%B0%E5%BD%95%E6%95%B4%E7%90%86%E6%88%90%E5%91%A8%E6%8A%A5duckai/) — 2026-12-08 · 分类: AI · 标签: AI周报, 工作记录, Duck.ai, DuckDuckGo, AI实践
 - [GIF 压缩在线：用网页工具把动图体积压小（实测）](https://www.mmfei.com/2026/12/gif%E5%8E%8B%E7%BC%A9%E5%9C%A8%E7%BA%BF%E5%85%8D%E8%B4%B9ezgif/) — 2026-12-08 · 分类: 办公效率 · 标签: GIF压缩, Ezgif, 免费工具, 在线工具
 - [在线合并音频：用网页工具把两段音频接成一段（实测）](https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E5%90%88%E5%B9%B6%E9%9F%B3%E9%A2%91%E5%85%8D%E8%B4%B9audio-joiner/) — 2026-12-08 · 分类: 办公效率 · 标签: 在线合并音频, Audio Joiner, 免费工具, 在线工具
@@ -34,6 +34,7 @@
 - [CSV 转 Excel 免费在线：用网页工具把表格转成可再打开的 xlsx（实测）](https://www.mmfei.com/2026/12/csv%E8%BD%ACexcel%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/) — 2026-12-04 · 分类: 办公效率 · 标签: CSV转Excel, CloudConvert, Convertio, 免费工具, 在线工具
 - [在线生成二维码免费：用网页把链接或文字做成可扫描图案（实测）](https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E7%94%9F%E6%88%90%E4%BA%8C%E7%BB%B4%E7%A0%81%E5%85%8D%E8%B4%B9%E8%8D%89%E6%96%99/) — 2026-12-02 · 分类: 办公效率 · 标签: 在线生成二维码, 草料二维码, QRCode Monkey, 免费工具, 在线工具
 - [图片加水印免费在线：用网页工具给照片加上文字水印（实测）](https://www.mmfei.com/2026/12/%E5%9B%BE%E7%89%87%E5%8A%A0%E6%B0%B4%E5%8D%B0%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFiloveimg/) — 2026-12-02 · 分类: 办公效率 · 标签: 图片加水印, 文字水印, iLoveIMG, 免费工具, 在线工具
+- [在线裁剪图片免费：用网页工具切掉多余边缘（实测）](https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E8%A3%81%E5%89%AA%E5%9B%BE%E7%89%87%E5%85%8D%E8%B4%B9iloveimg/) — 2026-12-02 · 分类: 办公效率 · 标签: 裁剪图片, 切边构图, iLoveIMG, 免费工具, 在线工具
 - [免费 AI 总结 PDF：用网页工具读出大意并提问（实测）](https://www.mmfei.com/2026/12/ai%E6%80%BB%E7%BB%93pdf%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFchatpdf/) — 2026-12-02 · 分类: AI · 标签: AI总结PDF, AI阅读PDF, ChatPDF, AI实践, 在线工具
 - [PDF 转 PPT 免费在线：用网页工具把讲义转成 PPT（实测）](https://www.mmfei.com/2026/12/pdf%E8%BD%ACppt%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFilovepdf/) — 2026-12-02 · 分类: 办公效率 · 标签: PDF转PPT, iLovePDF, PDF24, 免费工具, 在线工具
 - [WebP、PNG 转 JPG 免费在线：用网页工具转成普通照片格式（实测）](https://www.mmfei.com/2026/12/webp%E4%B8%8Epng%E8%BD%ACjpg%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFiloveimg/) — 2026-12-01 · 分类: 办公效率 · 标签: WebP转JPG, PNG转JPG, iLoveIMG, 免费工具, 在线工具
