@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noodp" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1">
+        <title>免费 AI 总结 PDF：用网页工具读出大意并提问（实测） - 木木飞</title><meta name="Description" content="要把一份较长的 PDF 先读出大意，或针对某一条提问时，可以用网页工具。本文按 2026 年 12 月 2 日实测，写出免登录在 ChatPDF 上传一份 6 页虚构说明、查看自动概览并提问两次的步骤。概览写对了周一闭馆、单次 2 小时等，但漏了中午不开放、人数上限等。两轮问答与源文一致，并标了页码。同一份样张在 SmallPDF 可免登录预览 6 页，但这一次没有等到摘要。本文没有测扫描件。"><meta property="og:title" content="免费 AI 总结 PDF：用网页工具读出大意并提问（实测）" />
+<meta property="og:description" content="要把一份较长的 PDF 先读出大意，或针对某一条提问时，可以用网页工具。本文按 2026 年 12 月 2 日实测，写出免登录在 ChatPDF 上传一份 6 页虚构说明、查看自动概览并提问两次的步骤。概览写对了周一闭馆、单次 2 小时等，但漏了中午不开放、人数上限等。两轮问答与源文一致，并标了页码。同一份样张在 SmallPDF 可免登录预览 6 页，但这一次没有等到摘要。本文没有测扫描件。" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.mmfei.com/2026/12/ai%E6%80%BB%E7%BB%93pdf%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFchatpdf/" /><meta property="og:image" content="https://www.mmfei.com/images/avatar.jpg"/><meta property="article:section" content="posts" />
+<meta property="article:published_time" content="2026-12-02T09:51:00&#43;07:00" />
+<meta property="article:modified_time" content="2026-12-02T09:51:00&#43;07:00" />
+
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="https://www.mmfei.com/images/avatar.jpg"/>
+
+<meta name="twitter:title" content="免费 AI 总结 PDF：用网页工具读出大意并提问（实测）"/>
+<meta name="twitter:description" content="要把一份较长的 PDF 先读出大意，或针对某一条提问时，可以用网页工具。本文按 2026 年 12 月 2 日实测，写出免登录在 ChatPDF 上传一份 6 页虚构说明、查看自动概览并提问两次的步骤。概览写对了周一闭馆、单次 2 小时等，但漏了中午不开放、人数上限等。两轮问答与源文一致，并标了页码。同一份样张在 SmallPDF 可免登录预览 6 页，但这一次没有等到摘要。本文没有测扫描件。"/>
+<meta name="application-name" content="木木飞">
+<meta name="apple-mobile-web-app-title" content="木木飞"><meta name="theme-color" content="#ffffff"><meta name="msapplication-TileColor" content="#da532c"><link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5"><link rel="manifest" href="/site.webmanifest"><link rel="canonical" href="https://www.mmfei.com/2026/12/ai%E6%80%BB%E7%BB%93pdf%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFchatpdf/" /><link rel="prev" href="https://www.mmfei.com/2026/12/pdf%E8%BD%ACppt%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFilovepdf/" /><link rel="next" href="https://www.mmfei.com/2026/12/csv%E8%BD%ACexcel%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/" /><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/normalize.css@8.0.1/normalize.min.css"><link rel="stylesheet" href="/css/style.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.13.0/css/all.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/animate.css@3.7.2/animate.min.css"><script type="application/ld+json">
+    {
+        "@context": "http://schema.org",
+        "@type": "BlogPosting",
+        "headline": "免费 AI 总结 PDF：用网页工具读出大意并提问（实测）",
+        "inLanguage": "zh-CN",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https:\/\/www.mmfei.com\/2026\/12\/ai%E6%80%BB%E7%BB%93pdf%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFchatpdf\/"
+        },"image": ["https:\/\/www.mmfei.com\/images\/Apple-Devices-Preview.png"],"genre": "posts","keywords": "AI总结PDF, AI阅读PDF, ChatPDF, AI实践, 在线工具","wordcount":  3529 ,
+        "url": "https:\/\/www.mmfei.com\/2026\/12\/ai%E6%80%BB%E7%BB%93pdf%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFchatpdf\/","datePublished": "2026-12-02T09:51:00+07:00","dateModified": "2026-12-02T09:51:00+07:00","publisher": {
+            "@type": "Organization",
+            "name": "mmfei","logo": "https:\/\/www.mmfei.com\/images\/avatar.jpg"},"author": {
+                "@type": "Person",
+                "name": "mmfei"
+            },"description": "要把一份较长的 PDF 先读出大意，或针对某一条提问时，可以用网页工具。本文按 2026 年 12 月 2 日实测，写出免登录在 ChatPDF 上传一份 6 页虚构说明、查看自动概览并提问两次的步骤。概览写对了周一闭馆、单次 2 小时等，但漏了中午不开放、人数上限等。两轮问答与源文一致，并标了页码。同一份样张在 SmallPDF 可免登录预览 6 页，但这一次没有等到摘要。本文没有测扫描件。"
+    }
+    </script></head>
+    <body header-desktop="fixed" header-mobile="auto"><script type="text/javascript">(window.localStorage && localStorage.getItem('theme') ? localStorage.getItem('theme') === 'dark' : ('light' === 'auto' ? window.matchMedia('(prefers-color-scheme: dark)').matches : 'light' === 'dark')) && document.body.setAttribute('theme', 'dark');</script>
+
+        <div id="mask"></div><div class="wrapper"><header class="desktop" id="header-desktop">
+    <div class="header-wrapper">
+        <div class="header-title">
+            <a href="/" title="木木飞"><img
+        class="lazyload logo"
+        src="/svg/loading.min.svg"
+        data-src="/images/avatar.jpg"
+        data-srcset="/images/avatar.jpg, /images/avatar.jpg 1.5x, /images/avatar.jpg 2x"
+        data-sizes="auto"
+        alt="/images/avatar.jpg"
+        title="/images/avatar.jpg" /><span class="header-title-pre"><i class='far fa-kiss-wink-heart fa-fw'></i></span>木木飞</a>
+        </div>
+        <div class="menu">
+            <div class="menu-inner"><a class="menu-item" href="/posts/">所有文章</a><a class="menu-item" href="/tags/">标签</a><a class="menu-item" href="/categories/">分类</a><a class="menu-item" href="/friend/">友链</a><a class="menu-item" href="/about/">关于</a><a class="menu-item" href="/topics/video-processing/">专题</a><div class="menu-item menu-has-sub">
+        <a class="menu-parent-link" href="/tools/" title="工具总览">工具</a>
+        <button type="button" class="menu-sub-toggle" aria-expanded="false" aria-controls="menu-sub-tools-desktop" aria-label="展开工具">
+            <i class="fas fa-chevron-down fa-fw" aria-hidden="true"></i>
+        </button>
+        <div class="menu-sub" id="menu-sub-tools-desktop"><a href="/tools/fonts/" title="用同一段文字比较已核实字体">字体对比</a><a href="/free-resources/" title="域名、服务器、GPU 与设计稿官方入口">免费资源</a></div>
+    </div><a class="menu-item" href="/ai-free-models/" title="免费 API 目录">AI免费大模型</a><span class="menu-item delimiter"></span><a href="javascript:void(0);" class="menu-item search" id="pagefind-trigger-desktop" title="搜索">
+                    <i class="fas fa-search fa-fw"></i>
+                </a>
+                <a href="javascript:void(0);" class="menu-item theme-switch" title="切换主题">
+                    <i class="fas fa-adjust fa-fw"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</header><header class="mobile" id="header-mobile">
+    <div class="header-container">
+        <div class="header-wrapper">
+            <div class="header-title">
+                <a href="/" title="木木飞"><img
+        class="lazyload logo"
+        src="/svg/loading.min.svg"
+        data-src="/images/avatar.jpg"
+        data-srcset="/images/avatar.jpg, /images/avatar.jpg 1.5x, /images/avatar.jpg 2x"
+        data-sizes="auto"
+        alt="/images/avatar.jpg"
+        title="/images/avatar.jpg" /><span class="header-title-pre"><i class='far fa-kiss-wink-heart fa-fw'></i></span>木木飞</a>
+            </div>
+            <div class="menu-toggle" id="menu-toggle-mobile">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="menu" id="menu-mobile">
+                <a href="javascript:void(0);" class="menu-item" id="pagefind-trigger-mobile" title="搜索">
+                    <i class="fas fa-search fa-fw"></i>
+                </a><a class="menu-item" href="/posts/">所有文章</a><a class="menu-item" href="/tags/">标签</a><a class="menu-item" href="/categories/">分类</a><a class="menu-item" href="/friend/">友链</a><a class="menu-item" href="/about/">关于</a><a class="menu-item" href="/topics/video-processing/">专题</a><div class="menu-item menu-has-sub">
+        <a class="menu-parent-link" href="/tools/" title="工具总览">工具</a>
+        <button type="button" class="menu-sub-toggle" aria-expanded="false" aria-controls="menu-sub-tools-mobile" aria-label="展开工具">
+            <i class="fas fa-chevron-down fa-fw" aria-hidden="true"></i>
+        </button>
+        <div class="menu-sub" id="menu-sub-tools-mobile"><a href="/tools/fonts/" title="用同一段文字比较已核实字体">字体对比</a><a href="/free-resources/" title="域名、服务器、GPU 与设计稿官方入口">免费资源</a></div>
+    </div><a class="menu-item" href="/ai-free-models/" title="免费 API 目录">AI免费大模型</a><a href="javascript:void(0);" class="menu-item theme-switch" title="切换主题">
+                <i class="fas fa-adjust fa-fw"></i>
+            </a></div>
+    </div>
+</header>
+<style>
+#header-desktop .header-wrapper .menu { overflow: visible; }
+#header-desktop .menu-has-sub { position: relative; display: inline-block; }
+#header-desktop .menu-parent-link,
+#header-mobile .menu-parent-link { color: inherit; text-decoration: none; }
+#header-desktop .menu-has-sub.active .menu-parent-link { font-weight: 900; }
+#header-desktop .menu-sub-toggle {
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    line-height: 1;
+    padding: 0 2px;
+    cursor: pointer;
+}
+#header-desktop .menu-sub {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    min-width: 8.5rem;
+    margin: 0;
+    padding: 6px 0;
+    text-align: left;
+    background: #f8f8f8;
+    border: 1px solid #f0f0f0;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, .12);
+    z-index: 220;
+}
+#header-desktop .menu-has-sub:hover > .menu-sub,
+#header-desktop .menu-has-sub:focus-within > .menu-sub,
+#header-desktop .menu-has-sub.is-open > .menu-sub { display: block; }
+#header-desktop .menu-sub a { display: block; padding: 6px 14px; white-space: nowrap; color: inherit; text-decoration: none; }
+body[theme=dark] #header-desktop .menu-sub { background: #252627; border-color: #363636; }
+#header-mobile .menu-has-sub,
+#header-mobile .menu-parent-link,
+#header-mobile .menu-sub,
+#header-mobile .menu-sub a { display: block; }
+#header-mobile .menu-parent-link,
+#header-mobile .menu-sub a { line-height: 2.5rem; }
+#header-mobile .menu-sub-toggle { display: none; }
+</style>
+<script>
+(function () {
+    var buttons = document.querySelectorAll(".menu-sub-toggle");
+    Array.prototype.forEach.call(buttons, function (button) {
+        button.addEventListener("click", function () {
+            var item = button.parentNode;
+            var open = item.classList.toggle("is-open");
+            button.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+    });
+    document.addEventListener("keydown", function (event) {
+        if (event.key !== "Escape") return;
+        Array.prototype.forEach.call(buttons, function (button) {
+            button.parentNode.classList.remove("is-open");
+            button.setAttribute("aria-expanded", "false");
+        });
+    });
+})();
+</script>
+<main class="main">
+                <div class="container"><div class="sk-page sk-article sk-has-toc"><div class="toc" id="toc-auto">
+                <h2 class="toc-title">目录</h2>
+                <div class="toc-content" id="toc-content-auto"></div>
+            </div><article class="page single sk-single">
+            <header class="sk-single-head"><p class="sk-single-kicker"><a href="/categories/ai/">AI</a></p><h1 class="single-title sk-single-title">免费 AI 总结 PDF：用网页工具读出大意并提问（实测）</h1><p class="post-meta sk-single-meta"><a class="author" href="https://www.mmfei.com/" rel="author">mmfei</a>
+                    <span class="sk-single-meta-sep" aria-hidden="true">·</span><time datetime="2026-12-02">2026-12-02</time><span class="sk-single-meta-sep" aria-hidden="true">·</span>
+                    <span>约 3529 字</span>
+                    <span class="sk-single-meta-sep" aria-hidden="true">·</span>
+                    <span>8 分钟</span>
+                </p>
+            </header><details class="sk-toc-fold" id="toc-static" data-testid="article-toc">
+                    <summary class="toc-title">目录<img src="/img/nav-chevron.svg" alt="" width="16" height="16"></summary>
+                    <div class="toc-content" id="toc-content-static"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#结论速查">结论速查</a></li>
+    <li><a href="#适合谁">适合谁</a></li>
+    <li><a href="#用到的工具和费用">用到的工具和费用</a></li>
+    <li><a href="#实际怎么操作">实际怎么操作</a>
+      <ul>
+        <li><a href="#先用-chatpdf">先用 ChatPDF</a></li>
+        <li><a href="#再用-smallpdf-对照">再用 SmallPDF 对照</a></li>
+      </ul>
+    </li>
+    <li><a href="#这次结果怎么样">这次结果怎么样</a></li>
+    <li><a href="#使用时要注意">使用时要注意</a></li>
+    <li><a href="#本机没有测的部分">本机没有测的部分</a></li>
+  </ul>
+</nav></div>
+                </details><div class="content" id="content"><p>手头有一份比较长的 PDF 说明，想先知道大意，或针对某一条规则提问，可以用网页工具来读。这篇按本机实测，走通 ChatPDF 的中文页：不用注册，不用付费，上传一份 6 页虚构说明，页面自动给出概览，本机又问了两轮。对照也打开了 SmallPDF 的 AI PDF 页。这一次可以免登录上传并预览 6 页，但摘要和提问一直停在「正在阅读文档…」，没有等到结果。不要把这篇写成从 PDF 里抽表格，也不要当成已经测过扫描件。</p>
+<p>测试时间是 2026 年 12 月 2 日 09:40–09:48（曼谷时间）。样张是我们自己做的虚构说明 <code>community-room-guide-sample.pdf</code>，6 页竖版 A4，316,319 字节，没有加密，里面的中文文字可以提取出来。标题是「社区活动室预约与使用说明」。没有真实小区、机构或个人信息。</p>
+<h2 id="结论速查">结论速查</h2>
+<ol>
+<li>打开 <a href="https://www.chatpdf.com/zh" target="_blank" rel="noopener noreffer">ChatPDF 中文页</a>，点「上传」，选一份要读的 PDF。</li>
+<li>上传后会进入聊天页，右侧自动出现概览，不用再点摘要按钮。本机质量档默认是「快速」，没有改成「质量」。</li>
+<li>在输入框里提问，看回答里写了什么、标了哪一页，再自己对照原文。不要只看自动概览。</li>
+<li>本机又用同一份样张，在 <a href="https://smallpdf.com/cn/ai-pdf" target="_blank" rel="noopener noreffer">SmallPDF 的 AI PDF</a> 走了一遍对照：可以免登录上传并看到 6 页预览，但这一次摘要一直停在「正在阅读文档…」，提问的发送键是禁用的，没有得到摘要或回答。不要据此写成 SmallPDF 永远不能用。</li>
+</ol>
+<p><img
+        class="lazyload"
+        src="/svg/loading.min.svg"
+        data-src="./01-chatpdf-homepage.png"
+        data-srcset="./01-chatpdf-homepage.png, ./01-chatpdf-homepage.png 1.5x, ./01-chatpdf-homepage.png 2x"
+        data-sizes="auto"
+        alt="./01-chatpdf-homepage.png"
+        title="ChatPDF 中文首页，大标题是「一流的 AI 工具 为学生和研究人员提供」，中间有「上传」按钮，右上角是「Plus」「注册」，侧栏底部写着「免费注册即可保存聊天记录」" /></p>
+<h2 id="适合谁">适合谁</h2>
+<ul>
+<li>手里有一份较长的说明或材料 PDF，想先读出大意，或针对其中某一条提问的人；</li>
+<li>不想先装软件、也不想为读一次文件去注册的人。</li>
+</ul>
+<p>文件会上传到对方的服务器。含未公开内容、合同、简历或内部材料的文件，不要上传。</p>
+<h2 id="用到的工具和费用">用到的工具和费用</h2>
+<ul>
+<li>主测工具：<a href="https://www.chatpdf.com/zh" target="_blank" rel="noopener noreffer">ChatPDF</a></li>
+<li>对照工具：<a href="https://smallpdf.com/cn/ai-pdf" target="_blank" rel="noopener noreffer">SmallPDF AI PDF</a></li>
+<li>两端全程都没有登录，没有注册，没有填邮箱或手机号，也没有付款。两站都没有出现 Cookie 弹窗，也没有验证码。</li>
+<li>打开 ChatPDF 后，地址仍是 <code>https://www.chatpdf.com/zh</code>，没有被跳转。浏览器标题是「ChatPDF - 与任何 PDF 对话 - #1 免费 PDF AI」。右上角一直是「Plus」「注册」，侧栏写着「免费注册即可保存聊天记录」，本机都没有点。</li>
+<li>页面上写着「可免费生成摘要并回答问题。」以及「汇总、比较，以及就任何PDF提出问题。速度快、免费且无需注册。」这些是页面原话，只在这里引述，不当作本文的保证。</li>
+<li>常见问题里，「ChatPDF 是免费的吗？」写着：「当然可以！我们提供免费方案，每天可分析 2 份文档。对于有更高需求的用户，ChatPDF Plus 提供无限文档分析和更多高级功能。」「使用 ChatPDF 需要注册账号吗？」写着：「不用，你可以直接开始！ChatPDF 本身就免费，无需注册账户即可体验。若你创建一个免费账户，还可以使用额外功能，如保存聊天记录和多文档聊天等，但核心功能无需注册就能使用。」本次只上传了 1 份文档，没有实测每天 2 份的上限，也没有注册。</li>
+<li>同一组常见问题里，「我的数据安全和隐私能得到保障吗？」写着：「我们采用最高级别的安全标准。你的文档在传输过程中使用SSL加密，并在存储时保持加密状态。我们的存储提供商通过了SOC2 Type II 认证，提供企业级别的安全性。同时你对自己的数据拥有完全控制权——随时可以删除你的文档。」这些是页面原话，只在这里引述。本机没有点开更深层的条款，也不把这些写成保证。</li>
+<li>SmallPDF 打开后，浏览器标题是「AI PDF 总结工具 - 免费总结长篇 PDF 文件」，页面大标题是「AI PDF 摘要生成器」。右上角有「免费试用」「登录」，本机没有点。页面写着「免费 PDF 人工智能，无需注册」。这些是页面原话。这一次不是登录墙或付费墙，但没有等到摘要。</li>
+<li>这是当天操作时的情况，以后如果改了规则，以当时页面为准。</li>
+</ul>
+<p><img
+        class="lazyload"
+        src="/svg/loading.min.svg"
+        data-src="./05-chatpdf-faq.png"
+        data-srcset="./05-chatpdf-faq.png, ./05-chatpdf-faq.png 1.5x, ./05-chatpdf-faq.png 2x"
+        data-sizes="auto"
+        alt="./05-chatpdf-faq.png"
+        title="ChatPDF「常见问题」里展开的条目，其中「ChatPDF 是免费的吗？」写着每天可分析 2 份文档，「使用 ChatPDF 需要注册账号吗？」写着核心功能无需注册就能使用" /></p>
+<h2 id="实际怎么操作">实际怎么操作</h2>
+<h3 id="先用-chatpdf">先用 ChatPDF</h3>
+<p>打开上面的 ChatPDF 地址，点「上传」，选中样张 <code>community-room-guide-sample.pdf</code>。上传后自动进入聊天页，这一次的地址是 <code>https://www.chatpdf.com/zh/c/H457dSGeNF6ilbL1C1wli</code>，浏览器标题是「community-room-guide-sample.pdf - ChatPDF」。中间是这份 PDF 的预览，右侧直接出现概览，不用再点摘要按钮。输入框的占位文字是「随便问个问题…」。质量档默认选中「快速」，旁边还有「质量」，本机没有改到「质量」，因此不把另一档写成已测功能。右上角仍是「Plus」「注册」。</p>
+<p><img
+        class="lazyload"
+        src="/svg/loading.min.svg"
+        data-src="./02-chatpdf-summary.png"
+        data-srcset="./02-chatpdf-summary.png, ./02-chatpdf-summary.png 1.5x, ./02-chatpdf-summary.png 2x"
+        data-sizes="auto"
+        alt="./02-chatpdf-summary.png"
+        title="上传样张后的 ChatPDF 聊天页，中间是「社区活动室预约与使用说明」第 1 页预览，右侧是自动概览，输入框占位是「随便问个问题…」，质量档选中「快速」，右上角仍是「Plus」「注册」" /></p>
+<p>右侧自动概览的原文如下，未见页码引用：</p>
+<blockquote>
+<p>嗨，伙计！</p>
+<p>这份社区活动室使用说明详细介绍了开放时间、预约规则、进出流程和注意事项。</p>
+<ul>
+<li>活动室周二至周日开放，周一全闭，单次使用最长2小时</li>
+<li>预约需提前7天到前一日下午6点前完成，迟到15分钟以上自动放弃</li>
+<li>使用时需领取钥匙牌，禁止酒精饮料，需保持卫生并自行带走物品</li>
+</ul>
+<p>我看完了全部6页，咱们开始吧！</p>
+</blockquote>
+<p>概览下面有「帮我总结一下这份说明吧」等建议按钮，本机没有点。</p>
+<p>接着在输入框问了第一问：「活动室周一开不开？单次最长可以用多久？人数上限是多少？」回答原文是：「活动室周一全天闭馆，不开放使用；单次最长使用时间是2小时；活动室人数上限为12人，未满12岁的未成年人必须有成人陪同。」回答旁标了第 2 页和第 3 页。</p>
+<p>再问第二问：「取消预约最晚要提前多久？」回答原文是：「取消预约最晚要在使用开始前3小时到服务台口头取消，超过这个时间未取消且未到场的，该时段结束不另补时。」回答旁标了第 3 页。</p>
+<p><img
+        class="lazyload"
+        src="/svg/loading.min.svg"
+        data-src="./03-chatpdf-qa.png"
+        data-srcset="./03-chatpdf-qa.png, ./03-chatpdf-qa.png 1.5x, ./03-chatpdf-qa.png 2x"
+        data-sizes="auto"
+        alt="./03-chatpdf-qa.png"
+        title="ChatPDF 右侧对话：上方是自动概览，下方是两轮提问和回答；第一问的回答旁标了第 2、3 页，第二问的回答旁标了第 3 页" /></p>
+<p><img
+        class="lazyload"
+        src="/svg/loading.min.svg"
+        data-src="./04-chatpdf-qa2-fullpage.png"
+        data-srcset="./04-chatpdf-qa2-fullpage.png, ./04-chatpdf-qa2-fullpage.png 1.5x, ./04-chatpdf-qa2-fullpage.png 2x"
+        data-sizes="auto"
+        alt="./04-chatpdf-qa2-fullpage.png"
+        title="第二问回答后的 ChatPDF 整页，右侧可见「取消预约最晚要提前多久？」和引用第 3 页的回答；输入框下方质量档仍是「快速」，右上角仍是「Plus」「注册」；这张图没有完整露出开头的自动概览" /></p>
+<h3 id="再用-smallpdf-对照">再用 SmallPDF 对照</h3>
+<p>本机另外打开 <a href="https://smallpdf.com/cn/ai-pdf" target="_blank" rel="noopener noreffer">SmallPDF 的 AI PDF</a>。页面大标题是「AI PDF 摘要生成器」，主按钮是「选择文件」。本机点了它，选中同一份 <code>community-room-guide-sample.pdf</code>。</p>
+<p><img
+        class="lazyload"
+        src="/svg/loading.min.svg"
+        data-src="./06-smallpdf-homepage.png"
+        data-srcset="./06-smallpdf-homepage.png, ./06-smallpdf-homepage.png 1.5x, ./06-smallpdf-homepage.png 2x"
+        data-sizes="auto"
+        alt="./06-smallpdf-homepage.png"
+        title="SmallPDF「AI PDF 摘要生成器」页面，按钮是「选择文件」，右上角有「免费试用」「登录」，页面写着「免费 PDF 人工智能，无需注册」" /></p>
+<p>可以免登录上传，左侧预览能看到这份 6 页说明，页码显示「1 / 6」。右上角「免费试用」「登录」没有点，也没有碰到登录墙或付费墙。右侧没有给出摘要，底部提问框的发送键是禁用的。本机大约等了 2 分钟，其间右侧出现过「认真思考…」，没有得到摘要或回答。刷新后，这次会话丢失。再次上传时，页面先显示文件名 <code>community-room-guide-sample.pdf (309 kB)</code>，并写着「使用 AI 进行分析&hellip;&hellip;」，随后又进入预览，右侧停在「正在阅读文档…」。又等了大约 1.5 分钟，仍然没有摘要。本机没有点「下载」，也没有进入其他产品页。这一次没等到结果，不写成 SmallPDF 永远不能用。</p>
+<p><img
+        class="lazyload"
+        src="/svg/loading.min.svg"
+        data-src="./07-smallpdf-analyzing.png"
+        data-srcset="./07-smallpdf-analyzing.png, ./07-smallpdf-analyzing.png 1.5x, ./07-smallpdf-analyzing.png 2x"
+        data-sizes="auto"
+        alt="./07-smallpdf-analyzing.png"
+        title="再次上传后，SmallPDF 显示文件名 community-room-guide-sample.pdf（309 kB）和「使用 AI 进行分析&amp;hellip;&amp;hellip;」，右上角仍是「免费试用」「登录」" /></p>
+<p><img
+        class="lazyload"
+        src="/svg/loading.min.svg"
+        data-src="./08-smallpdf-reading-hung.png"
+        data-srcset="./08-smallpdf-reading-hung.png, ./08-smallpdf-reading-hung.png 1.5x, ./08-smallpdf-reading-hung.png 2x"
+        data-sizes="auto"
+        alt="./08-smallpdf-reading-hung.png"
+        title="SmallPDF 上传后可见 6 页预览（显示 1 / 6），右侧摘要处写着「正在阅读文档…」，底部提问框的发送键是灰色；右上角仍是「免费试用」「登录」" /></p>
+<h2 id="这次结果怎么样">这次结果怎么样</h2>
+<p>对照样张里的规则，ChatPDF 的自动概览写对了这些：活动室周二至周日开放、周一闭馆；单次最长 2 小时；预约要在提前 7 天到前一日下午 6 点前完成；迟到 15 分钟以上会自动放弃；使用时需领取钥匙牌，禁止酒精饮料，需保持卫生并自行带走物品。</p>
+<p>表述有压缩。「周一全闭」对应原文「周一全天闭馆」；「迟到15分钟以上」对应「超过 15 分钟」；最早和最晚的预约窗口被合成了一句，没有单独写清「最早可以提前 7 天」。概览里未见把上述事实写反，也没有标页码。</p>
+<p>概览没有写到的要点包括：中午 12:00–14:00 不开放，以及上午 9:00–12:00、下午 14:00–20:00 这两个时段；同一天每人最多预约 1 次，上下午须分别预约；取消须提前 3 小时（后来在第二问里才问到）；人数上限 12 人（后来在第一问里才问到）；离开时须归还钥匙牌并填写使用记录本；可自带不开火冷食和小包装饮料；不提供过夜存放，遗留物品只保留到次日闭馆；禁止使用双面胶、钉子或透明胶，禁止带宠物，禁止在走廊堆道具，禁止自行拆装灯具等。</p>
+<p>所以不要只看自动概览，建议自己对照原文，核对关键时间和人数。</p>
+<p>两轮问答与对应要点一致，并且标了页码。第一问写对了周一全天闭馆、单次最长 2 小时，以及人数上限 12 人、未满 12 岁须有成人陪同，引用的是第 2、3 页。第二问写对了取消须在使用开始前 3 小时到服务台口头取消，以及超过这个时间未取消且未到场则该时段结束、不另补时，引用的是第 3 页。</p>
+<p>这只是这一份 6 页样张、这一次提问的观察，不写成「换一份文件或换一个问题也一定如此」。</p>
+<p>SmallPDF 这一次没有可对照的摘要或回答原文。</p>
+<h2 id="使用时要注意">使用时要注意</h2>
+<ul>
+<li>文件会上传到对方的服务器。含未公开内容、合同、简历或内部材料的文件，不要上传。ChatPDF 常见问题里关于数据安全和隐私的完整原话见上文，那不是本文的保证。</li>
+<li>「免费」「无需注册」「每天可分析 2 份文档」是网站自己的介绍。本次只上传了 1 份，没有实测每天 2 份的上限。这是当天操作时的情况，以后如果改了规则，以当时页面为准。</li>
+<li>自动概览可能有遗漏。看完以后，建议自己对照原文，核对开放时间、人数上限和取消时限。不要只看网页给出的概览。</li>
+<li>本机质量档用的是默认的「快速」，没有改成「质量」。</li>
+<li>这篇只写用网页工具读 PDF 的大意，并向文档提问。不写从 PDF 里抽表格，也不写模型部署、API 或命令行。</li>
+</ul>
+<h2 id="本机没有测的部分">本机没有测的部分</h2>
+<ul>
+<li>没有测扫描件或图片型 PDF；</li>
+<li>没有测加密 PDF；</li>
+<li>没有测 ChatPDF 的「质量」档；</li>
+<li>没有实测每天 2 份文档的上限；</li>
+<li>没有注册，因此没有测保存聊天记录或多文档聊天；</li>
+<li>没有在手机浏览器里重复操作；</li>
+<li>没有等到 SmallPDF 的摘要或提问结果。</li>
+</ul>
+</div><section class="related-tools" data-pagefind-ignore="all">
+            <h2 class="related-tools-title">同类工具实测</h2>
+            <ul class="related-tools-list"><li class="related-tools-item">
+                        <a class="related-tools-link" href="/2026/11/ai%E6%B6%88%E9%99%A4%E5%9B%BE%E7%89%87%E5%A4%9A%E4%BD%99%E7%89%A9%E4%BD%93cleanuppictures/">AI 消除图片多余物体免费在线：用 Cleanup.pictures 涂一涂去掉杂物（实测）</a>
+                        <time class="related-tools-date" datetime="2026-11-28">2026-11-28</time><p class="related-tools-summary">照片里多了个纸团、糖纸这类杂物，想去掉时，可以用 Cleanup.pictures 的网页版免费消除。本文按 2026 年 11 月 28 日实测，写出免登录上传、用画笔涂抹、消除并下载的步骤。一张虚构桌面样张里我们自己放上去的两个杂物，各涂 1 次就消掉了，旁边的笔记本、杯子和笔没有被改动。免费版会把 1600 × </p></li><li class="related-tools-item">
+                        <a class="related-tools-link" href="/2026/12/ai%E6%8A%8A%E9%9B%B6%E6%95%A3%E5%B7%A5%E4%BD%9C%E8%AE%B0%E5%BD%95%E6%95%B4%E7%90%86%E6%88%90%E5%91%A8%E6%8A%A5duckai/">AI 把零散工作记录整理成周报：网页免登录整理并核对（实测）</a>
+                        <time class="related-tools-date" datetime="2026-12-08">2026-12-08</time><p class="related-tools-summary">2026 年 12 月 8 日实测：免登录在 Duck.ai 粘贴完整提示语和虚构工作记录，得到可核对周报。选题会与核对横幅进「本周完成」，帮助中心未完成进「进行中」，「想着下周找时间」进「下周计划」，没有把计划写成已完成。</p></li><li class="related-tools-item">
+                        <a class="related-tools-link" href="/2026/12/gif%E5%8E%8B%E7%BC%A9%E5%9C%A8%E7%BA%BF%E5%85%8D%E8%B4%B9ezgif/">GIF 压缩在线：用网页工具把动图体积压小（实测）</a>
+                        <time class="related-tools-date" datetime="2026-12-08">2026-12-08</time><p class="related-tools-summary">2026 年 12 月 8 日实测：免登录用 Ezgif Optimize 把自建 3 秒 GIF 从 320906 字节压到 273955 字节。宽高仍是 480×270，帧数仍是 30。只记前后字节和尺寸，不承诺画质不变或无损。</p></li></ul>
+        </section><div class="post-footer" id="post-footer">
+    <div class="post-info">
+        <div class="post-info-line">
+            <div class="post-info-mod">
+                <span>更新于 2026-12-02</span>
+            </div>
+            <div class="post-info-license"></div>
+        </div>
+        <div class="post-info-line">
+            <div class="post-info-md"><span>
+                            <a class="link-to-markdown" href="/2026/12/ai%E6%80%BB%E7%BB%93pdf%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFchatpdf/index.md" target="_blank">阅读原始文档</a>
+                        </span></div>
+            <div class="post-info-share">
+                <span><a href="javascript:void(0);" title="分享到 Twitter" data-sharer="twitter" data-url="https://www.mmfei.com/2026/12/ai%E6%80%BB%E7%BB%93pdf%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFchatpdf/" data-title="免费 AI 总结 PDF：用网页工具读出大意并提问（实测）" data-via="mmfei" data-hashtags="AI总结PDF,AI阅读PDF,ChatPDF,AI实践,在线工具"><i class="fab fa-twitter fa-fw"></i></a><a href="javascript:void(0);" title="分享到 Facebook" data-sharer="facebook" data-url="https://www.mmfei.com/2026/12/ai%E6%80%BB%E7%BB%93pdf%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFchatpdf/" data-hashtag="AI总结PDF"><i class="fab fa-facebook-square fa-fw"></i></a><a href="javascript:void(0);" title="分享到 Hacker News" data-sharer="hackernews" data-url="https://www.mmfei.com/2026/12/ai%E6%80%BB%E7%BB%93pdf%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFchatpdf/" data-title="免费 AI 总结 PDF：用网页工具读出大意并提问（实测）"><i class="fab fa-hacker-news fa-fw"></i></a><a href="javascript:void(0);" title="分享到 Line" data-sharer="line" data-url="https://www.mmfei.com/2026/12/ai%E6%80%BB%E7%BB%93pdf%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFchatpdf/" data-title="免费 AI 总结 PDF：用网页工具读出大意并提问（实测）"><i data-svg-src="https://cdn.jsdelivr.net/npm/simple-icons@2.14.0/icons/line.svg"></i></a><a href="javascript:void(0);" title="分享到 微博" data-sharer="weibo" data-url="https://www.mmfei.com/2026/12/ai%E6%80%BB%E7%BB%93pdf%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFchatpdf/" data-title="免费 AI 总结 PDF：用网页工具读出大意并提问（实测）"><i class="fab fa-weibo fa-fw"></i></a></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="post-info-more">
+        <section class="post-tags"><i class="fas fa-tags fa-fw"></i>&nbsp;<a href="/tags/ai%E6%80%BB%E7%BB%93pdf/">AI总结PDF</a>,&nbsp;<a href="/tags/ai%E9%98%85%E8%AF%BBpdf/">AI阅读PDF</a>,&nbsp;<a href="/tags/chatpdf/">ChatPDF</a>,&nbsp;<a href="/tags/ai%E5%AE%9E%E8%B7%B5/">AI实践</a>,&nbsp;<a href="/tags/%E5%9C%A8%E7%BA%BF%E5%B7%A5%E5%85%B7/">在线工具</a></section>
+        <section>
+            <span><a href="javascript:void(0);" onclick="window.history.back();">返回</a></span>&nbsp;|&nbsp;<span><a href="/">主页</a></span>
+        </section>
+    </div>
+
+</div>
+
+<nav class="sk-reading" aria-label="相关阅读">
+                    <h2 class="sk-reading-title">相关阅读</h2>
+                    <div class="sk-reading-row"><a href="/2026/12/pdf%E8%BD%ACppt%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFilovepdf/" rel="prev" title="PDF 转 PPT 免费在线：用网页工具把讲义转成 PPT（实测）">← 上一篇</a><a href="/2026/12/csv%E8%BD%ACexcel%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/" rel="next" title="CSV 转 Excel 免费在线：用网页工具把表格转成可再打开的 xlsx（实测）">下一篇 →</a></div>
+                </nav><section class="sk-comments" aria-label="评论">
+                    <h2 class="sk-comments-title">评论</h2><div id="comments"><div id="valine" class="comment"></div><noscript>
+                Please enable JavaScript to view the comments powered by <a href="https://valine.js.org/">Valine</a>.
+            </noscript></div></section></article>
+    </div></div>
+            </main><footer class="footer">
+        <div class="footer-container"><div class="footer-line">由 <a href="https://gohugo.io/" target="_blank" rel="noopener noreffer" title="Hugo 0.83.1">Hugo</a> 强力驱动</div><div class="footer-line"><i class="far fa-copyright fa-fw"></i><span itemprop="copyrightYear">2021 - 2026</span><span class="author" itemprop="copyrightHolder">&nbsp;<a href="https://www.mmfei.com/" target="_blank">mmfei</a></span><span class="icp-splitter">&nbsp;|&nbsp;</span><br class="icp-br"/>
+                    <span class="icp"><a href='https://beian.miit.gov.cn/' target='_blank' >粤ICP备15086948号-1</a></span></div>
+        </div>
+    </footer></div>
+
+        <div id="fixed-buttons"><a href="#" id="back-to-top" class="fixed-button" title="回到顶部">
+                <i class="fas fa-arrow-up fa-fw"></i>
+            </a><a href="#" id="view-comments" class="fixed-button" title="查看评论">
+                <i class="fas fa-comment fa-fw"></i>
+            </a>
+        </div><link rel="stylesheet" href="/lib/valine/valine.min.css"><link rel="stylesheet" href="/css/skin-stripe.css"><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/valine@1.4.14/dist/Valine.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/smooth-scroll@16.1.3/dist/smooth-scroll.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/lazysizes@5.2.2/lazysizes.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/clipboard@2.0.6/dist/clipboard.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/sharer.js@0.4.0/sharer.min.js"></script><script type="text/javascript">window.config={"code":{"copyTitle":"复制到剪贴板","maxShownLines":-1},"comment":{"valine":{"appId":"agrUIy35wmii07cPfX0p0UWx-MdYXbMMI","appKey":"xNDv6FEmi9xqlsf6out3W5c6","avatar":"mp","el":"#valine","emojiCDN":"https://cdn.jsdelivr.net/npm/emoji-datasource-google@5.0.1/img/google/64/","emojiMaps":{"100":"1f4af.png","alien":"1f47d.png","anger":"1f4a2.png","angry":"1f620.png","anguished":"1f627.png","astonished":"1f632.png","black_heart":"1f5a4.png","blue_heart":"1f499.png","blush":"1f60a.png","bomb":"1f4a3.png","boom":"1f4a5.png","broken_heart":"1f494.png","brown_heart":"1f90e.png","clown_face":"1f921.png","cold_face":"1f976.png","cold_sweat":"1f630.png","confounded":"1f616.png","confused":"1f615.png","cry":"1f622.png","crying_cat_face":"1f63f.png","cupid":"1f498.png","dash":"1f4a8.png","disappointed":"1f61e.png","disappointed_relieved":"1f625.png","dizzy":"1f4ab.png","dizzy_face":"1f635.png","drooling_face":"1f924.png","exploding_head":"1f92f.png","expressionless":"1f611.png","face_vomiting":"1f92e.png","face_with_cowboy_hat":"1f920.png","face_with_hand_over_mouth":"1f92d.png","face_with_head_bandage":"1f915.png","face_with_monocle":"1f9d0.png","face_with_raised_eyebrow":"1f928.png","face_with_rolling_eyes":"1f644.png","face_with_symbols_on_mouth":"1f92c.png","face_with_thermometer":"1f912.png","fearful":"1f628.png","flushed":"1f633.png","frowning":"1f626.png","ghost":"1f47b.png","gift_heart":"1f49d.png","green_heart":"1f49a.png","grimacing":"1f62c.png","grin":"1f601.png","grinning":"1f600.png","hankey":"1f4a9.png","hear_no_evil":"1f649.png","heart":"2764-fe0f.png","heart_decoration":"1f49f.png","heart_eyes":"1f60d.png","heart_eyes_cat":"1f63b.png","heartbeat":"1f493.png","heartpulse":"1f497.png","heavy_heart_exclamation_mark_ornament":"2763-fe0f.png","hole":"1f573-fe0f.png","hot_face":"1f975.png","hugging_face":"1f917.png","hushed":"1f62f.png","imp":"1f47f.png","innocent":"1f607.png","japanese_goblin":"1f47a.png","japanese_ogre":"1f479.png","joy":"1f602.png","joy_cat":"1f639.png","kiss":"1f48b.png","kissing":"1f617.png","kissing_cat":"1f63d.png","kissing_closed_eyes":"1f61a.png","kissing_heart":"1f618.png","kissing_smiling_eyes":"1f619.png","laughing":"1f606.png","left_speech_bubble":"1f5e8-fe0f.png","love_letter":"1f48c.png","lying_face":"1f925.png","mask":"1f637.png","money_mouth_face":"1f911.png","nauseated_face":"1f922.png","nerd_face":"1f913.png","neutral_face":"1f610.png","no_mouth":"1f636.png","open_mouth":"1f62e.png","orange_heart":"1f9e1.png","partying_face":"1f973.png","pensive":"1f614.png","persevere":"1f623.png","pleading_face":"1f97a.png","pouting_cat":"1f63e.png","purple_heart":"1f49c.png","rage":"1f621.png","relaxed":"263a-fe0f.png","relieved":"1f60c.png","revolving_hearts":"1f49e.png","right_anger_bubble":"1f5ef-fe0f.png","robot_face":"1f916.png","rolling_on_the_floor_laughing":"1f923.png","scream":"1f631.png","scream_cat":"1f640.png","see_no_evil":"1f648.png","shushing_face":"1f92b.png","skull":"1f480.png","skull_and_crossbones":"2620-fe0f.png","sleeping":"1f634.png","sleepy":"1f62a.png","slightly_frowning_face":"1f641.png","slightly_smiling_face":"1f642.png","smile":"1f604.png","smile_cat":"1f638.png","smiley":"1f603.png","smiley_cat":"1f63a.png","smiling_face_with_3_hearts":"1f970.png","smiling_imp":"1f608.png","smirk":"1f60f.png","smirk_cat":"1f63c.png","sneezing_face":"1f927.png","sob":"1f62d.png","space_invader":"1f47e.png","sparkling_heart":"1f496.png","speak_no_evil":"1f64a.png","speech_balloon":"1f4ac.png","star-struck":"1f929.png","stuck_out_tongue":"1f61b.png","stuck_out_tongue_closed_eyes":"1f61d.png","stuck_out_tongue_winking_eye":"1f61c.png","sunglasses":"1f60e.png","sweat":"1f613.png","sweat_drops":"1f4a6.png","sweat_smile":"1f605.png","thinking_face":"1f914.png","thought_balloon":"1f4ad.png","tired_face":"1f62b.png","triumph":"1f624.png","two_hearts":"1f495.png","unamused":"1f612.png","upside_down_face":"1f643.png","weary":"1f629.png","white_frowning_face":"2639-fe0f.png","white_heart":"1f90d.png","wink":"1f609.png","woozy_face":"1f974.png","worried":"1f61f.png","yawning_face":"1f971.png","yellow_heart":"1f49b.png","yum":"1f60b.png","zany_face":"1f92a.png","zipper_mouth_face":"1f910.png","zzz":"1f4a4.png"},"enableQQ":false,"highlight":true,"lang":"zh-cn","pageSize":10,"placeholder":"你的评论 ...","recordIP":true,"serverURLs":"https://agruiy35.api.lncldglobal.com","visitor":true}}};</script><script type="text/javascript" src="/js/theme.min.js"></script><script type="text/javascript">
+            window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());
+            gtag('config', 'G-JC9GDLXKD6', { 'anonymize_ip': true });
+        </script><script type="text/javascript" src="https://www.googletagmanager.com/gtag/js?id=G-JC9GDLXKD6" async></script><link rel="stylesheet" href="/pagefind/pagefind-ui.css">
+
+<div id="pagefind-overlay" class="pf-overlay" aria-hidden="true">
+    <div class="pf-modal" role="dialog" aria-modal="true" aria-label="搜索">
+        <button type="button" class="pf-close" id="pagefind-close" aria-label="清空">&times;</button>
+        <div id="pagefind-ui"></div>
+    </div>
+</div>
+
+<style>
+.pf-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    background: rgba(15, 23, 42, 0.45);
+    display: none;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 8vh 16px 16px;
+}
+.pf-overlay.open {
+    display: flex;
+}
+.pf-modal {
+    position: relative;
+    width: 560px;
+    max-width: 100%;
+    background: var(--card-background, #fff);
+    border-radius: 12px;
+    box-shadow: 0 16px 48px rgba(15, 23, 42, 0.28);
+    padding: 18px 18px 10px;
+}
+.pf-close {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    border: 0;
+    background: transparent;
+    font-size: 22px;
+    line-height: 1;
+    color: var(--secondary-font-color, #666);
+    cursor: pointer;
+    padding: 6px;
+}
+.pf-close:hover { color: var(--primary-font-color, #111); }
+#pagefind-ui { min-height: 40px; }
+@media (max-width: 680px) {
+    .pf-overlay { padding: 12px 10px; align-items: flex-start; }
+    .pf-modal { padding: 14px 12px 8px; border-radius: 10px; }
+}
+</style>
+
+<script src="/pagefind/pagefind-ui.js"></script>
+<script>
+(function () {
+    var overlay = document.getElementById('pagefind-overlay');
+    var modal = overlay.querySelector('.pf-modal');
+    var closeBtn = document.getElementById('pagefind-close');
+    var uiMount = document.getElementById('pagefind-ui');
+
+    function open() {
+        overlay.classList.add('open');
+        overlay.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        var input = uiMount.querySelector('input');
+        if (input) { setTimeout(function () { input.focus(); }, 60); }
+    }
+    function close() {
+        overlay.classList.remove('open');
+        overlay.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+    }
+
+    function bindTrigger(id) {
+        var el = document.getElementById(id);
+        if (el) { el.addEventListener('click', function (e) { e.preventDefault(); open(); }); }
+    }
+    bindTrigger('pagefind-trigger-desktop');
+    bindTrigger('pagefind-trigger-mobile');
+
+    closeBtn.addEventListener('click', close);
+    overlay.addEventListener('click', function (e) { if (e.target === overlay) close(); });
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && overlay.classList.contains('open')) { close(); }
+    });
+
+    if (typeof PagefindUI !== 'undefined') {
+        new PagefindUI({
+            element: uiMount,
+            showSubResults: true,
+            showImages: false,
+            highlightQuery: true,
+            translations: {
+                placeholder: '搜索文章标题、标签或内容…',
+                clear_search: '清除',
+                load_more: '加载更多结果',
+                search_label: '搜索',
+                filters_label: '筛选',
+                no_results: '没有找到结果'
+            }
+        });
+    }
+})();
+</script>
+</body>
+</html>
