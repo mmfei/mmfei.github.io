@@ -11,7 +11,12 @@
 - [RSS 订阅](https://www.mmfei.com/index.xml): 站点 RSS Feed
 - [JSON Feed](https://www.mmfei.com/index.json): 结构化订阅
 
-## 文章索引（共 121 篇）
+## 文章索引（共 126 篇）
+- [AI 生成 PPT 大纲：网页免登录列出每页标题和要点并核对（实测）](https://www.mmfei.com/2026/12/ai%E7%94%9F%E6%88%90ppt%E5%A4%A7%E7%BA%B2duckai/) — 2026-12-10 · 分类: AI · 标签: AI生成PPT大纲, Duck.ai, AI实践, 免费工具
+- [文字转语音免费在线：用网页工具把一段文字生成可下载的语音（实测）](https://www.mmfei.com/2026/12/%E6%96%87%E5%AD%97%E8%BD%AC%E8%AF%AD%E9%9F%B3%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFspeechgen/) — 2026-12-10 · 分类: 办公效率 · 标签: 文字转语音, SpeechGen, 免费工具, 在线工具
+- [在线合并视频：用网页工具把两段短视频接成一段（实测）](https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E5%90%88%E5%B9%B6%E8%A7%86%E9%A2%91%E5%85%8D%E8%B4%B9123apps/) — 2026-12-10 · 分类: 办公效率 · 标签: 在线合并视频, 123APPS, 免费工具, 在线工具
+- [PDF 在线签字：用网页工具在 PDF 上加上手写签名并下载（实测）](https://www.mmfei.com/2026/12/pdf%E5%9C%A8%E7%BA%BF%E7%AD%BE%E5%AD%97%E5%85%8D%E8%B4%B9pdf24/) — 2026-12-10 · 分类: 办公效率 · 标签: PDF签字, PDF24, 免费工具, 在线工具
+- [视频去掉声音在线：用网页工具去掉短视频里的声音并保留画面（实测）](https://www.mmfei.com/2026/12/%E8%A7%86%E9%A2%91%E5%8E%BB%E6%8E%89%E5%A3%B0%E9%9F%B3%E5%9C%A8%E7%BA%BFezgif/) — 2026-12-10 · 分类: 办公效率 · 标签: 视频去掉声音, Ezgif, 免费工具, 在线工具
 - [AI 把零散工作记录整理成周报：网页免登录整理并核对（实测）](https://www.mmfei.com/2026/12/ai%E6%8A%8A%E9%9B%B6%E6%95%A3%E5%B7%A5%E4%BD%9C%E8%AE%B0%E5%BD%95%E6%95%B4%E7%90%86%E6%88%90%E5%91%A8%E6%8A%A5duckai/) — 2026-12-08 · 分类: AI · 标签: AI周报, 工作记录, Duck.ai, DuckDuckGo, AI实践
 - [GIF 压缩在线：用网页工具把动图体积压小（实测）](https://www.mmfei.com/2026/12/gif%E5%8E%8B%E7%BC%A9%E5%9C%A8%E7%BA%BF%E5%85%8D%E8%B4%B9ezgif/) — 2026-12-08 · 分类: 办公效率 · 标签: GIF压缩, Ezgif, 免费工具, 在线工具
 - [在线合并音频：用网页工具把两段音频接成一段（实测）](https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E5%90%88%E5%B9%B6%E9%9F%B3%E9%A2%91%E5%85%8D%E8%B4%B9audio-joiner/) — 2026-12-08 · 分类: 办公效率 · 标签: 在线合并音频, Audio Joiner, 免费工具, 在线工具

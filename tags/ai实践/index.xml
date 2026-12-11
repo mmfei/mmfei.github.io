@@ -4,7 +4,14 @@
         <link>https://www.mmfei.com/tags/ai%E5%AE%9E%E8%B7%B5/</link>
         <description>AI实践 - 标签 - 木木飞</description>
         <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
-            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Tue, 08 Dec 2026 10:05:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/tags/ai%E5%AE%9E%E8%B7%B5/" rel="self" type="application/rss+xml" /><item>
+            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Thu, 10 Dec 2026 09:35:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/tags/ai%E5%AE%9E%E8%B7%B5/" rel="self" type="application/rss+xml" /><item>
+    <title>AI 生成 PPT 大纲：网页免登录列出每页标题和要点并核对（实测）</title>
+    <link>https://www.mmfei.com/2026/12/ai%E7%94%9F%E6%88%90ppt%E5%A4%A7%E7%BA%B2duckai/</link>
+    <pubDate>Thu, 10 Dec 2026 09:35:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/ai%E7%94%9F%E6%88%90ppt%E5%A4%A7%E7%BA%B2duckai/</guid>
+    <description><![CDATA[有一个主题或几条要点，想先得到一份可以核对的幻灯片大纲，每页有标题和要点，而不是直接生成一个 PPT 文件。这篇按本机实测，走通 Duck.ai 的网页：不用登录，]]></description>
+</item><item>
     <title>AI 把零散工作记录整理成周报：网页免登录整理并核对（实测）</title>
     <link>https://www.mmfei.com/2026/12/ai%E6%8A%8A%E9%9B%B6%E6%95%A3%E5%B7%A5%E4%BD%9C%E8%AE%B0%E5%BD%95%E6%95%B4%E7%90%86%E6%88%90%E5%91%A8%E6%8A%A5duckai/</link>
     <pubDate>Tue, 08 Dec 2026 10:05:00 &#43;0700</pubDate>
