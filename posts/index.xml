@@ -4,7 +4,42 @@
         <link>https://www.mmfei.com/posts/</link>
         <description>所有文章 | 木木飞</description>
         <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
-            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Thu, 10 Dec 2026 09:35:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/posts/" rel="self" type="application/rss+xml" /><item>
+            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Fri, 11 Dec 2026 09:29:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/posts/" rel="self" type="application/rss+xml" /><item>
+    <title>AI 生成思维导图：网页免登录把一个主题整理成分层大纲并核对（实测）</title>
+    <link>https://www.mmfei.com/2026/12/ai%E7%94%9F%E6%88%90%E6%80%9D%E7%BB%B4%E5%AF%BC%E5%9B%BE%E5%A4%A7%E7%BA%B2duckai/</link>
+    <pubDate>Fri, 11 Dec 2026 09:29:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/ai%E7%94%9F%E6%88%90%E6%80%9D%E7%BB%B4%E5%AF%BC%E5%9B%BE%E5%A4%A7%E7%BA%B2duckai/</guid>
+    <description><![CDATA[有一个主题和几条零散信息，想先整理成一份思维导图的骨架：中间是主题，周围是几个分支，每个分支下再列要点。可以先用网页 AI 生成一份分层的文字大纲]]></description>
+</item><item>
+    <title>PDF 调整页面顺序：用网页工具拖动重排 PDF 页面并下载（实测）</title>
+    <link>https://www.mmfei.com/2026/12/pdf%E8%B0%83%E6%95%B4%E9%A1%B5%E9%9D%A2%E9%A1%BA%E5%BA%8Fpdf24/</link>
+    <pubDate>Fri, 11 Dec 2026 09:26:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/pdf%E8%B0%83%E6%95%B4%E9%A1%B5%E9%9D%A2%E9%A1%BA%E5%BA%8Fpdf24/</guid>
+    <description><![CDATA[一份 PDF 的页面顺序乱了，比如最后一页被放到了前面，想在网页上拖一拖重新排好再保存，可以不用装软件。这篇按本机实测，走通 PDF24 的「PDF页面重排」：]]></description>
+</item><item>
+    <title>音频音量调整在线：用网页工具把音频声音调大或调小并下载（实测）</title>
+    <link>https://www.mmfei.com/2026/12/%E9%9F%B3%E9%A2%91%E9%9F%B3%E9%87%8F%E8%B0%83%E6%95%B4%E5%9C%A8%E7%BA%BF123apps/</link>
+    <pubDate>Fri, 11 Dec 2026 09:22:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/%E9%9F%B3%E9%A2%91%E9%9F%B3%E9%87%8F%E8%B0%83%E6%95%B4%E5%9C%A8%E7%BA%BF123apps/</guid>
+    <description><![CDATA[一段录音声音太小，听起来费劲；或者声音太大，播放时刺耳。想在网页上把音量调大或调小再保存，可以不用装软件。这篇按本机实测，走通 123apps 的「Volu]]></description>
+</item><item>
+    <title>WAV 转 MP3 免费在线：用网页工具把 WAV 音频转成 MP3 并下载（实测）</title>
+    <link>https://www.mmfei.com/2026/12/wav%E8%BD%ACmp3%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</link>
+    <pubDate>Fri, 11 Dec 2026 09:17:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/wav%E8%BD%ACmp3%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</guid>
+    <description><![CDATA[手里有一份 WAV 音频，想转成更常见、体积更小的 MP3，又不想装软件，可以在网页上完成。这篇按本机实测，走通 CloudConvert 的「WAV to MP3」：不用注册，不用]]></description>
+</item><item>
+    <title>图片拼接在线：用网页工具把几张图片拼成一张图并下载（实测）</title>
+    <link>https://www.mmfei.com/2026/12/%E5%9B%BE%E7%89%87%E6%8B%BC%E6%8E%A5%E5%9C%A8%E7%BA%BFpdf24/</link>
+    <pubDate>Fri, 11 Dec 2026 09:14:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/%E5%9B%BE%E7%89%87%E6%8B%BC%E6%8E%A5%E5%9C%A8%E7%BA%BFpdf24/</guid>
+    <description><![CDATA[手里有几张图片，想拼成一张图发出去或保存，又不想装软件，可以在网页上完成。这篇按本机实测，走通 PDF24 的「制作照片拼图」：不用注册，不用付费，选好]]></description>
+</item><item>
     <title>AI 生成 PPT 大纲：网页免登录列出每页标题和要点并核对（实测）</title>
     <link>https://www.mmfei.com/2026/12/ai%E7%94%9F%E6%88%90ppt%E5%A4%A7%E7%BA%B2duckai/</link>
     <pubDate>Thu, 10 Dec 2026 09:35:00 &#43;0700</pubDate>
@@ -39,40 +74,5 @@
     <author>作者</author>
     <guid>https://www.mmfei.com/2026/12/%E8%A7%86%E9%A2%91%E5%8E%BB%E6%8E%89%E5%A3%B0%E9%9F%B3%E5%9C%A8%E7%BA%BFezgif/</guid>
     <description><![CDATA[手里有一段短视频，里面有不想保留的声音，想在网页上去掉声音、只留下画面再下载，就需要先把音轨去掉。这篇按本机实测，走通 Ezgif 的网页版「Mute v]]></description>
-</item><item>
-    <title>AI 把零散工作记录整理成周报：网页免登录整理并核对（实测）</title>
-    <link>https://www.mmfei.com/2026/12/ai%E6%8A%8A%E9%9B%B6%E6%95%A3%E5%B7%A5%E4%BD%9C%E8%AE%B0%E5%BD%95%E6%95%B4%E7%90%86%E6%88%90%E5%91%A8%E6%8A%A5duckai/</link>
-    <pubDate>Tue, 08 Dec 2026 10:05:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/12/ai%E6%8A%8A%E9%9B%B6%E6%95%A3%E5%B7%A5%E4%BD%9C%E8%AE%B0%E5%BD%95%E6%95%B4%E7%90%86%E6%88%90%E5%91%A8%E6%8A%A5duckai/</guid>
-    <description><![CDATA[一周里随手记了几条工作，想整理成「本周完成 / 进行中 / 下周计划」的周报，再自己核对有没有把计划写成已完成，可以用网页对话先整理一遍。这篇按本机]]></description>
-</item><item>
-    <title>GIF 压缩在线：用网页工具把动图体积压小（实测）</title>
-    <link>https://www.mmfei.com/2026/12/gif%E5%8E%8B%E7%BC%A9%E5%9C%A8%E7%BA%BF%E5%85%8D%E8%B4%B9ezgif/</link>
-    <pubDate>Tue, 08 Dec 2026 09:56:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/12/gif%E5%8E%8B%E7%BC%A9%E5%9C%A8%E7%BA%BF%E5%85%8D%E8%B4%B9ezgif/</guid>
-    <description><![CDATA[手里已经有一份 GIF 动图，体积偏大，想在网页上压小再保存或发出去，而不是把视频做成动图，也不是压缩普通静态图，就需要专门压 GIF。这篇按本机实测]]></description>
-</item><item>
-    <title>在线合并音频：用网页工具把两段音频接成一段（实测）</title>
-    <link>https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E5%90%88%E5%B9%B6%E9%9F%B3%E9%A2%91%E5%85%8D%E8%B4%B9audio-joiner/</link>
-    <pubDate>Tue, 08 Dec 2026 09:53:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E5%90%88%E5%B9%B6%E9%9F%B3%E9%A2%91%E5%85%8D%E8%B4%B9audio-joiner/</guid>
-    <description><![CDATA[手里有两段已经录好的短音频，想按顺序接成一段再保存，而不是从一段里剪出中间，就需要合并。这篇按本机实测，走通 audio-joiner.com]]></description>
-</item><item>
-    <title>MOV 转 MP4 免费在线：用网页工具把 MOV 视频转成 MP4（实测）</title>
-    <link>https://www.mmfei.com/2026/12/mov%E8%BD%ACmp4%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFconvertio/</link>
-    <pubDate>Tue, 08 Dec 2026 09:44:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/12/mov%E8%BD%ACmp4%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFconvertio/</guid>
-    <description><![CDATA[苹果设备导出的 MOV，在部分电脑或网页上不好打开，想先转成更常见的 MP4 再发给别人或上传，就需要换容器。这篇按本机实测：当天先试 CloudCon]]></description>
-</item><item>
-    <title>M4A 转 MP3 免费在线：用网页工具把录音文件转成 MP3（实测）</title>
-    <link>https://www.mmfei.com/2026/12/m4a%E8%BD%ACmp3%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</link>
-    <pubDate>Tue, 08 Dec 2026 09:40:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/12/m4a%E8%BD%ACmp3%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</guid>
-    <description><![CDATA[手里是手机或录音软件导出的 M4A，想转成更常见的 MP3 再发给别人或放进只能认 MP3 的地方，就需要先换格式。这篇按本机实测，走通 CloudConvert 的网页版「M4A to M]]></description>
 </item></channel>
 </rss>
