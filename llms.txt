@@ -11,7 +11,13 @@
 - [RSS 订阅](https://www.mmfei.com/index.xml): 站点 RSS Feed
 - [JSON Feed](https://www.mmfei.com/index.json): 结构化订阅
 
-## 文章索引（共 131 篇）
+## 文章索引（共 137 篇）
+- [用 DNSHE 免费申请一个域名](https://www.mmfei.com/2026/12/%E7%94%A8dnshe%E5%85%8D%E8%B4%B9%E7%94%B3%E8%AF%B7%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/) — 2026-12-16 · 分类: 自定义域名 · 标签: DNSHE, 免费域名, 域名注册
+- [AI 写工作总结：网页免登录把几条工作记录整理成总结并核对（实测）](https://www.mmfei.com/2026/12/ai%E5%86%99%E5%B7%A5%E4%BD%9C%E6%80%BB%E7%BB%93duckai/) — 2026-12-12 · 分类: AI · 标签: AI写工作总结, Duck.ai, AI实践, 免费工具
+- [PDF 加文字免费在线：用网页工具在 PDF 上添加文字并下载（实测）](https://www.mmfei.com/2026/12/pdf%E5%8A%A0%E6%96%87%E5%AD%97%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/) — 2026-12-12 · 分类: 办公效率 · 标签: PDF加文字, PDF编辑, PDF24, 免费工具, 在线工具
+- [图片翻转镜像在线：用网页工具把图片左右翻转并下载（实测）](https://www.mmfei.com/2026/12/%E5%9B%BE%E7%89%87%E7%BF%BB%E8%BD%AC%E9%95%9C%E5%83%8F%E5%9C%A8%E7%BA%BFpinetools/) — 2026-12-12 · 分类: 办公效率 · 标签: 图片翻转, 图片镜像, PineTools, 免费工具, 在线工具
+- [音频变速在线：用网页工具把音频加快或放慢并下载（实测）](https://www.mmfei.com/2026/12/%E9%9F%B3%E9%A2%91%E5%8F%98%E9%80%9F%E5%9C%A8%E7%BA%BF123apps/) — 2026-12-12 · 分类: 办公效率 · 标签: 音频变速, 123apps, 免费工具, 在线工具
+- [视频倒放在线：用网页工具把短视频倒过来播放并下载（实测）](https://www.mmfei.com/2026/12/%E8%A7%86%E9%A2%91%E5%80%92%E6%94%BE%E5%9C%A8%E7%BA%BFezgif/) — 2026-12-12 · 分类: 办公效率 · 标签: 视频倒放, Ezgif, 免费工具, 在线工具
 - [AI 生成思维导图：网页免登录把一个主题整理成分层大纲并核对（实测）](https://www.mmfei.com/2026/12/ai%E7%94%9F%E6%88%90%E6%80%9D%E7%BB%B4%E5%AF%BC%E5%9B%BE%E5%A4%A7%E7%BA%B2duckai/) — 2026-12-11 · 分类: AI · 标签: AI生成思维导图, Duck.ai, AI实践, 免费工具
 - [PDF 调整页面顺序：用网页工具拖动重排 PDF 页面并下载（实测）](https://www.mmfei.com/2026/12/pdf%E8%B0%83%E6%95%B4%E9%A1%B5%E9%9D%A2%E9%A1%BA%E5%BA%8Fpdf24/) — 2026-12-11 · 分类: 办公效率 · 标签: PDF调整页面顺序, PDF24, 免费工具, 在线工具
 - [音频音量调整在线：用网页工具把音频声音调大或调小并下载（实测）](https://www.mmfei.com/2026/12/%E9%9F%B3%E9%A2%91%E9%9F%B3%E9%87%8F%E8%B0%83%E6%95%B4%E5%9C%A8%E7%BA%BF123apps/) — 2026-12-11 · 分类: 办公效率 · 标签: 音频音量调整, 123apps, 免费工具, 在线工具

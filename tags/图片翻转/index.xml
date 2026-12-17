@@ -1,0 +1,15 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>图片翻转 - 标签 - 木木飞</title>
+        <link>https://www.mmfei.com/tags/%E5%9B%BE%E7%89%87%E7%BF%BB%E8%BD%AC/</link>
+        <description>图片翻转 - 标签 - 木木飞</description>
+        <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
+            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Sat, 12 Dec 2026 09:21:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/tags/%E5%9B%BE%E7%89%87%E7%BF%BB%E8%BD%AC/" rel="self" type="application/rss+xml" /><item>
+    <title>图片翻转镜像在线：用网页工具把图片左右翻转并下载（实测）</title>
+    <link>https://www.mmfei.com/2026/12/%E5%9B%BE%E7%89%87%E7%BF%BB%E8%BD%AC%E9%95%9C%E5%83%8F%E5%9C%A8%E7%BA%BFpinetools/</link>
+    <pubDate>Sat, 12 Dec 2026 09:21:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/%E5%9B%BE%E7%89%87%E7%BF%BB%E8%BD%AC%E9%95%9C%E5%83%8F%E5%9C%A8%E7%BA%BFpinetools/</guid>
+    <description><![CDATA[一张图片左右反了，想把它镜像翻转过来，又不想装软件，可以在网页上完成。这篇按本机实测，走通 PineTools 的「Flip image online」：不用注册，不用付费]]></description>
+</item></channel>
+</rss>
