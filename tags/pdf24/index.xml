@@ -4,7 +4,14 @@
         <link>https://www.mmfei.com/tags/pdf24/</link>
         <description>PDF24 - 标签 - 木木飞</description>
         <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
-            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Sat, 12 Dec 2026 09:26:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/tags/pdf24/" rel="self" type="application/rss+xml" /><item>
+            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Fri, 18 Dec 2026 10:05:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/tags/pdf24/" rel="self" type="application/rss+xml" /><item>
+    <title>PDF 解除打开密码：用 PDF24 去掉自己已知的 PDF 密码并下载</title>
+    <link>https://www.mmfei.com/2026/12/pdf%E8%A7%A3%E9%99%A4%E6%89%93%E5%BC%80%E5%AF%86%E7%A0%81%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/</link>
+    <pubDate>Fri, 18 Dec 2026 10:05:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/pdf%E8%A7%A3%E9%99%A4%E6%89%93%E5%BC%80%E5%AF%86%E7%A0%81%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/</guid>
+    <description><![CDATA[自己的 PDF 设过打开密码，每次打开都要输一遍，想去掉密码方便自己阅读或打印，可以用网页工具生成一份不再需要密码的副本。本文介绍 PDF24 的「移除PDF密]]></description>
+</item><item>
     <title>PDF 加文字免费在线：用网页工具在 PDF 上添加文字并下载（实测）</title>
     <link>https://www.mmfei.com/2026/12/pdf%E5%8A%A0%E6%96%87%E5%AD%97%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/</link>
     <pubDate>Sat, 12 Dec 2026 09:26:00 &#43;0700</pubDate>
@@ -67,12 +74,5 @@
     <author>作者</author>
     <guid>https://www.mmfei.com/2026/11/pdf%E6%97%8B%E8%BD%AC%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/</guid>
     <description><![CDATA[扫描件或合并后的 PDF，有时只有其中几页是倒的或横着的。整份一起转的话，原来是正的那几页也会跟着歪。这篇按本机实测，走通 PDF24 网页版的「旋转PD]]></description>
-</item><item>
-    <title>PDF 拆分免费在线：用 PDF24 把一份文件按页拆开（实测）</title>
-    <link>https://www.mmfei.com/2026/11/pdf%E6%8B%86%E5%88%86%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/</link>
-    <pubDate>Fri, 27 Nov 2026 17:10:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/11/pdf%E6%8B%86%E5%88%86%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/</guid>
-    <description><![CDATA[要把一份多页的培训材料、扫描件或说明文档按页分开存档，或者只把其中几页发给别人，很多人会搜「PDF 拆分成单页」。这篇按本机实测，走通 PDF24 的在线]]></description>
 </item></channel>
 </rss>

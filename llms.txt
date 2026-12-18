@@ -11,7 +11,12 @@
 - [RSS 订阅](https://www.mmfei.com/index.xml): 站点 RSS Feed
 - [JSON Feed](https://www.mmfei.com/index.json): 结构化订阅
 
-## 文章索引（共 137 篇）
+## 文章索引（共 142 篇）
+- [AI 润色英文邮件：用 Duck.ai 把中文草稿或生硬英文改成礼貌自然的英文邮件](https://www.mmfei.com/2026/12/ai%E6%B6%A6%E8%89%B2%E8%8B%B1%E6%96%87%E9%82%AE%E4%BB%B6duckai/) — 2026-12-18 · 分类: AI · 标签: AI润色英文邮件, 英文邮件改写, Duck.ai, AI实践, 免费工具
+- [视频变速在线：用 Ezgif 把视频加快或放慢并下载](https://www.mmfei.com/2026/12/%E8%A7%86%E9%A2%91%E5%8F%98%E9%80%9F%E5%9C%A8%E7%BA%BFezgif/) — 2026-12-18 · 分类: 办公效率 · 标签: 视频变速, 视频加速, 视频慢放, Ezgif, 免费工具, 在线工具
+- [图片打马赛克在线：免登录给截图或照片局部打码、模糊并保存](https://www.mmfei.com/2026/12/%E5%9B%BE%E7%89%87%E6%89%93%E9%A9%AC%E8%B5%9B%E5%85%8B%E5%B1%80%E9%83%A8%E6%A8%A1%E7%B3%8A%E5%9C%A8%E7%BA%BFfacepixelizer/) — 2026-12-18 · 分类: 办公效率 · 标签: 图片打马赛克, 图片局部模糊, 图片打码, Facepixelizer, 免费工具, 在线工具
+- [PDF 解除打开密码：用 PDF24 去掉自己已知的 PDF 密码并下载](https://www.mmfei.com/2026/12/pdf%E8%A7%A3%E9%99%A4%E6%89%93%E5%BC%80%E5%AF%86%E7%A0%81%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/) — 2026-12-18 · 分类: 办公效率 · 标签: PDF解除密码, PDF解锁, PDF24, 免费工具, 在线工具
+- [HyperFrames Studio 网页版怎么用：免安装用 AI 对话生成和修改视频](https://www.mmfei.com/2026/12/hyperframes%E7%BD%91%E9%A1%B5%E7%89%88ai%E8%A7%86%E9%A2%91/) — 2026-12-18 · 分类: AI · 标签: HyperFrames, AI视频, AI视频编辑, 免费工具
 - [用 DNSHE 免费申请一个域名](https://www.mmfei.com/2026/12/%E7%94%A8dnshe%E5%85%8D%E8%B4%B9%E7%94%B3%E8%AF%B7%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/) — 2026-12-16 · 分类: 自定义域名 · 标签: DNSHE, 免费域名, 域名注册
 - [AI 写工作总结：网页免登录把几条工作记录整理成总结并核对（实测）](https://www.mmfei.com/2026/12/ai%E5%86%99%E5%B7%A5%E4%BD%9C%E6%80%BB%E7%BB%93duckai/) — 2026-12-12 · 分类: AI · 标签: AI写工作总结, Duck.ai, AI实践, 免费工具
 - [PDF 加文字免费在线：用网页工具在 PDF 上添加文字并下载（实测）](https://www.mmfei.com/2026/12/pdf%E5%8A%A0%E6%96%87%E5%AD%97%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/) — 2026-12-12 · 分类: 办公效率 · 标签: PDF加文字, PDF编辑, PDF24, 免费工具, 在线工具
