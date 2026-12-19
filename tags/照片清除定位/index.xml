@@ -1,0 +1,15 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>照片清除定位 - 标签 - 木木飞</title>
+        <link>https://www.mmfei.com/tags/%E7%85%A7%E7%89%87%E6%B8%85%E9%99%A4%E5%AE%9A%E4%BD%8D/</link>
+        <description>照片清除定位 - 标签 - 木木飞</description>
+        <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
+            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Sat, 19 Dec 2026 09:03:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/tags/%E7%85%A7%E7%89%87%E6%B8%85%E9%99%A4%E5%AE%9A%E4%BD%8D/" rel="self" type="application/rss+xml" /><item>
+    <title>照片清除拍摄定位与 EXIF 信息：发原图前免费在线去掉 GPS 位置和设备信息</title>
+    <link>https://www.mmfei.com/2026/12/%E7%85%A7%E7%89%87%E6%B8%85%E9%99%A4exif%E4%BF%A1%E6%81%AF%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFjimpl/</link>
+    <pubDate>Sat, 19 Dec 2026 09:03:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/%E7%85%A7%E7%89%87%E6%B8%85%E9%99%A4exif%E4%BF%A1%E6%81%AF%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFjimpl/</guid>
+    <description><![CDATA[手机拍的照片，除了画面本身，文件里还常常带着一些附加信息，比如拍摄地点的 GPS 位置、拍摄时间、手机或相机型号。平时在手机上看不出来，但把原图发给]]></description>
+</item></channel>
+</rss>

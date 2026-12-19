@@ -1,0 +1,15 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Excel公式 - 标签 - 木木飞</title>
+        <link>https://www.mmfei.com/tags/excel%E5%85%AC%E5%BC%8F/</link>
+        <description>Excel公式 - 标签 - 木木飞</description>
+        <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
+            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Sat, 19 Dec 2026 09:04:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/tags/excel%E5%85%AC%E5%BC%8F/" rel="self" type="application/rss+xml" /><item>
+    <title>AI 写 Excel 公式：用 Duck.ai 把大白话需求转成可直接复制的 Excel/WPS 公式</title>
+    <link>https://www.mmfei.com/2026/12/ai%E5%86%99excel%E5%85%AC%E5%BC%8Fduckai/</link>
+    <pubDate>Sat, 19 Dec 2026 09:04:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/ai%E5%86%99excel%E5%85%AC%E5%BC%8Fduckai/</guid>
+    <description><![CDATA[做表格时经常遇到这种情况：知道要算什么，比如「统计华东 12 月的销售额」「按工号把部门填过来」，却想不起该用哪个函数，或者公式写出来总是报错。这]]></description>
+</item></channel>
+</rss>

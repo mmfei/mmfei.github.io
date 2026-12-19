@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noodp" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1">
+        <title>AI 写 Excel 公式：用 Duck.ai 把大白话需求转成可直接复制的 Excel/WPS 公式 - 木木飞</title><meta name="Description" content="知道表格要算什么，却想不起该用哪个函数、怎么写，可以把需求用大白话告诉网页 AI，让它写出公式。本文介绍免登录使用 Duck.ai 写 Excel 和 WPS 公式的做法：说清表格结构、写出提问、复制公式，再用几行数据核对。附通用提问模板，以及按条件求和、跨表匹配、阶梯提成三个场景的示例。"><meta property="og:title" content="AI 写 Excel 公式：用 Duck.ai 把大白话需求转成可直接复制的 Excel/WPS 公式" />
+<meta property="og:description" content="知道表格要算什么，却想不起该用哪个函数、怎么写，可以把需求用大白话告诉网页 AI，让它写出公式。本文介绍免登录使用 Duck.ai 写 Excel 和 WPS 公式的做法：说清表格结构、写出提问、复制公式，再用几行数据核对。附通用提问模板，以及按条件求和、跨表匹配、阶梯提成三个场景的示例。" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.mmfei.com/2026/12/ai%E5%86%99excel%E5%85%AC%E5%BC%8Fduckai/" /><meta property="og:image" content="https://www.mmfei.com/images/avatar.jpg"/><meta property="article:section" content="posts" />
+<meta property="article:published_time" content="2026-12-19T09:04:00&#43;07:00" />
+<meta property="article:modified_time" content="2026-12-19T09:04:00&#43;07:00" />
+
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="https://www.mmfei.com/images/avatar.jpg"/>
+
+<meta name="twitter:title" content="AI 写 Excel 公式：用 Duck.ai 把大白话需求转成可直接复制的 Excel/WPS 公式"/>
+<meta name="twitter:description" content="知道表格要算什么，却想不起该用哪个函数、怎么写，可以把需求用大白话告诉网页 AI，让它写出公式。本文介绍免登录使用 Duck.ai 写 Excel 和 WPS 公式的做法：说清表格结构、写出提问、复制公式，再用几行数据核对。附通用提问模板，以及按条件求和、跨表匹配、阶梯提成三个场景的示例。"/>
+<meta name="application-name" content="木木飞">
+<meta name="apple-mobile-web-app-title" content="木木飞"><meta name="theme-color" content="#ffffff"><meta name="msapplication-TileColor" content="#da532c"><link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5"><link rel="manifest" href="/site.webmanifest"><link rel="canonical" href="https://www.mmfei.com/2026/12/ai%E5%86%99excel%E5%85%AC%E5%BC%8Fduckai/" /><link rel="prev" href="https://www.mmfei.com/2026/12/%E7%85%A7%E7%89%87%E6%B8%85%E9%99%A4exif%E4%BF%A1%E6%81%AF%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFjimpl/" /><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/normalize.css@8.0.1/normalize.min.css"><link rel="stylesheet" href="/css/style.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.13.0/css/all.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/animate.css@3.7.2/animate.min.css"><script type="application/ld+json">
+    {
+        "@context": "http://schema.org",
+        "@type": "BlogPosting",
+        "headline": "AI 写 Excel 公式：用 Duck.ai 把大白话需求转成可直接复制的 Excel/WPS 公式",
+        "inLanguage": "zh-CN",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https:\/\/www.mmfei.com\/2026\/12\/ai%E5%86%99excel%E5%85%AC%E5%BC%8Fduckai\/"
+        },"image": ["https:\/\/www.mmfei.com\/images\/Apple-Devices-Preview.png"],"genre": "posts","keywords": "AI写Excel公式, Excel公式, WPS公式, Duck.ai, AI实践, 免费工具","wordcount":  2747 ,
+        "url": "https:\/\/www.mmfei.com\/2026\/12\/ai%E5%86%99excel%E5%85%AC%E5%BC%8Fduckai\/","datePublished": "2026-12-19T09:04:00+07:00","dateModified": "2026-12-19T09:04:00+07:00","publisher": {
+            "@type": "Organization",
+            "name": "mmfei","logo": "https:\/\/www.mmfei.com\/images\/avatar.jpg"},"author": {
+                "@type": "Person",
+                "name": "mmfei"
+            },"description": "知道表格要算什么，却想不起该用哪个函数、怎么写，可以把需求用大白话告诉网页 AI，让它写出公式。本文介绍免登录使用 Duck.ai 写 Excel 和 WPS 公式的做法：说清表格结构、写出提问、复制公式，再用几行数据核对。附通用提问模板，以及按条件求和、跨表匹配、阶梯提成三个场景的示例。"
+    }
+    </script></head>
+    <body header-desktop="fixed" header-mobile="auto"><script type="text/javascript">(window.localStorage && localStorage.getItem('theme') ? localStorage.getItem('theme') === 'dark' : ('light' === 'auto' ? window.matchMedia('(prefers-color-scheme: dark)').matches : 'light' === 'dark')) && document.body.setAttribute('theme', 'dark');</script>
+
+        <div id="mask"></div><div class="wrapper"><header class="desktop" id="header-desktop">
+    <div class="header-wrapper">
+        <div class="header-title">
+            <a href="/" title="木木飞"><img
+        class="lazyload logo"
+        src="/svg/loading.min.svg"
+        data-src="/images/avatar.jpg"
+        data-srcset="/images/avatar.jpg, /images/avatar.jpg 1.5x, /images/avatar.jpg 2x"
+        data-sizes="auto"
+        alt="/images/avatar.jpg"
+        title="/images/avatar.jpg" /><span class="header-title-pre"><i class='far fa-kiss-wink-heart fa-fw'></i></span>木木飞</a>
+        </div>
+        <div class="menu">
+            <div class="menu-inner"><a class="menu-item" href="/posts/">所有文章</a><a class="menu-item" href="/tags/">标签</a><a class="menu-item" href="/categories/">分类</a><a class="menu-item" href="/friend/">友链</a><a class="menu-item" href="/about/">关于</a><a class="menu-item" href="/topics/video-processing/">专题</a><div class="menu-item menu-has-sub">
+        <a class="menu-parent-link" href="/tools/" title="工具总览">工具</a>
+        <button type="button" class="menu-sub-toggle" aria-expanded="false" aria-controls="menu-sub-tools-desktop" aria-label="展开工具">
+            <i class="fas fa-chevron-down fa-fw" aria-hidden="true"></i>
+        </button>
+        <div class="menu-sub" id="menu-sub-tools-desktop"><a href="/tools/fonts/" title="用同一段文字比较已核实字体">字体对比</a><a href="/free-resources/" title="域名、服务器、GPU 与设计稿官方入口">免费资源</a></div>
+    </div><a class="menu-item" href="/ai-free-models/" title="免费 API 目录">AI免费大模型</a><span class="menu-item delimiter"></span><a href="javascript:void(0);" class="menu-item search" id="pagefind-trigger-desktop" title="搜索">
+                    <i class="fas fa-search fa-fw"></i>
+                </a>
+                <a href="javascript:void(0);" class="menu-item theme-switch" title="切换主题">
+                    <i class="fas fa-adjust fa-fw"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</header><header class="mobile" id="header-mobile">
+    <div class="header-container">
+        <div class="header-wrapper">
+            <div class="header-title">
+                <a href="/" title="木木飞"><img
+        class="lazyload logo"
+        src="/svg/loading.min.svg"
+        data-src="/images/avatar.jpg"
+        data-srcset="/images/avatar.jpg, /images/avatar.jpg 1.5x, /images/avatar.jpg 2x"
+        data-sizes="auto"
+        alt="/images/avatar.jpg"
+        title="/images/avatar.jpg" /><span class="header-title-pre"><i class='far fa-kiss-wink-heart fa-fw'></i></span>木木飞</a>
+            </div>
+            <div class="menu-toggle" id="menu-toggle-mobile">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="menu" id="menu-mobile">
+                <a href="javascript:void(0);" class="menu-item" id="pagefind-trigger-mobile" title="搜索">
+                    <i class="fas fa-search fa-fw"></i>
+                </a><a class="menu-item" href="/posts/">所有文章</a><a class="menu-item" href="/tags/">标签</a><a class="menu-item" href="/categories/">分类</a><a class="menu-item" href="/friend/">友链</a><a class="menu-item" href="/about/">关于</a><a class="menu-item" href="/topics/video-processing/">专题</a><div class="menu-item menu-has-sub">
+        <a class="menu-parent-link" href="/tools/" title="工具总览">工具</a>
+        <button type="button" class="menu-sub-toggle" aria-expanded="false" aria-controls="menu-sub-tools-mobile" aria-label="展开工具">
+            <i class="fas fa-chevron-down fa-fw" aria-hidden="true"></i>
+        </button>
+        <div class="menu-sub" id="menu-sub-tools-mobile"><a href="/tools/fonts/" title="用同一段文字比较已核实字体">字体对比</a><a href="/free-resources/" title="域名、服务器、GPU 与设计稿官方入口">免费资源</a></div>
+    </div><a class="menu-item" href="/ai-free-models/" title="免费 API 目录">AI免费大模型</a><a href="javascript:void(0);" class="menu-item theme-switch" title="切换主题">
+                <i class="fas fa-adjust fa-fw"></i>
+            </a></div>
+    </div>
+</header>
+<style>
+#header-desktop .header-wrapper .menu { overflow: visible; }
+#header-desktop .menu-has-sub { position: relative; display: inline-block; }
+#header-desktop .menu-parent-link,
+#header-mobile .menu-parent-link { color: inherit; text-decoration: none; }
+#header-desktop .menu-has-sub.active .menu-parent-link { font-weight: 900; }
+#header-desktop .menu-sub-toggle {
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    line-height: 1;
+    padding: 0 2px;
+    cursor: pointer;
+}
+#header-desktop .menu-sub {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    min-width: 8.5rem;
+    margin: 0;
+    padding: 6px 0;
+    text-align: left;
+    background: #f8f8f8;
+    border: 1px solid #f0f0f0;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, .12);
+    z-index: 220;
+}
+#header-desktop .menu-has-sub:hover > .menu-sub,
+#header-desktop .menu-has-sub:focus-within > .menu-sub,
+#header-desktop .menu-has-sub.is-open > .menu-sub { display: block; }
+#header-desktop .menu-sub a { display: block; padding: 6px 14px; white-space: nowrap; color: inherit; text-decoration: none; }
+body[theme=dark] #header-desktop .menu-sub { background: #252627; border-color: #363636; }
+#header-mobile .menu-has-sub,
+#header-mobile .menu-parent-link,
+#header-mobile .menu-sub,
+#header-mobile .menu-sub a { display: block; }
+#header-mobile .menu-parent-link,
+#header-mobile .menu-sub a { line-height: 2.5rem; }
+#header-mobile .menu-sub-toggle { display: none; }
+</style>
+<script>
+(function () {
+    var buttons = document.querySelectorAll(".menu-sub-toggle");
+    Array.prototype.forEach.call(buttons, function (button) {
+        button.addEventListener("click", function () {
+            var item = button.parentNode;
+            var open = item.classList.toggle("is-open");
+            button.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+    });
+    document.addEventListener("keydown", function (event) {
+        if (event.key !== "Escape") return;
+        Array.prototype.forEach.call(buttons, function (button) {
+            button.parentNode.classList.remove("is-open");
+            button.setAttribute("aria-expanded", "false");
+        });
+    });
+})();
+</script>
+<main class="main">
+                <div class="container"><div class="sk-page sk-article sk-has-toc"><div class="toc" id="toc-auto">
+                <h2 class="toc-title">目录</h2>
+                <div class="toc-content" id="toc-content-auto"></div>
+            </div><article class="page single sk-single">
+            <header class="sk-single-head"><p class="sk-single-kicker"><a href="/categories/ai/">AI</a></p><h1 class="single-title sk-single-title">AI 写 Excel 公式：用 Duck.ai 把大白话需求转成可直接复制的 Excel/WPS 公式</h1><p class="post-meta sk-single-meta"><a class="author" href="https://www.mmfei.com/" rel="author">mmfei</a>
+                    <span class="sk-single-meta-sep" aria-hidden="true">·</span><time datetime="2026-12-19">2026-12-19</time><span class="sk-single-meta-sep" aria-hidden="true">·</span>
+                    <span>约 2747 字</span>
+                    <span class="sk-single-meta-sep" aria-hidden="true">·</span>
+                    <span>6 分钟</span>
+                </p>
+            </header><details class="sk-toc-fold" id="toc-static" data-testid="article-toc">
+                    <summary class="toc-title">目录<img src="/img/nav-chevron.svg" alt="" width="16" height="16"></summary>
+                    <div class="toc-content" id="toc-content-static"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#结论速查">结论速查</a></li>
+    <li><a href="#适合谁">适合谁</a></li>
+    <li><a href="#工具和费用">工具和费用</a></li>
+    <li><a href="#操作步骤">操作步骤</a>
+      <ul>
+        <li><a href="#1-打开-duckai">1. 打开 Duck.ai</a></li>
+        <li><a href="#2-说清楚表格结构">2. 说清楚表格结构</a></li>
+        <li><a href="#3-发送提问">3. 发送提问</a></li>
+        <li><a href="#4-复制公式并核对">4. 复制公式并核对</a></li>
+      </ul>
+    </li>
+    <li><a href="#通用提问模板">通用提问模板</a></li>
+    <li><a href="#三个常用场景的公式示例">三个常用场景的公式示例</a>
+      <ul>
+        <li><a href="#场景一按部门和月份求和sumifs">场景一：按部门和月份求和（SUMIFS）</a></li>
+        <li><a href="#场景二跨表按工号匹配部门vlookup--xlookup">场景二：跨表按工号匹配部门（VLOOKUP / XLOOKUP）</a></li>
+        <li><a href="#场景三按销售额阶梯计算提成if-嵌套">场景三：按销售额阶梯计算提成（IF 嵌套）</a></li>
+      </ul>
+    </li>
+    <li><a href="#常见问题">常见问题</a></li>
+    <li><a href="#隐私与安全">隐私与安全</a></li>
+  </ul>
+</nav></div>
+                </details><div class="content" id="content"><p>做表格时经常遇到这种情况：知道要算什么，比如「统计华东 12 月的销售额」「按工号把部门填过来」，却想不起该用哪个函数，或者公式写出来总是报错。这时可以把需求用大白话告诉网页 AI，让它写出公式，再复制到 Excel 或 WPS 里核对。本文介绍 Duck.ai，按 2026 年 12 月 19 日查看的页面整理。</p>
+<p>已经上线的 <a href="https://www.mmfei.com/2026/12/ai%e6%b6%a6%e8%89%b2%e8%8b%b1%e6%96%87%e9%82%ae%e4%bb%b6duckai/" target="_blank" rel="noopener noreffer">AI 润色英文邮件</a>是让 AI 改写邮件；本文是让 AI 根据表格需求写出公式。</p>
+<h2 id="结论速查">结论速查</h2>
+<ol>
+<li>打开 <a href="https://duck.ai/" target="_blank" rel="noopener noreffer">Duck.ai</a>。</li>
+<li>整理表格结构：每列的列名、数据从第几行开始，以及要算出什么结果。</li>
+<li>把下面的提问模板和表格结构一起贴进输入框，点「Ask」。</li>
+<li>复制 AI 给出的公式，粘贴到表格对应的单元格。</li>
+<li>用几行自己能手算的数据核对结果，确认无误后再往下填充。</li>
+</ol>
+<h2 id="适合谁">适合谁</h2>
+<ul>
+<li>会用 Excel 或 WPS 做表，但不熟悉函数写法的办公人员；</li>
+<li>公式写出来报错，想知道哪里写错了的人；</li>
+<li>不想注册账号，想在网页上直接问的人。</li>
+</ul>
+<h2 id="工具和费用">工具和费用</h2>
+<ul>
+<li>工具：<a href="https://duck.ai/" target="_blank" rel="noopener noreffer">Duck.ai</a></li>
+<li>页面不要求登录，左下角显示「Free」。页面描述写「Free. No account required.」</li>
+<li>输入框右下方显示当前模式「Fast」和模型「6 Luna」，可以点开切换。模型和模式名称以后可能调整，以当时页面为准。</li>
+<li>输入框下方写「DuckDuckGo anonymizes your chats.」</li>
+</ul>
+<h2 id="操作步骤">操作步骤</h2>
+<h3 id="1-打开-duckai">1. 打开 Duck.ai</h3>
+<p>在浏览器打开 <a href="https://duck.ai/" target="_blank" rel="noopener noreffer">Duck.ai</a>，中间是输入框，提示文字为「Ask anything privately」。</p>
+<h3 id="2-说清楚表格结构">2. 说清楚表格结构</h3>
+<p>AI 看不到你的表格，公式写得对不对，很大程度取决于你把表格描述得清不清楚。至少说清这几件事：</p>
+<ul>
+<li>工作表名称，以及每一列的列名和列号，例如「A 列是日期，B 列是部门，D 列是销售额」；</li>
+<li>数据从第几行开始，到第几行结束；</li>
+<li>要按什么条件计算，结果放在哪个单元格；</li>
+<li>用的是 Excel 还是 WPS。</li>
+</ul>
+<p>如果表格里有真实的客户名、金额或个人信息，先换成示例数据或代号。</p>
+<h3 id="3-发送提问">3. 发送提问</h3>
+<p>把提问模板和表格说明一起贴进输入框，点「Ask」，等回答结束。</p>
+<h3 id="4-复制公式并核对">4. 复制公式并核对</h3>
+<p>复制 AI 给出的公式，粘贴到目标单元格。先拿两三行能手算的数据对照结果；如果出现报错，把报错提示和公式一起发给 AI，请它说明原因并修改。</p>
+<h2 id="通用提问模板">通用提问模板</h2>
+<pre><code>请帮我写一个 Excel 公式（我用的是 Excel / WPS）。
+
+表格结构：
+- 工作表名称：[例如 销售明细]
+- 各列内容：[例如 A 列日期，B 列部门，C 列销售员，D 列销售额，数据从第 2 行开始]
+- 其他工作表：[如果要跨表，写清表名和各列内容]
+
+我要算的是：
+[用大白话描述，例如 统计华东部门在 2026 年 12 月的销售额合计]
+
+要求：
+1. 公式放在 [单元格位置]。
+2. 只给出可以直接复制的公式，并逐段解释每个参数的意思。
+3. 如果有多种写法，优先给出兼容性更好的写法。
+4. 提醒我使用时容易出错的地方。
+</code></pre><h2 id="三个常用场景的公式示例">三个常用场景的公式示例</h2>
+<p>下面三个示例用的是假设的表格和数据，用来说明怎么描述需求、公式大概长什么样。公式已在 LibreOffice Calc 中用示例数据计算核对；LibreOffice 不支持的函数会单独注明。</p>
+<h3 id="场景一按部门和月份求和sumifs">场景一：按部门和月份求和（SUMIFS）</h3>
+<p>表格「销售明细」：A 列是日期，B 列是部门，C 列是销售员，D 列是销售额，数据从第 2 行开始。要统计华东部门在 2026 年 12 月的销售额合计。</p>
+<p>可以这样问：「销售明细表 A 列是日期，B 列是部门，D 列是销售额，数据从第 2 行开始。请写一个公式，统计 B 列是『华东』、A 列日期在 2026 年 12 月的 D 列销售额合计。」</p>
+<pre><code>=SUMIFS(销售明细!D:D,销售明细!B:B,&quot;华东&quot;,销售明细!A:A,&quot;&gt;=&quot;&amp;DATE(2026,12,1),销售明细!A:A,&quot;&lt;&quot;&amp;DATE(2027,1,1))
+</code></pre><ul>
+<li>第一个参数 <code>销售明细!D:D</code> 是要求和的列；</li>
+<li><code>销售明细!B:B,&quot;华东&quot;</code> 限定部门；</li>
+<li>后面两组条件限定日期从 2026 年 12 月 1 日开始，并且早于 2027 年 1 月 1 日。</li>
+</ul>
+<p>示例数据中，华东 12 月有两笔，15000 和 9000，计算结果为 24000。如果只按一个条件求和，例如华北部门的全部销售额，可以用 <code>=SUMIF(销售明细!B:B,&quot;华北&quot;,销售明细!D:D)</code>。</p>
+<h3 id="场景二跨表按工号匹配部门vlookup--xlookup">场景二：跨表按工号匹配部门（VLOOKUP / XLOOKUP）</h3>
+<p>表格「员工表」：A 列是工号，B 列是姓名，C 列是部门。另一张「考勤表」A 列是工号，想在 B 列按工号填上对应的部门。</p>
+<p>可以这样问：「员工表 A 列是工号，C 列是部门。考勤表 A2 是工号，请在考勤表 B2 写一个公式，按工号从员工表查出部门，查不到时显示『未找到』，并且公式可以向下填充。」</p>
+<pre><code>=IFERROR(VLOOKUP(A2,员工表!A:C,3,FALSE),&quot;未找到&quot;)
+</code></pre><ul>
+<li><code>A2</code> 是要查找的工号；</li>
+<li><code>员工表!A:C</code> 是查找范围，工号必须在这个范围的第一列；</li>
+<li><code>3</code> 表示返回范围里的第 3 列，也就是部门；</li>
+<li><code>FALSE</code> 表示精确匹配；</li>
+<li>外层的 <code>IFERROR</code> 在查不到时显示「未找到」，避免出现 <code>#N/A</code>。</li>
+</ul>
+<p>示例数据中，工号 A002 返回「华北」，工号 A009 在员工表里不存在，返回「未找到」。</p>
+<p>较新的 Excel 和 WPS 版本也可以用 XLOOKUP：</p>
+<pre><code>=XLOOKUP(A2,员工表!A:A,员工表!C:C,&quot;未找到&quot;)
+</code></pre><p>XLOOKUP 的第四个参数就是查不到时显示的内容。如果你的 Excel 或 WPS 版本较旧，输入后提示函数名错误，就改用上面的 VLOOKUP 写法。本次核对使用的 LibreOffice Calc 不识别 XLOOKUP，所以这条写法没有在本机算出结果，使用前请在自己的 Excel 或 WPS 里核对。</p>
+<h3 id="场景三按销售额阶梯计算提成if-嵌套">场景三：按销售额阶梯计算提成（IF 嵌套）</h3>
+<p>表格「提成表」：B 列是销售额，要在 C 列计算提成。规则是：销售额低于 10000 按 2% 计算，10000 以上且低于 30000 按 5% 计算，30000 及以上按 8% 计算。</p>
+<p>可以这样问：「提成表 B2 是销售额。提成规则：低于 10000 按 2%，10000 到 30000 之间按 5%，30000 及以上按 8%。请在 C2 写一个公式，并保证 10000 和 30000 这两个边界值算对。」</p>
+<pre><code>=IF(B2&lt;10000,B2*0.02,IF(B2&lt;30000,B2*0.05,B2*0.08))
+</code></pre><p>公式先判断是否低于 10000；不是的话再判断是否低于 30000；两个条件都不满足，就是 30000 及以上。示例数据的计算结果：</p>
+<table>
+<thead>
+<tr>
+<th>销售额</th>
+<th>提成</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8000</td>
+<td>160</td>
+</tr>
+<tr>
+<td>10000</td>
+<td>500</td>
+</tr>
+<tr>
+<td>25000</td>
+<td>1250</td>
+</tr>
+<tr>
+<td>30000</td>
+<td>2400</td>
+</tr>
+<tr>
+<td>45000</td>
+<td>3600</td>
+</tr>
+</tbody>
+</table>
+<p>写阶梯规则时，要特别说明边界值属于哪一档，并在核对时把边界值也算一遍。</p>
+<h2 id="常见问题">常见问题</h2>
+<p><strong>AI 写的公式能直接用吗？</strong> 不建议不核对就用。AI 可能理解错列的位置、边界条件或匹配方式，填入后要用能手算的数据核对结果。</p>
+<p><strong>公式粘贴后显示错误怎么办？</strong> 先检查括号、引号是否完整，引号和逗号是否是英文半角。有些地区设置下，公式参数之间要用分号分隔；如果你的软件里用逗号报错，可以请 AI 改成分号写法，或查看软件的相关设置。</p>
+<p><strong>文字条件要加引号吗？</strong> 要。例如 <code>&quot;华东&quot;</code> 这样的文字要放在英文双引号里；如果条件是某个单元格，就直接写单元格位置，不加引号。</p>
+<p><strong>需要注册吗？</strong> 页面不要求登录，显示 Free。以后如果规则变了，以当时页面为准。</p>
+<h2 id="隐私与安全">隐私与安全</h2>
+<p>发给 AI 的内容会经过对方的服务。不要把含客户姓名、电话、工资、身份证号或未公开经营数据的表格内容直接贴进去。描述表格结构时只写列名和规则，示例数据用虚构的内容代替。</p>
+</div><section class="related-tools" data-pagefind-ignore="all">
+            <h2 class="related-tools-title">同类工具实测</h2>
+            <ul class="related-tools-list"><li class="related-tools-item">
+                        <a class="related-tools-link" href="/2026/12/ai%E6%B6%A6%E8%89%B2%E8%8B%B1%E6%96%87%E9%82%AE%E4%BB%B6duckai/">AI 润色英文邮件：用 Duck.ai 把中文草稿或生硬英文改成礼貌自然的英文邮件</a>
+                        <time class="related-tools-date" datetime="2026-12-18">2026-12-18</time><p class="related-tools-summary">要给外国客户或同事写英文邮件，中文草稿翻出来不自然，或者英文写得生硬，可以让网页 AI 帮忙润色改写。本文介绍免登录使用 Duck.ai 的做法：打开页面、选择模型，把要求和脱敏后的草稿一起发送，再逐句核对。附商务跟进、婉拒或改期、向客户说明进度三个可直接套用的提示词模板。</p></li><li class="related-tools-item">
+                        <a class="related-tools-link" href="/2026/12/ai%E5%86%99%E5%B7%A5%E4%BD%9C%E6%80%BB%E7%BB%93duckai/">AI 写工作总结：网页免登录把几条工作记录整理成总结并核对（实测）</a>
+                        <time class="related-tools-date" datetime="2026-12-12">2026-12-12</time><p class="related-tools-summary">2026 年 12 月 12 日实测：免登录用 Duck.ai 把 5 条虚构工作记录整理成工作总结。回答按完成的工作、遇到的问题、下一步计划三部分输出，5 条记录都有对应，36 份报名和 4 份信息不完整两个数字与原文一致，没有新增数字、项目或成绩。页面显示模型为 GPT-6 Luna。</p></li><li class="related-tools-item">
+                        <a class="related-tools-link" href="/2026/12/ai%E7%94%9F%E6%88%90%E6%80%9D%E7%BB%B4%E5%AF%BC%E5%9B%BE%E5%A4%A7%E7%BA%B2duckai/">AI 生成思维导图：网页免登录把一个主题整理成分层大纲并核对（实测）</a>
+                        <time class="related-tools-date" datetime="2026-12-11">2026-12-11</time><p class="related-tools-summary">2026 年 12 月 11 日实测：免登录用 Duck.ai 把一个虚构的「社区读书会第一次线下活动」主题整理成思维导图文字大纲。回答是文字，没有生成图形；复制出来的文本用制表符表示层级，中心主题下有时间、地点、准备、流程、分工 5 个一级分支，给定的 11 条信息都有对应，没有新增活动或数字。</p></li></ul>
+        </section><div class="post-footer" id="post-footer">
+    <div class="post-info">
+        <div class="post-info-line">
+            <div class="post-info-mod">
+                <span>更新于 2026-12-19</span>
+            </div>
+            <div class="post-info-license"></div>
+        </div>
+        <div class="post-info-line">
+            <div class="post-info-md"><span>
+                            <a class="link-to-markdown" href="/2026/12/ai%E5%86%99excel%E5%85%AC%E5%BC%8Fduckai/index.md" target="_blank">阅读原始文档</a>
+                        </span></div>
+            <div class="post-info-share">
+                <span><a href="javascript:void(0);" title="分享到 Twitter" data-sharer="twitter" data-url="https://www.mmfei.com/2026/12/ai%E5%86%99excel%E5%85%AC%E5%BC%8Fduckai/" data-title="AI 写 Excel 公式：用 Duck.ai 把大白话需求转成可直接复制的 Excel/WPS 公式" data-via="mmfei" data-hashtags="AI写Excel公式,Excel公式,WPS公式,Duck.ai,AI实践,免费工具"><i class="fab fa-twitter fa-fw"></i></a><a href="javascript:void(0);" title="分享到 Facebook" data-sharer="facebook" data-url="https://www.mmfei.com/2026/12/ai%E5%86%99excel%E5%85%AC%E5%BC%8Fduckai/" data-hashtag="AI写Excel公式"><i class="fab fa-facebook-square fa-fw"></i></a><a href="javascript:void(0);" title="分享到 Hacker News" data-sharer="hackernews" data-url="https://www.mmfei.com/2026/12/ai%E5%86%99excel%E5%85%AC%E5%BC%8Fduckai/" data-title="AI 写 Excel 公式：用 Duck.ai 把大白话需求转成可直接复制的 Excel/WPS 公式"><i class="fab fa-hacker-news fa-fw"></i></a><a href="javascript:void(0);" title="分享到 Line" data-sharer="line" data-url="https://www.mmfei.com/2026/12/ai%E5%86%99excel%E5%85%AC%E5%BC%8Fduckai/" data-title="AI 写 Excel 公式：用 Duck.ai 把大白话需求转成可直接复制的 Excel/WPS 公式"><i data-svg-src="https://cdn.jsdelivr.net/npm/simple-icons@2.14.0/icons/line.svg"></i></a><a href="javascript:void(0);" title="分享到 微博" data-sharer="weibo" data-url="https://www.mmfei.com/2026/12/ai%E5%86%99excel%E5%85%AC%E5%BC%8Fduckai/" data-title="AI 写 Excel 公式：用 Duck.ai 把大白话需求转成可直接复制的 Excel/WPS 公式"><i class="fab fa-weibo fa-fw"></i></a></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="post-info-more">
+        <section class="post-tags"><i class="fas fa-tags fa-fw"></i>&nbsp;<a href="/tags/ai%E5%86%99excel%E5%85%AC%E5%BC%8F/">AI写Excel公式</a>,&nbsp;<a href="/tags/excel%E5%85%AC%E5%BC%8F/">Excel公式</a>,&nbsp;<a href="/tags/wps%E5%85%AC%E5%BC%8F/">WPS公式</a>,&nbsp;<a href="/tags/duck.ai/">Duck.ai</a>,&nbsp;<a href="/tags/ai%E5%AE%9E%E8%B7%B5/">AI实践</a>,&nbsp;<a href="/tags/%E5%85%8D%E8%B4%B9%E5%B7%A5%E5%85%B7/">免费工具</a></section>
+        <section>
+            <span><a href="javascript:void(0);" onclick="window.history.back();">返回</a></span>&nbsp;|&nbsp;<span><a href="/">主页</a></span>
+        </section>
+    </div>
+
+</div>
+
+<nav class="sk-reading" aria-label="相关阅读">
+                    <h2 class="sk-reading-title">相关阅读</h2>
+                    <div class="sk-reading-row"><a href="/2026/12/%E7%85%A7%E7%89%87%E6%B8%85%E9%99%A4exif%E4%BF%A1%E6%81%AF%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFjimpl/" rel="prev" title="照片清除拍摄定位与 EXIF 信息：发原图前免费在线去掉 GPS 位置和设备信息">← 上一篇</a></div>
+                </nav><section class="sk-comments" aria-label="评论">
+                    <h2 class="sk-comments-title">评论</h2><div id="comments"><div id="valine" class="comment"></div><noscript>
+                Please enable JavaScript to view the comments powered by <a href="https://valine.js.org/">Valine</a>.
+            </noscript></div></section></article>
+    </div></div>
+            </main><footer class="footer">
+        <div class="footer-container"><div class="footer-line">由 <a href="https://gohugo.io/" target="_blank" rel="noopener noreffer" title="Hugo 0.83.1">Hugo</a> 强力驱动</div><div class="footer-line"><i class="far fa-copyright fa-fw"></i><span itemprop="copyrightYear">2021 - 2026</span><span class="author" itemprop="copyrightHolder">&nbsp;<a href="https://www.mmfei.com/" target="_blank">mmfei</a></span><span class="icp-splitter">&nbsp;|&nbsp;</span><br class="icp-br"/>
+                    <span class="icp"><a href='https://beian.miit.gov.cn/' target='_blank' >粤ICP备15086948号-1</a></span></div>
+        </div>
+    </footer></div>
+
+        <div id="fixed-buttons"><a href="#" id="back-to-top" class="fixed-button" title="回到顶部">
+                <i class="fas fa-arrow-up fa-fw"></i>
+            </a><a href="#" id="view-comments" class="fixed-button" title="查看评论">
+                <i class="fas fa-comment fa-fw"></i>
+            </a>
+        </div><link rel="stylesheet" href="/lib/valine/valine.min.css"><link rel="stylesheet" href="/css/skin-stripe.css"><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/valine@1.4.14/dist/Valine.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/smooth-scroll@16.1.3/dist/smooth-scroll.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/lazysizes@5.2.2/lazysizes.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/clipboard@2.0.6/dist/clipboard.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/sharer.js@0.4.0/sharer.min.js"></script><script type="text/javascript">window.config={"code":{"copyTitle":"复制到剪贴板","maxShownLines":-1},"comment":{"valine":{"appId":"agrUIy35wmii07cPfX0p0UWx-MdYXbMMI","appKey":"xNDv6FEmi9xqlsf6out3W5c6","avatar":"mp","el":"#valine","emojiCDN":"https://cdn.jsdelivr.net/npm/emoji-datasource-google@5.0.1/img/google/64/","emojiMaps":{"100":"1f4af.png","alien":"1f47d.png","anger":"1f4a2.png","angry":"1f620.png","anguished":"1f627.png","astonished":"1f632.png","black_heart":"1f5a4.png","blue_heart":"1f499.png","blush":"1f60a.png","bomb":"1f4a3.png","boom":"1f4a5.png","broken_heart":"1f494.png","brown_heart":"1f90e.png","clown_face":"1f921.png","cold_face":"1f976.png","cold_sweat":"1f630.png","confounded":"1f616.png","confused":"1f615.png","cry":"1f622.png","crying_cat_face":"1f63f.png","cupid":"1f498.png","dash":"1f4a8.png","disappointed":"1f61e.png","disappointed_relieved":"1f625.png","dizzy":"1f4ab.png","dizzy_face":"1f635.png","drooling_face":"1f924.png","exploding_head":"1f92f.png","expressionless":"1f611.png","face_vomiting":"1f92e.png","face_with_cowboy_hat":"1f920.png","face_with_hand_over_mouth":"1f92d.png","face_with_head_bandage":"1f915.png","face_with_monocle":"1f9d0.png","face_with_raised_eyebrow":"1f928.png","face_with_rolling_eyes":"1f644.png","face_with_symbols_on_mouth":"1f92c.png","face_with_thermometer":"1f912.png","fearful":"1f628.png","flushed":"1f633.png","frowning":"1f626.png","ghost":"1f47b.png","gift_heart":"1f49d.png","green_heart":"1f49a.png","grimacing":"1f62c.png","grin":"1f601.png","grinning":"1f600.png","hankey":"1f4a9.png","hear_no_evil":"1f649.png","heart":"2764-fe0f.png","heart_decoration":"1f49f.png","heart_eyes":"1f60d.png","heart_eyes_cat":"1f63b.png","heartbeat":"1f493.png","heartpulse":"1f497.png","heavy_heart_exclamation_mark_ornament":"2763-fe0f.png","hole":"1f573-fe0f.png","hot_face":"1f975.png","hugging_face":"1f917.png","hushed":"1f62f.png","imp":"1f47f.png","innocent":"1f607.png","japanese_goblin":"1f47a.png","japanese_ogre":"1f479.png","joy":"1f602.png","joy_cat":"1f639.png","kiss":"1f48b.png","kissing":"1f617.png","kissing_cat":"1f63d.png","kissing_closed_eyes":"1f61a.png","kissing_heart":"1f618.png","kissing_smiling_eyes":"1f619.png","laughing":"1f606.png","left_speech_bubble":"1f5e8-fe0f.png","love_letter":"1f48c.png","lying_face":"1f925.png","mask":"1f637.png","money_mouth_face":"1f911.png","nauseated_face":"1f922.png","nerd_face":"1f913.png","neutral_face":"1f610.png","no_mouth":"1f636.png","open_mouth":"1f62e.png","orange_heart":"1f9e1.png","partying_face":"1f973.png","pensive":"1f614.png","persevere":"1f623.png","pleading_face":"1f97a.png","pouting_cat":"1f63e.png","purple_heart":"1f49c.png","rage":"1f621.png","relaxed":"263a-fe0f.png","relieved":"1f60c.png","revolving_hearts":"1f49e.png","right_anger_bubble":"1f5ef-fe0f.png","robot_face":"1f916.png","rolling_on_the_floor_laughing":"1f923.png","scream":"1f631.png","scream_cat":"1f640.png","see_no_evil":"1f648.png","shushing_face":"1f92b.png","skull":"1f480.png","skull_and_crossbones":"2620-fe0f.png","sleeping":"1f634.png","sleepy":"1f62a.png","slightly_frowning_face":"1f641.png","slightly_smiling_face":"1f642.png","smile":"1f604.png","smile_cat":"1f638.png","smiley":"1f603.png","smiley_cat":"1f63a.png","smiling_face_with_3_hearts":"1f970.png","smiling_imp":"1f608.png","smirk":"1f60f.png","smirk_cat":"1f63c.png","sneezing_face":"1f927.png","sob":"1f62d.png","space_invader":"1f47e.png","sparkling_heart":"1f496.png","speak_no_evil":"1f64a.png","speech_balloon":"1f4ac.png","star-struck":"1f929.png","stuck_out_tongue":"1f61b.png","stuck_out_tongue_closed_eyes":"1f61d.png","stuck_out_tongue_winking_eye":"1f61c.png","sunglasses":"1f60e.png","sweat":"1f613.png","sweat_drops":"1f4a6.png","sweat_smile":"1f605.png","thinking_face":"1f914.png","thought_balloon":"1f4ad.png","tired_face":"1f62b.png","triumph":"1f624.png","two_hearts":"1f495.png","unamused":"1f612.png","upside_down_face":"1f643.png","weary":"1f629.png","white_frowning_face":"2639-fe0f.png","white_heart":"1f90d.png","wink":"1f609.png","woozy_face":"1f974.png","worried":"1f61f.png","yawning_face":"1f971.png","yellow_heart":"1f49b.png","yum":"1f60b.png","zany_face":"1f92a.png","zipper_mouth_face":"1f910.png","zzz":"1f4a4.png"},"enableQQ":false,"highlight":true,"lang":"zh-cn","pageSize":10,"placeholder":"你的评论 ...","recordIP":true,"serverURLs":"https://agruiy35.api.lncldglobal.com","visitor":true}}};</script><script type="text/javascript" src="/js/theme.min.js"></script><script type="text/javascript">
+            window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());
+            gtag('config', 'G-JC9GDLXKD6', { 'anonymize_ip': true });
+        </script><script type="text/javascript" src="https://www.googletagmanager.com/gtag/js?id=G-JC9GDLXKD6" async></script><link rel="stylesheet" href="/pagefind/pagefind-ui.css">
+
+<div id="pagefind-overlay" class="pf-overlay" aria-hidden="true">
+    <div class="pf-modal" role="dialog" aria-modal="true" aria-label="搜索">
+        <button type="button" class="pf-close" id="pagefind-close" aria-label="清空">&times;</button>
+        <div id="pagefind-ui"></div>
+    </div>
+</div>
+
+<style>
+.pf-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    background: rgba(15, 23, 42, 0.45);
+    display: none;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 8vh 16px 16px;
+}
+.pf-overlay.open {
+    display: flex;
+}
+.pf-modal {
+    position: relative;
+    width: 560px;
+    max-width: 100%;
+    background: var(--card-background, #fff);
+    border-radius: 12px;
+    box-shadow: 0 16px 48px rgba(15, 23, 42, 0.28);
+    padding: 18px 18px 10px;
+}
+.pf-close {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    border: 0;
+    background: transparent;
+    font-size: 22px;
+    line-height: 1;
+    color: var(--secondary-font-color, #666);
+    cursor: pointer;
+    padding: 6px;
+}
+.pf-close:hover { color: var(--primary-font-color, #111); }
+#pagefind-ui { min-height: 40px; }
+@media (max-width: 680px) {
+    .pf-overlay { padding: 12px 10px; align-items: flex-start; }
+    .pf-modal { padding: 14px 12px 8px; border-radius: 10px; }
+}
+</style>
+
+<script src="/pagefind/pagefind-ui.js"></script>
+<script>
+(function () {
+    var overlay = document.getElementById('pagefind-overlay');
+    var modal = overlay.querySelector('.pf-modal');
+    var closeBtn = document.getElementById('pagefind-close');
+    var uiMount = document.getElementById('pagefind-ui');
+
+    function open() {
+        overlay.classList.add('open');
+        overlay.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        var input = uiMount.querySelector('input');
+        if (input) { setTimeout(function () { input.focus(); }, 60); }
+    }
+    function close() {
+        overlay.classList.remove('open');
+        overlay.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+    }
+
+    function bindTrigger(id) {
+        var el = document.getElementById(id);
+        if (el) { el.addEventListener('click', function (e) { e.preventDefault(); open(); }); }
+    }
+    bindTrigger('pagefind-trigger-desktop');
+    bindTrigger('pagefind-trigger-mobile');
+
+    closeBtn.addEventListener('click', close);
+    overlay.addEventListener('click', function (e) { if (e.target === overlay) close(); });
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && overlay.classList.contains('open')) { close(); }
+    });
+
+    if (typeof PagefindUI !== 'undefined') {
+        new PagefindUI({
+            element: uiMount,
+            showSubResults: true,
+            showImages: false,
+            highlightQuery: true,
+            translations: {
+                placeholder: '搜索文章标题、标签或内容…',
+                clear_search: '清除',
+                load_more: '加载更多结果',
+                search_label: '搜索',
+                filters_label: '筛选',
+                no_results: '没有找到结果'
+            }
+        });
+    }
+})();
+</script>
+</body>
+</html>

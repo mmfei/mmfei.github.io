@@ -1,0 +1,15 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>免费静态托管 - 标签 - 木木飞</title>
+        <link>https://www.mmfei.com/tags/%E5%85%8D%E8%B4%B9%E9%9D%99%E6%80%81%E6%89%98%E7%AE%A1/</link>
+        <description>免费静态托管 - 标签 - 木木飞</description>
+        <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
+            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Sat, 19 Dec 2026 09:00:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/tags/%E5%85%8D%E8%B4%B9%E9%9D%99%E6%80%81%E6%89%98%E7%AE%A1/" rel="self" type="application/rss+xml" /><item>
+    <title>Cloudflare Pages 免费静态托管：网页端绑定 GitHub 仓库自动部署个人网站</title>
+    <link>https://www.mmfei.com/2026/12/cloudflarepages%E5%85%8D%E8%B4%B9%E9%9D%99%E6%80%81%E6%89%98%E7%AE%A1/</link>
+    <pubDate>Sat, 19 Dec 2026 09:00:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/cloudflarepages%E5%85%8D%E8%B4%B9%E9%9D%99%E6%80%81%E6%89%98%E7%AE%A1/</guid>
+    <description><![CDATA[想给个人博客、作品集、简历页或一个简单的静态网页找一个免费的托管空间，又不想自己买服务器，可以试试 Cloudflare Pages。它可以把放在 GitHub 仓库里的网页发]]></description>
+</item></channel>
+</rss>

@@ -4,9 +4,44 @@
         <link>https://www.mmfei.com/</link>
         <description>木木飞</description>
         <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
-            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Fri, 18 Dec 2026 10:20:00 &#43;0700</lastBuildDate>
+            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Sat, 19 Dec 2026 09:04:00 &#43;0700</lastBuildDate>
             <atom:link href="https://www.mmfei.com/index.xml" rel="self" type="application/rss+xml" />
         <item>
+    <title>AI 写 Excel 公式：用 Duck.ai 把大白话需求转成可直接复制的 Excel/WPS 公式</title>
+    <link>https://www.mmfei.com/2026/12/ai%E5%86%99excel%E5%85%AC%E5%BC%8Fduckai/</link>
+    <pubDate>Sat, 19 Dec 2026 09:04:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/ai%E5%86%99excel%E5%85%AC%E5%BC%8Fduckai/</guid>
+    <description><![CDATA[做表格时经常遇到这种情况：知道要算什么，比如「统计华东 12 月的销售额」「按工号把部门填过来」，却想不起该用哪个函数，或者公式写出来总是报错。这]]></description>
+</item><item>
+    <title>照片清除拍摄定位与 EXIF 信息：发原图前免费在线去掉 GPS 位置和设备信息</title>
+    <link>https://www.mmfei.com/2026/12/%E7%85%A7%E7%89%87%E6%B8%85%E9%99%A4exif%E4%BF%A1%E6%81%AF%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFjimpl/</link>
+    <pubDate>Sat, 19 Dec 2026 09:03:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/%E7%85%A7%E7%89%87%E6%B8%85%E9%99%A4exif%E4%BF%A1%E6%81%AF%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFjimpl/</guid>
+    <description><![CDATA[手机拍的照片，除了画面本身，文件里还常常带着一些附加信息，比如拍摄地点的 GPS 位置、拍摄时间、手机或相机型号。平时在手机上看不出来，但把原图发给]]></description>
+</item><item>
+    <title>视频旋转 90 度免费在线：用 Ezgif 把拍反的手机视频转正并导出</title>
+    <link>https://www.mmfei.com/2026/12/%E8%A7%86%E9%A2%91%E6%97%8B%E8%BD%AC90%E5%BA%A6%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFezgif/</link>
+    <pubDate>Sat, 19 Dec 2026 09:02:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/%E8%A7%86%E9%A2%91%E6%97%8B%E8%BD%AC90%E5%BA%A6%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFezgif/</guid>
+    <description><![CDATA[手机拍的视频，在手机上看是正的，传到电脑或发给别人后却横着、倒着播放；也有人想把竖着拍的视频转成横向。遇到这种情况，可以在网页上把视频旋转过]]></description>
+</item><item>
+    <title>PDF 裁剪白边免费在线：用 PDF24 去掉 PDF 页面多余空白边框并保存</title>
+    <link>https://www.mmfei.com/2026/12/pdf%E8%A3%81%E5%89%AA%E7%99%BD%E8%BE%B9%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/</link>
+    <pubDate>Sat, 19 Dec 2026 09:01:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/pdf%E8%A3%81%E5%89%AA%E7%99%BD%E8%BE%B9%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/</guid>
+    <description><![CDATA[扫描件、电子讲义或论文 PDF 四周常常留着很宽的白边，在手机或阅读器上看，正文被挤得很小；打印时也会多占纸张。想去掉这些多余的空白边框，可以在网页]]></description>
+</item><item>
+    <title>Cloudflare Pages 免费静态托管：网页端绑定 GitHub 仓库自动部署个人网站</title>
+    <link>https://www.mmfei.com/2026/12/cloudflarepages%E5%85%8D%E8%B4%B9%E9%9D%99%E6%80%81%E6%89%98%E7%AE%A1/</link>
+    <pubDate>Sat, 19 Dec 2026 09:00:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/cloudflarepages%E5%85%8D%E8%B4%B9%E9%9D%99%E6%80%81%E6%89%98%E7%AE%A1/</guid>
+    <description><![CDATA[想给个人博客、作品集、简历页或一个简单的静态网页找一个免费的托管空间，又不想自己买服务器，可以试试 Cloudflare Pages。它可以把放在 GitHub 仓库里的网页发]]></description>
+</item><item>
     <title>AI 润色英文邮件：用 Duck.ai 把中文草稿或生硬英文改成礼貌自然的英文邮件</title>
     <link>https://www.mmfei.com/2026/12/ai%E6%B6%A6%E8%89%B2%E8%8B%B1%E6%96%87%E9%82%AE%E4%BB%B6duckai/</link>
     <pubDate>Fri, 18 Dec 2026 10:20:00 &#43;0700</pubDate>
@@ -41,40 +76,5 @@
     <author>作者</author>
     <guid>https://www.mmfei.com/2026/12/hyperframes%E7%BD%91%E9%A1%B5%E7%89%88ai%E8%A7%86%E9%A2%91/</guid>
     <description><![CDATA[想做一段产品介绍、短视频片头或讲解视频，又不想学复杂的剪辑软件，可以试试 HeyGen 推出的 HyperFrames Studio。它的用法是用一句话告诉 AI 你想要什么视频，AI]]></description>
-</item><item>
-    <title>用 DNSHE 免费申请一个域名</title>
-    <link>https://www.mmfei.com/2026/12/%E7%94%A8dnshe%E5%85%8D%E8%B4%B9%E7%94%B3%E8%AF%B7%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/</link>
-    <pubDate>Wed, 16 Dec 2026 03:05:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/12/%E7%94%A8dnshe%E5%85%8D%E8%B4%B9%E7%94%B3%E8%AF%B7%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D/</guid>
-    <description><![CDATA[想免费申请一个域名，可以打开 DNSHE，先注册账户，再选一个自己想要的前缀和后缀。整件事在浏览器里完成，不用绑信用卡。 注册页按 2026 年 12 月 16 日打]]></description>
-</item><item>
-    <title>AI 写工作总结：网页免登录把几条工作记录整理成总结并核对（实测）</title>
-    <link>https://www.mmfei.com/2026/12/ai%E5%86%99%E5%B7%A5%E4%BD%9C%E6%80%BB%E7%BB%93duckai/</link>
-    <pubDate>Sat, 12 Dec 2026 09:29:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/12/ai%E5%86%99%E5%B7%A5%E4%BD%9C%E6%80%BB%E7%BB%93duckai/</guid>
-    <description><![CDATA[手头有几条工作记录，想整理成一份工作总结，可以让网页 AI 先写一版，再自己核对。这篇按本机实测，走通 Duck.ai：不用注册，不用付费，把要求和]]></description>
-</item><item>
-    <title>PDF 加文字免费在线：用网页工具在 PDF 上添加文字并下载（实测）</title>
-    <link>https://www.mmfei.com/2026/12/pdf%E5%8A%A0%E6%96%87%E5%AD%97%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/</link>
-    <pubDate>Sat, 12 Dec 2026 09:26:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/12/pdf%E5%8A%A0%E6%96%87%E5%AD%97%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/</guid>
-    <description><![CDATA[一份 PDF 想在某个位置补一行文字，又不想装软件，可以在网页上完成。这篇按本机实测，走通 PDF24 的「PDF编辑」：不用注册，不用付费，上传 PDF，用「插]]></description>
-</item><item>
-    <title>图片翻转镜像在线：用网页工具把图片左右翻转并下载（实测）</title>
-    <link>https://www.mmfei.com/2026/12/%E5%9B%BE%E7%89%87%E7%BF%BB%E8%BD%AC%E9%95%9C%E5%83%8F%E5%9C%A8%E7%BA%BFpinetools/</link>
-    <pubDate>Sat, 12 Dec 2026 09:21:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/12/%E5%9B%BE%E7%89%87%E7%BF%BB%E8%BD%AC%E9%95%9C%E5%83%8F%E5%9C%A8%E7%BA%BFpinetools/</guid>
-    <description><![CDATA[一张图片左右反了，想把它镜像翻转过来，又不想装软件，可以在网页上完成。这篇按本机实测，走通 PineTools 的「Flip image online」：不用注册，不用付费]]></description>
-</item><item>
-    <title>音频变速在线：用网页工具把音频加快或放慢并下载（实测）</title>
-    <link>https://www.mmfei.com/2026/12/%E9%9F%B3%E9%A2%91%E5%8F%98%E9%80%9F%E5%9C%A8%E7%BA%BF123apps/</link>
-    <pubDate>Sat, 12 Dec 2026 09:18:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/12/%E9%9F%B3%E9%A2%91%E5%8F%98%E9%80%9F%E5%9C%A8%E7%BA%BF123apps/</guid>
-    <description><![CDATA[一段音频想听快一点或慢一点，又不想装软件，可以在网页上调整速度后下载。这篇按本机实测，走通 123apps 的「Audio Speed Changer」：不用注册，不用]]></description>
 </item></channel>
 </rss>
