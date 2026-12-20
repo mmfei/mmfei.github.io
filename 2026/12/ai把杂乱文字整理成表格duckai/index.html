@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noodp" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1">
+        <title>AI 把杂乱文字整理成表格：用 Duck.ai 把聊天记录或零散清单转成可粘贴进 Excel 的表格 - 木木飞</title><meta name="Description" content="微信群里的接龙报名、客户零散发的收货信息或杂乱采购清单，逐条复制进 Excel 既慢又容易抄错行。本文介绍免登录使用 Duck.ai 把杂乱文字整理成规范表格的方法：指定列名、规定缺失项标「待补」不瞎猜、输出可直接粘贴进 Excel 和 WPS 的格式，并附报名清单与采购记录两类示例。"><meta property="og:title" content="AI 把杂乱文字整理成表格：用 Duck.ai 把聊天记录或零散清单转成可粘贴进 Excel 的表格" />
+<meta property="og:description" content="微信群里的接龙报名、客户零散发的收货信息或杂乱采购清单，逐条复制进 Excel 既慢又容易抄错行。本文介绍免登录使用 Duck.ai 把杂乱文字整理成规范表格的方法：指定列名、规定缺失项标「待补」不瞎猜、输出可直接粘贴进 Excel 和 WPS 的格式，并附报名清单与采购记录两类示例。" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.mmfei.com/2026/12/ai%E6%8A%8A%E6%9D%82%E4%B9%B1%E6%96%87%E5%AD%97%E6%95%B4%E7%90%86%E6%88%90%E8%A1%A8%E6%A0%BCduckai/" /><meta property="og:image" content="https://www.mmfei.com/images/avatar.jpg"/><meta property="article:section" content="posts" />
+<meta property="article:published_time" content="2026-12-20T09:04:00&#43;07:00" />
+<meta property="article:modified_time" content="2026-12-20T09:04:00&#43;07:00" />
+
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="https://www.mmfei.com/images/avatar.jpg"/>
+
+<meta name="twitter:title" content="AI 把杂乱文字整理成表格：用 Duck.ai 把聊天记录或零散清单转成可粘贴进 Excel 的表格"/>
+<meta name="twitter:description" content="微信群里的接龙报名、客户零散发的收货信息或杂乱采购清单，逐条复制进 Excel 既慢又容易抄错行。本文介绍免登录使用 Duck.ai 把杂乱文字整理成规范表格的方法：指定列名、规定缺失项标「待补」不瞎猜、输出可直接粘贴进 Excel 和 WPS 的格式，并附报名清单与采购记录两类示例。"/>
+<meta name="application-name" content="木木飞">
+<meta name="apple-mobile-web-app-title" content="木木飞"><meta name="theme-color" content="#ffffff"><meta name="msapplication-TileColor" content="#da532c"><link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5"><link rel="manifest" href="/site.webmanifest"><link rel="canonical" href="https://www.mmfei.com/2026/12/ai%E6%8A%8A%E6%9D%82%E4%B9%B1%E6%96%87%E5%AD%97%E6%95%B4%E7%90%86%E6%88%90%E8%A1%A8%E6%A0%BCduckai/" /><link rel="prev" href="https://www.mmfei.com/2026/12/flac%E8%BD%ACmp3%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/" /><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/normalize.css@8.0.1/normalize.min.css"><link rel="stylesheet" href="/css/style.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.13.0/css/all.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/animate.css@3.7.2/animate.min.css"><script type="application/ld+json">
+    {
+        "@context": "http://schema.org",
+        "@type": "BlogPosting",
+        "headline": "AI 把杂乱文字整理成表格：用 Duck.ai 把聊天记录或零散清单转成可粘贴进 Excel 的表格",
+        "inLanguage": "zh-CN",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https:\/\/www.mmfei.com\/2026\/12\/ai%E6%8A%8A%E6%9D%82%E4%B9%B1%E6%96%87%E5%AD%97%E6%95%B4%E7%90%86%E6%88%90%E8%A1%A8%E6%A0%BCduckai\/"
+        },"image": ["https:\/\/www.mmfei.com\/images\/Apple-Devices-Preview.png"],"genre": "posts","keywords": "AI文字转表格, AI整理表格, 聊天记录转Excel, Duck.ai, AI实践, 免费工具","wordcount":  1889 ,
+        "url": "https:\/\/www.mmfei.com\/2026\/12\/ai%E6%8A%8A%E6%9D%82%E4%B9%B1%E6%96%87%E5%AD%97%E6%95%B4%E7%90%86%E6%88%90%E8%A1%A8%E6%A0%BCduckai\/","datePublished": "2026-12-20T09:04:00+07:00","dateModified": "2026-12-20T09:04:00+07:00","publisher": {
+            "@type": "Organization",
+            "name": "mmfei","logo": "https:\/\/www.mmfei.com\/images\/avatar.jpg"},"author": {
+                "@type": "Person",
+                "name": "mmfei"
+            },"description": "微信群里的接龙报名、客户零散发的收货信息或杂乱采购清单，逐条复制进 Excel 既慢又容易抄错行。本文介绍免登录使用 Duck.ai 把杂乱文字整理成规范表格的方法：指定列名、规定缺失项标「待补」不瞎猜、输出可直接粘贴进 Excel 和 WPS 的格式，并附报名清单与采购记录两类示例。"
+    }
+    </script></head>
+    <body header-desktop="fixed" header-mobile="auto"><script type="text/javascript">(window.localStorage && localStorage.getItem('theme') ? localStorage.getItem('theme') === 'dark' : ('light' === 'auto' ? window.matchMedia('(prefers-color-scheme: dark)').matches : 'light' === 'dark')) && document.body.setAttribute('theme', 'dark');</script>
+
+        <div id="mask"></div><div class="wrapper"><header class="desktop" id="header-desktop">
+    <div class="header-wrapper">
+        <div class="header-title">
+            <a href="/" title="木木飞"><img
+        class="lazyload logo"
+        src="/svg/loading.min.svg"
+        data-src="/images/avatar.jpg"
+        data-srcset="/images/avatar.jpg, /images/avatar.jpg 1.5x, /images/avatar.jpg 2x"
+        data-sizes="auto"
+        alt="/images/avatar.jpg"
+        title="/images/avatar.jpg" /><span class="header-title-pre"><i class='far fa-kiss-wink-heart fa-fw'></i></span>木木飞</a>
+        </div>
+        <div class="menu">
+            <div class="menu-inner"><a class="menu-item" href="/posts/">所有文章</a><a class="menu-item" href="/tags/">标签</a><a class="menu-item" href="/categories/">分类</a><a class="menu-item" href="/friend/">友链</a><a class="menu-item" href="/about/">关于</a><a class="menu-item" href="/topics/video-processing/">专题</a><div class="menu-item menu-has-sub">
+        <a class="menu-parent-link" href="/tools/" title="工具总览">工具</a>
+        <button type="button" class="menu-sub-toggle" aria-expanded="false" aria-controls="menu-sub-tools-desktop" aria-label="展开工具">
+            <i class="fas fa-chevron-down fa-fw" aria-hidden="true"></i>
+        </button>
+        <div class="menu-sub" id="menu-sub-tools-desktop"><a href="/tools/fonts/" title="用同一段文字比较已核实字体">字体对比</a><a href="/free-resources/" title="域名、服务器、GPU 与设计稿官方入口">免费资源</a></div>
+    </div><a class="menu-item" href="/ai-free-models/" title="免费 API 目录">AI免费大模型</a><span class="menu-item delimiter"></span><a href="javascript:void(0);" class="menu-item search" id="pagefind-trigger-desktop" title="搜索">
+                    <i class="fas fa-search fa-fw"></i>
+                </a>
+                <a href="javascript:void(0);" class="menu-item theme-switch" title="切换主题">
+                    <i class="fas fa-adjust fa-fw"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</header><header class="mobile" id="header-mobile">
+    <div class="header-container">
+        <div class="header-wrapper">
+            <div class="header-title">
+                <a href="/" title="木木飞"><img
+        class="lazyload logo"
+        src="/svg/loading.min.svg"
+        data-src="/images/avatar.jpg"
+        data-srcset="/images/avatar.jpg, /images/avatar.jpg 1.5x, /images/avatar.jpg 2x"
+        data-sizes="auto"
+        alt="/images/avatar.jpg"
+        title="/images/avatar.jpg" /><span class="header-title-pre"><i class='far fa-kiss-wink-heart fa-fw'></i></span>木木飞</a>
+            </div>
+            <div class="menu-toggle" id="menu-toggle-mobile">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="menu" id="menu-mobile">
+                <a href="javascript:void(0);" class="menu-item" id="pagefind-trigger-mobile" title="搜索">
+                    <i class="fas fa-search fa-fw"></i>
+                </a><a class="menu-item" href="/posts/">所有文章</a><a class="menu-item" href="/tags/">标签</a><a class="menu-item" href="/categories/">分类</a><a class="menu-item" href="/friend/">友链</a><a class="menu-item" href="/about/">关于</a><a class="menu-item" href="/topics/video-processing/">专题</a><div class="menu-item menu-has-sub">
+        <a class="menu-parent-link" href="/tools/" title="工具总览">工具</a>
+        <button type="button" class="menu-sub-toggle" aria-expanded="false" aria-controls="menu-sub-tools-mobile" aria-label="展开工具">
+            <i class="fas fa-chevron-down fa-fw" aria-hidden="true"></i>
+        </button>
+        <div class="menu-sub" id="menu-sub-tools-mobile"><a href="/tools/fonts/" title="用同一段文字比较已核实字体">字体对比</a><a href="/free-resources/" title="域名、服务器、GPU 与设计稿官方入口">免费资源</a></div>
+    </div><a class="menu-item" href="/ai-free-models/" title="免费 API 目录">AI免费大模型</a><a href="javascript:void(0);" class="menu-item theme-switch" title="切换主题">
+                <i class="fas fa-adjust fa-fw"></i>
+            </a></div>
+    </div>
+</header>
+<style>
+#header-desktop .header-wrapper .menu { overflow: visible; }
+#header-desktop .menu-has-sub { position: relative; display: inline-block; }
+#header-desktop .menu-parent-link,
+#header-mobile .menu-parent-link { color: inherit; text-decoration: none; }
+#header-desktop .menu-has-sub.active .menu-parent-link { font-weight: 900; }
+#header-desktop .menu-sub-toggle {
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    line-height: 1;
+    padding: 0 2px;
+    cursor: pointer;
+}
+#header-desktop .menu-sub {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    min-width: 8.5rem;
+    margin: 0;
+    padding: 6px 0;
+    text-align: left;
+    background: #f8f8f8;
+    border: 1px solid #f0f0f0;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, .12);
+    z-index: 220;
+}
+#header-desktop .menu-has-sub:hover > .menu-sub,
+#header-desktop .menu-has-sub:focus-within > .menu-sub,
+#header-desktop .menu-has-sub.is-open > .menu-sub { display: block; }
+#header-desktop .menu-sub a { display: block; padding: 6px 14px; white-space: nowrap; color: inherit; text-decoration: none; }
+body[theme=dark] #header-desktop .menu-sub { background: #252627; border-color: #363636; }
+#header-mobile .menu-has-sub,
+#header-mobile .menu-parent-link,
+#header-mobile .menu-sub,
+#header-mobile .menu-sub a { display: block; }
+#header-mobile .menu-parent-link,
+#header-mobile .menu-sub a { line-height: 2.5rem; }
+#header-mobile .menu-sub-toggle { display: none; }
+</style>
+<script>
+(function () {
+    var buttons = document.querySelectorAll(".menu-sub-toggle");
+    Array.prototype.forEach.call(buttons, function (button) {
+        button.addEventListener("click", function () {
+            var item = button.parentNode;
+            var open = item.classList.toggle("is-open");
+            button.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+    });
+    document.addEventListener("keydown", function (event) {
+        if (event.key !== "Escape") return;
+        Array.prototype.forEach.call(buttons, function (button) {
+            button.parentNode.classList.remove("is-open");
+            button.setAttribute("aria-expanded", "false");
+        });
+    });
+})();
+</script>
+<main class="main">
+                <div class="container"><div class="sk-page sk-article sk-has-toc"><div class="toc" id="toc-auto">
+                <h2 class="toc-title">目录</h2>
+                <div class="toc-content" id="toc-content-auto"></div>
+            </div><article class="page single sk-single">
+            <header class="sk-single-head"><p class="sk-single-kicker"><a href="/categories/ai/">AI</a></p><h1 class="single-title sk-single-title">AI 把杂乱文字整理成表格：用 Duck.ai 把聊天记录或零散清单转成可粘贴进 Excel 的表格</h1><p class="post-meta sk-single-meta"><a class="author" href="https://www.mmfei.com/" rel="author">mmfei</a>
+                    <span class="sk-single-meta-sep" aria-hidden="true">·</span><time datetime="2026-12-20">2026-12-20</time><span class="sk-single-meta-sep" aria-hidden="true">·</span>
+                    <span>约 1889 字</span>
+                    <span class="sk-single-meta-sep" aria-hidden="true">·</span>
+                    <span>4 分钟</span>
+                </p>
+            </header><details class="sk-toc-fold" id="toc-static" data-testid="article-toc">
+                    <summary class="toc-title">目录<img src="/img/nav-chevron.svg" alt="" width="16" height="16"></summary>
+                    <div class="toc-content" id="toc-content-static"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#结论速查">结论速查</a></li>
+    <li><a href="#适合谁">适合谁</a></li>
+    <li><a href="#工具和费用">工具和费用</a></li>
+    <li><a href="#操作步骤">操作步骤</a>
+      <ul>
+        <li><a href="#1-先定列名再贴原文">1. 先定列名，再贴原文</a></li>
+        <li><a href="#2-使用防瞎猜--易粘贴提问模板">2. 使用「防瞎猜 + 易粘贴」提问模板</a></li>
+        <li><a href="#3-复制粘贴进-excel-或-wps">3. 复制粘贴进 Excel 或 WPS</a></li>
+      </ul>
+    </li>
+    <li><a href="#两个常见场景示例">两个常见场景示例</a>
+      <ul>
+        <li><a href="#场景一微信群活动报名接龙">场景一：微信群活动报名接龙</a></li>
+        <li><a href="#场景二零散采购或报销清单">场景二：零散采购或报销清单</a></li>
+      </ul>
+    </li>
+    <li><a href="#常见问题">常见问题</a></li>
+  </ul>
+</nav></div>
+                </details><div class="content" id="content"><p>平时办公经常遇到这种头疼事：微信群里几十条报名接龙，有人写「张三 2人 明天上午」，有人写「李四，带一位家属，周六下午到，车牌待定」；或者同事发来一大段零散的采购清单、客户反馈。一条条手动抄进 Excel 或 WPS，费时间还容易串行。其实可以把这些杂乱文字交给网页 AI，按你定好的列名整理成标准表格，直接复制粘贴进 Excel。本文介绍免登录的 Duck.ai，按 2026 年 12 月 20 日查看的页面整理。</p>
+<p>站内昨天发过 <a href="https://www.mmfei.com/2026/12/ai%e5%86%99excel%e5%85%ac%e5%bc%8fduckai/" target="_blank" rel="noopener noreffer">AI 写 Excel 公式</a>，那篇解决的是「表已经建好了，怎么写函数算结果」；本文解决的是更前面一步——<strong>手里只有一堆杂乱文本，怎么快速洗成能贴进 Excel 的结构化表格</strong>。</p>
+<h2 id="结论速查">结论速查</h2>
+<ol>
+<li>打开 <a href="https://duck.ai/" target="_blank" rel="noopener noreffer">Duck.ai</a>，无需注册登录。</li>
+<li>先把原始文字里的真实手机号、身份证号、家庭住址等隐私信息替换成代号或尾号。</li>
+<li>想好表格需要哪几列（例如：姓名、人数、到场时段、备注）。</li>
+<li>把下面的提问模板和杂乱文字一起发给 Duck.ai，要求缺失字段填「待补」、不要编造。</li>
+<li>复制 AI 生成的表格，直接粘贴到 Excel 或 WPS，核对一遍总行数和关键数字。</li>
+</ol>
+<h2 id="适合谁">适合谁</h2>
+<ul>
+<li>需要汇总微信群报名接龙、活动统计、团购清单的行政、运营或班委；</li>
+<li>要把聊天记录里的零散报修、采购需求或客户跟进信息录入台账的职场人；</li>
+<li>不想写复杂分列公式，只想快速把乱七八糟的文字变成规整表格的人。</li>
+</ul>
+<h2 id="工具和费用">工具和费用</h2>
+<ul>
+<li>工具：<a href="https://duck.ai/" target="_blank" rel="noopener noreffer">Duck.ai</a></li>
+<li>页面不要求登录，标注「Free. No account required.」，并写有「DuckDuckGo anonymizes your chats.」。</li>
+<li>可在输入框旁切换可用模型，具体模型名称和限额以当时页面为准。</li>
+</ul>
+<h2 id="操作步骤">操作步骤</h2>
+<h3 id="1-先定列名再贴原文">1. 先定列名，再贴原文</h3>
+<p>不要只说「帮我整理成表格」，否则 AI 会自己发明一堆你不需要的列，甚至把两条记录合并成一条。先定好 3 到 6 个明确列名，例如报名表就定死：<code>序号 | 姓名 | 人数 | 时段 | 备注</code>。</p>
+<p>如果原始记录里带有真实手机号、证件号或机密单价，发送前先用「手机尾号 1234」「客户 A」这类代号替掉，或者在本地表格里再单独补回敏感列。</p>
+<h3 id="2-使用防瞎猜--易粘贴提问模板">2. 使用「防瞎猜 + 易粘贴」提问模板</h3>
+<p>把下面这段提示词放到你的杂乱文字前面，发给 Duck.ai：</p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre class="chroma"><code><span class="lnt">1
+</span><span class="lnt">2
+</span><span class="lnt">3
+</span><span class="lnt">4
+</span><span class="lnt">5
+</span><span class="lnt">6
+</span><span class="lnt">7
+</span><span class="lnt">8
+</span><span class="lnt">9
+</span></code></pre></td>
+<td class="lntd">
+<pre class="chroma"><code class="language-text" data-lang="text">请把下面这段杂乱文字整理成一个标准表格，严格遵守以下规则：
+1. 固定只输出这几列：姓名 | 人数 | 到场时段 | 备注（可按你的实际需要修改列名）；
+2. 严格按原文提取，原文里没写的内容一律填「待补」，绝对不要猜测或编造；
+3. 同一人重复发了多条时，只保留最新一条，并在备注写「已按最新一条更新」；
+4. 先输出一个 Markdown 表格方便我检查，再在最后附一份「用制表符（Tab）分隔的纯文本」放在代码块里，方便我直接复制粘贴到 Excel/WPS 分列；
+5. 表格下方写明：共提取了多少条记录，以及有哪些记录信息不全需要人工确认。
+
+以下是原始文字：
+（粘贴你的聊天记录或零散清单）
+</code></pre></td></tr></table>
+</div>
+</div><h3 id="3-复制粘贴进-excel-或-wps">3. 复制粘贴进 Excel 或 WPS</h3>
+<p>拿到结果后，有两种粘贴方式：</p>
+<ul>
+<li><strong>最省事的做法</strong>：直接复制 AI 附在代码块里的「Tab 分隔纯文本」，在 Excel 或 WPS 里点中 A1 单元格按 <code>Ctrl+V</code>（Mac 为 <code>Command+V</code>），因为列之间是制表符，软件通常会自动分到不同列里。</li>
+<li><strong>如果粘贴后挤在一列里</strong>：选中这一列，在 Excel/WPS 顶部菜单点「数据 → 分列」，选择「分隔符号」，勾选「Tab 键」或「竖线 <code>|</code>」（如果你复制的是 Markdown 表格），点完成即可拆开。</li>
+</ul>
+<h2 id="两个常见场景示例">两个常见场景示例</h2>
+<h3 id="场景一微信群活动报名接龙">场景一：微信群活动报名接龙</h3>
+<p>原始文字常常五花八门：</p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre class="chroma"><code><span class="lnt">1
+</span><span class="lnt">2
+</span><span class="lnt">3
+</span><span class="lnt">4
+</span></code></pre></td>
+<td class="lntd">
+<pre class="chroma"><code class="language-text" data-lang="text">王明 1人 周六上午
+周芳带孩子一共2位，周日下午来，需要素食
+王明改一下，周六下午来，还是1人
+陈刚 明天上午
+</code></pre></td></tr></table>
+</div>
+</div><p>用上面的模板处理后，AI 会把「王明」按最新一条更新为「周六下午」，「周芳」的「需要素食」放进备注，把「陈刚」未写人数标成「待补」，最后提醒你共 3 条有效报名、陈刚人数待确认。</p>
+<h3 id="场景二零散采购或报销清单">场景二：零散采购或报销清单</h3>
+<p>原始文字可能是同事在聊天框里随手打的：「买两箱 A4 纸 180 块，还有 3 盒黑笔 45，上周顺丰寄合同花了 23」。把列名改成 <code>物品/事项 | 数量 | 金额（元） | 备注</code>，并加一句「不要替我做加总计算，金额只保留纯数字，单位放列名里」，粘贴进 Excel 后就能直接用 <code>SUM</code> 求和，不会因为单元格里带了「元」「块」算不出来。</p>
+<h2 id="常见问题">常见问题</h2>
+<p><strong>1. 为什么一定要让 AI 标「待补」而不是留空？</strong></p>
+<p>一是复制纯文本粘贴进 Excel 时，连续空字段有时会导致后面几列往前错位；二是标成「待补」后，在 Excel 里用筛选或查找一下就能把缺信息的行全部挑出来补问。</p>
+<p><strong>2. 几百条聊天记录能一次全塞进去吗？</strong></p>
+<p>不建议。超过 50 到 80 条时，AI 容易漏掉中间几条或者把人名和备注张冠李戴。建议每次分批贴 30 到 50 条，核对一下 AI 报出的「共提取条数」和你的原始条数是否一致，再合并进同一张 Excel。</p>
+<p><strong>3. 涉及客户手机号、银行卡号或合同金额的记录怎么处理？</strong></p>
+<p>不要直接发到任何网页 AI。可以先在本地文档里把敏感列删掉或脱敏后再整理结构，或者直接用本地 Excel 的「数据 → 分列」功能手工处理。</p>
+</div><section class="related-tools" data-pagefind-ignore="all">
+            <h2 class="related-tools-title">同类工具实测</h2>
+            <ul class="related-tools-list"><li class="related-tools-item">
+                        <a class="related-tools-link" href="/2026/12/ai%E6%A3%80%E6%9F%A5%E9%94%99%E5%88%AB%E5%AD%97%E4%B8%8E%E8%AF%AD%E7%97%85duckai/">AI 检查错别字与语病：用 Duck.ai 逐句校对通知、文案和简历并输出修改对照表</a>
+                        <time class="related-tools-date" datetime="2026-12-20">2026-12-20</time><p class="related-tools-summary">发公司通知、公众号文案、求职简历或汇报材料前，自己读几遍常常漏看同音错别字、多字漏字或别扭语病，直接让 AI 润色又怕被改掉原意。本文介绍免登录使用 Duck.ai 做逐句校对的方法：限制只查错不改写、输出原文与建议修改对照表，并附通知、文案和简历三类校对示例。</p></li><li class="related-tools-item">
+                        <a class="related-tools-link" href="/2026/12/ai%E5%86%99excel%E5%85%AC%E5%BC%8Fduckai/">AI 写 Excel 公式：用 Duck.ai 把大白话需求转成可直接复制的 Excel/WPS 公式</a>
+                        <time class="related-tools-date" datetime="2026-12-19">2026-12-19</time><p class="related-tools-summary">知道表格要算什么，却想不起该用哪个函数、怎么写，可以把需求用大白话告诉网页 AI，让它写出公式。本文介绍免登录使用 Duck.ai 写 Excel 和 WPS 公式的做法：说清表格结构、写出提问、复制公式，再用几行数据核对。附通用提问模板，以及按条件求和、跨表匹配、阶梯提成三个场景的示例。</p></li><li class="related-tools-item">
+                        <a class="related-tools-link" href="/2026/12/ai%E6%B6%A6%E8%89%B2%E8%8B%B1%E6%96%87%E9%82%AE%E4%BB%B6duckai/">AI 润色英文邮件：用 Duck.ai 把中文草稿或生硬英文改成礼貌自然的英文邮件</a>
+                        <time class="related-tools-date" datetime="2026-12-18">2026-12-18</time><p class="related-tools-summary">要给外国客户或同事写英文邮件，中文草稿翻出来不自然，或者英文写得生硬，可以让网页 AI 帮忙润色改写。本文介绍免登录使用 Duck.ai 的做法：打开页面、选择模型，把要求和脱敏后的草稿一起发送，再逐句核对。附商务跟进、婉拒或改期、向客户说明进度三个可直接套用的提示词模板。</p></li></ul>
+        </section><div class="post-footer" id="post-footer">
+    <div class="post-info">
+        <div class="post-info-line">
+            <div class="post-info-mod">
+                <span>更新于 2026-12-20</span>
+            </div>
+            <div class="post-info-license"></div>
+        </div>
+        <div class="post-info-line">
+            <div class="post-info-md"><span>
+                            <a class="link-to-markdown" href="/2026/12/ai%E6%8A%8A%E6%9D%82%E4%B9%B1%E6%96%87%E5%AD%97%E6%95%B4%E7%90%86%E6%88%90%E8%A1%A8%E6%A0%BCduckai/index.md" target="_blank">阅读原始文档</a>
+                        </span></div>
+            <div class="post-info-share">
+                <span><a href="javascript:void(0);" title="分享到 Twitter" data-sharer="twitter" data-url="https://www.mmfei.com/2026/12/ai%E6%8A%8A%E6%9D%82%E4%B9%B1%E6%96%87%E5%AD%97%E6%95%B4%E7%90%86%E6%88%90%E8%A1%A8%E6%A0%BCduckai/" data-title="AI 把杂乱文字整理成表格：用 Duck.ai 把聊天记录或零散清单转成可粘贴进 Excel 的表格" data-via="mmfei" data-hashtags="AI文字转表格,AI整理表格,聊天记录转Excel,Duck.ai,AI实践,免费工具"><i class="fab fa-twitter fa-fw"></i></a><a href="javascript:void(0);" title="分享到 Facebook" data-sharer="facebook" data-url="https://www.mmfei.com/2026/12/ai%E6%8A%8A%E6%9D%82%E4%B9%B1%E6%96%87%E5%AD%97%E6%95%B4%E7%90%86%E6%88%90%E8%A1%A8%E6%A0%BCduckai/" data-hashtag="AI文字转表格"><i class="fab fa-facebook-square fa-fw"></i></a><a href="javascript:void(0);" title="分享到 Hacker News" data-sharer="hackernews" data-url="https://www.mmfei.com/2026/12/ai%E6%8A%8A%E6%9D%82%E4%B9%B1%E6%96%87%E5%AD%97%E6%95%B4%E7%90%86%E6%88%90%E8%A1%A8%E6%A0%BCduckai/" data-title="AI 把杂乱文字整理成表格：用 Duck.ai 把聊天记录或零散清单转成可粘贴进 Excel 的表格"><i class="fab fa-hacker-news fa-fw"></i></a><a href="javascript:void(0);" title="分享到 Line" data-sharer="line" data-url="https://www.mmfei.com/2026/12/ai%E6%8A%8A%E6%9D%82%E4%B9%B1%E6%96%87%E5%AD%97%E6%95%B4%E7%90%86%E6%88%90%E8%A1%A8%E6%A0%BCduckai/" data-title="AI 把杂乱文字整理成表格：用 Duck.ai 把聊天记录或零散清单转成可粘贴进 Excel 的表格"><i data-svg-src="https://cdn.jsdelivr.net/npm/simple-icons@2.14.0/icons/line.svg"></i></a><a href="javascript:void(0);" title="分享到 微博" data-sharer="weibo" data-url="https://www.mmfei.com/2026/12/ai%E6%8A%8A%E6%9D%82%E4%B9%B1%E6%96%87%E5%AD%97%E6%95%B4%E7%90%86%E6%88%90%E8%A1%A8%E6%A0%BCduckai/" data-title="AI 把杂乱文字整理成表格：用 Duck.ai 把聊天记录或零散清单转成可粘贴进 Excel 的表格"><i class="fab fa-weibo fa-fw"></i></a></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="post-info-more">
+        <section class="post-tags"><i class="fas fa-tags fa-fw"></i>&nbsp;<a href="/tags/ai%E6%96%87%E5%AD%97%E8%BD%AC%E8%A1%A8%E6%A0%BC/">AI文字转表格</a>,&nbsp;<a href="/tags/ai%E6%95%B4%E7%90%86%E8%A1%A8%E6%A0%BC/">AI整理表格</a>,&nbsp;<a href="/tags/%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95%E8%BD%ACexcel/">聊天记录转Excel</a>,&nbsp;<a href="/tags/duck.ai/">Duck.ai</a>,&nbsp;<a href="/tags/ai%E5%AE%9E%E8%B7%B5/">AI实践</a>,&nbsp;<a href="/tags/%E5%85%8D%E8%B4%B9%E5%B7%A5%E5%85%B7/">免费工具</a></section>
+        <section>
+            <span><a href="javascript:void(0);" onclick="window.history.back();">返回</a></span>&nbsp;|&nbsp;<span><a href="/">主页</a></span>
+        </section>
+    </div>
+
+</div>
+
+<nav class="sk-reading" aria-label="相关阅读">
+                    <h2 class="sk-reading-title">相关阅读</h2>
+                    <div class="sk-reading-row"><a href="/2026/12/flac%E8%BD%ACmp3%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/" rel="prev" title="FLAC 转 MP3 免费在线：用 CloudConvert 把无损音乐转成车载和手机通用格式">← 上一篇</a></div>
+                </nav><section class="sk-comments" aria-label="评论">
+                    <h2 class="sk-comments-title">评论</h2><div id="comments"><div id="valine" class="comment"></div><noscript>
+                Please enable JavaScript to view the comments powered by <a href="https://valine.js.org/">Valine</a>.
+            </noscript></div></section></article>
+    </div></div>
+            </main><footer class="footer">
+        <div class="footer-container"><div class="footer-line">由 <a href="https://gohugo.io/" target="_blank" rel="noopener noreffer" title="Hugo 0.83.1">Hugo</a> 强力驱动</div><div class="footer-line"><i class="far fa-copyright fa-fw"></i><span itemprop="copyrightYear">2021 - 2026</span><span class="author" itemprop="copyrightHolder">&nbsp;<a href="https://www.mmfei.com/" target="_blank">mmfei</a></span><span class="icp-splitter">&nbsp;|&nbsp;</span><br class="icp-br"/>
+                    <span class="icp"><a href='https://beian.miit.gov.cn/' target='_blank' >粤ICP备15086948号-1</a></span></div>
+        </div>
+    </footer></div>
+
+        <div id="fixed-buttons"><a href="#" id="back-to-top" class="fixed-button" title="回到顶部">
+                <i class="fas fa-arrow-up fa-fw"></i>
+            </a><a href="#" id="view-comments" class="fixed-button" title="查看评论">
+                <i class="fas fa-comment fa-fw"></i>
+            </a>
+        </div><link rel="stylesheet" href="/lib/valine/valine.min.css"><link rel="stylesheet" href="/css/skin-stripe.css"><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/valine@1.4.14/dist/Valine.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/smooth-scroll@16.1.3/dist/smooth-scroll.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/lazysizes@5.2.2/lazysizes.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/clipboard@2.0.6/dist/clipboard.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/sharer.js@0.4.0/sharer.min.js"></script><script type="text/javascript">window.config={"code":{"copyTitle":"复制到剪贴板","maxShownLines":-1},"comment":{"valine":{"appId":"agrUIy35wmii07cPfX0p0UWx-MdYXbMMI","appKey":"xNDv6FEmi9xqlsf6out3W5c6","avatar":"mp","el":"#valine","emojiCDN":"https://cdn.jsdelivr.net/npm/emoji-datasource-google@5.0.1/img/google/64/","emojiMaps":{"100":"1f4af.png","alien":"1f47d.png","anger":"1f4a2.png","angry":"1f620.png","anguished":"1f627.png","astonished":"1f632.png","black_heart":"1f5a4.png","blue_heart":"1f499.png","blush":"1f60a.png","bomb":"1f4a3.png","boom":"1f4a5.png","broken_heart":"1f494.png","brown_heart":"1f90e.png","clown_face":"1f921.png","cold_face":"1f976.png","cold_sweat":"1f630.png","confounded":"1f616.png","confused":"1f615.png","cry":"1f622.png","crying_cat_face":"1f63f.png","cupid":"1f498.png","dash":"1f4a8.png","disappointed":"1f61e.png","disappointed_relieved":"1f625.png","dizzy":"1f4ab.png","dizzy_face":"1f635.png","drooling_face":"1f924.png","exploding_head":"1f92f.png","expressionless":"1f611.png","face_vomiting":"1f92e.png","face_with_cowboy_hat":"1f920.png","face_with_hand_over_mouth":"1f92d.png","face_with_head_bandage":"1f915.png","face_with_monocle":"1f9d0.png","face_with_raised_eyebrow":"1f928.png","face_with_rolling_eyes":"1f644.png","face_with_symbols_on_mouth":"1f92c.png","face_with_thermometer":"1f912.png","fearful":"1f628.png","flushed":"1f633.png","frowning":"1f626.png","ghost":"1f47b.png","gift_heart":"1f49d.png","green_heart":"1f49a.png","grimacing":"1f62c.png","grin":"1f601.png","grinning":"1f600.png","hankey":"1f4a9.png","hear_no_evil":"1f649.png","heart":"2764-fe0f.png","heart_decoration":"1f49f.png","heart_eyes":"1f60d.png","heart_eyes_cat":"1f63b.png","heartbeat":"1f493.png","heartpulse":"1f497.png","heavy_heart_exclamation_mark_ornament":"2763-fe0f.png","hole":"1f573-fe0f.png","hot_face":"1f975.png","hugging_face":"1f917.png","hushed":"1f62f.png","imp":"1f47f.png","innocent":"1f607.png","japanese_goblin":"1f47a.png","japanese_ogre":"1f479.png","joy":"1f602.png","joy_cat":"1f639.png","kiss":"1f48b.png","kissing":"1f617.png","kissing_cat":"1f63d.png","kissing_closed_eyes":"1f61a.png","kissing_heart":"1f618.png","kissing_smiling_eyes":"1f619.png","laughing":"1f606.png","left_speech_bubble":"1f5e8-fe0f.png","love_letter":"1f48c.png","lying_face":"1f925.png","mask":"1f637.png","money_mouth_face":"1f911.png","nauseated_face":"1f922.png","nerd_face":"1f913.png","neutral_face":"1f610.png","no_mouth":"1f636.png","open_mouth":"1f62e.png","orange_heart":"1f9e1.png","partying_face":"1f973.png","pensive":"1f614.png","persevere":"1f623.png","pleading_face":"1f97a.png","pouting_cat":"1f63e.png","purple_heart":"1f49c.png","rage":"1f621.png","relaxed":"263a-fe0f.png","relieved":"1f60c.png","revolving_hearts":"1f49e.png","right_anger_bubble":"1f5ef-fe0f.png","robot_face":"1f916.png","rolling_on_the_floor_laughing":"1f923.png","scream":"1f631.png","scream_cat":"1f640.png","see_no_evil":"1f648.png","shushing_face":"1f92b.png","skull":"1f480.png","skull_and_crossbones":"2620-fe0f.png","sleeping":"1f634.png","sleepy":"1f62a.png","slightly_frowning_face":"1f641.png","slightly_smiling_face":"1f642.png","smile":"1f604.png","smile_cat":"1f638.png","smiley":"1f603.png","smiley_cat":"1f63a.png","smiling_face_with_3_hearts":"1f970.png","smiling_imp":"1f608.png","smirk":"1f60f.png","smirk_cat":"1f63c.png","sneezing_face":"1f927.png","sob":"1f62d.png","space_invader":"1f47e.png","sparkling_heart":"1f496.png","speak_no_evil":"1f64a.png","speech_balloon":"1f4ac.png","star-struck":"1f929.png","stuck_out_tongue":"1f61b.png","stuck_out_tongue_closed_eyes":"1f61d.png","stuck_out_tongue_winking_eye":"1f61c.png","sunglasses":"1f60e.png","sweat":"1f613.png","sweat_drops":"1f4a6.png","sweat_smile":"1f605.png","thinking_face":"1f914.png","thought_balloon":"1f4ad.png","tired_face":"1f62b.png","triumph":"1f624.png","two_hearts":"1f495.png","unamused":"1f612.png","upside_down_face":"1f643.png","weary":"1f629.png","white_frowning_face":"2639-fe0f.png","white_heart":"1f90d.png","wink":"1f609.png","woozy_face":"1f974.png","worried":"1f61f.png","yawning_face":"1f971.png","yellow_heart":"1f49b.png","yum":"1f60b.png","zany_face":"1f92a.png","zipper_mouth_face":"1f910.png","zzz":"1f4a4.png"},"enableQQ":false,"highlight":true,"lang":"zh-cn","pageSize":10,"placeholder":"你的评论 ...","recordIP":true,"serverURLs":"https://agruiy35.api.lncldglobal.com","visitor":true}}};</script><script type="text/javascript" src="/js/theme.min.js"></script><script type="text/javascript">
+            window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());
+            gtag('config', 'G-JC9GDLXKD6', { 'anonymize_ip': true });
+        </script><script type="text/javascript" src="https://www.googletagmanager.com/gtag/js?id=G-JC9GDLXKD6" async></script><link rel="stylesheet" href="/pagefind/pagefind-ui.css">
+
+<div id="pagefind-overlay" class="pf-overlay" aria-hidden="true">
+    <div class="pf-modal" role="dialog" aria-modal="true" aria-label="搜索">
+        <button type="button" class="pf-close" id="pagefind-close" aria-label="清空">&times;</button>
+        <div id="pagefind-ui"></div>
+    </div>
+</div>
+
+<style>
+.pf-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    background: rgba(15, 23, 42, 0.45);
+    display: none;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 8vh 16px 16px;
+}
+.pf-overlay.open {
+    display: flex;
+}
+.pf-modal {
+    position: relative;
+    width: 560px;
+    max-width: 100%;
+    background: var(--card-background, #fff);
+    border-radius: 12px;
+    box-shadow: 0 16px 48px rgba(15, 23, 42, 0.28);
+    padding: 18px 18px 10px;
+}
+.pf-close {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    border: 0;
+    background: transparent;
+    font-size: 22px;
+    line-height: 1;
+    color: var(--secondary-font-color, #666);
+    cursor: pointer;
+    padding: 6px;
+}
+.pf-close:hover { color: var(--primary-font-color, #111); }
+#pagefind-ui { min-height: 40px; }
+@media (max-width: 680px) {
+    .pf-overlay { padding: 12px 10px; align-items: flex-start; }
+    .pf-modal { padding: 14px 12px 8px; border-radius: 10px; }
+}
+</style>
+
+<script src="/pagefind/pagefind-ui.js"></script>
+<script>
+(function () {
+    var overlay = document.getElementById('pagefind-overlay');
+    var modal = overlay.querySelector('.pf-modal');
+    var closeBtn = document.getElementById('pagefind-close');
+    var uiMount = document.getElementById('pagefind-ui');
+
+    function open() {
+        overlay.classList.add('open');
+        overlay.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        var input = uiMount.querySelector('input');
+        if (input) { setTimeout(function () { input.focus(); }, 60); }
+    }
+    function close() {
+        overlay.classList.remove('open');
+        overlay.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+    }
+
+    function bindTrigger(id) {
+        var el = document.getElementById(id);
+        if (el) { el.addEventListener('click', function (e) { e.preventDefault(); open(); }); }
+    }
+    bindTrigger('pagefind-trigger-desktop');
+    bindTrigger('pagefind-trigger-mobile');
+
+    closeBtn.addEventListener('click', close);
+    overlay.addEventListener('click', function (e) { if (e.target === overlay) close(); });
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && overlay.classList.contains('open')) { close(); }
+    });
+
+    if (typeof PagefindUI !== 'undefined') {
+        new PagefindUI({
+            element: uiMount,
+            showSubResults: true,
+            showImages: false,
+            highlightQuery: true,
+            translations: {
+                placeholder: '搜索文章标题、标签或内容…',
+                clear_search: '清除',
+                load_more: '加载更多结果',
+                search_label: '搜索',
+                filters_label: '筛选',
+                no_results: '没有找到结果'
+            }
+        });
+    }
+})();
+</script>
+</body>
+</html>
