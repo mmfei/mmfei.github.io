@@ -11,7 +11,12 @@
 - [RSS 订阅](https://www.mmfei.com/index.xml): 站点 RSS Feed
 - [JSON Feed](https://www.mmfei.com/index.json): 结构化订阅
 
-## 文章索引（共 152 篇）
+## 文章索引（共 157 篇）
+- [AI 提炼长文章核心要点：用 Duck.ai 把长文、报道或资料整理成摘要与行动清单](https://www.mmfei.com/2026/12/ai%E6%8F%90%E7%82%BC%E9%95%BF%E6%96%87%E7%AB%A0%E6%A0%B8%E5%BF%83%E8%A6%81%E7%82%B9duckai/) — 2026-12-21 · 分类: AI · 标签: AI提炼要点, AI总结文章, 长文摘要, Duck.ai, AI实践, 免费工具
+- [在线文本对比找不同免费：用 Diffchecker 一键标出两段文字或合同条款的差异](https://www.mmfei.com/2026/12/%E5%9C%A8%E7%BA%BF%E6%96%87%E6%9C%AC%E5%AF%B9%E6%AF%94%E6%89%BE%E4%B8%8D%E5%90%8C%E5%85%8D%E8%B4%B9diffchecker/) — 2026-12-21 · 分类: 办公效率 · 标签: 在线文本对比, 文本找不同, 文字对比工具, Diffchecker, 免费工具, 在线工具
+- [PDF 转黑白/灰度免费在线：用 PDF24 把彩色文档转成省墨打印版](https://www.mmfei.com/2026/12/pdf%E8%BD%AC%E9%BB%91%E7%99%BD%E7%81%B0%E5%BA%A6%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/) — 2026-12-21 · 分类: 办公效率 · 标签: PDF转黑白, PDF转灰度, 省墨打印, PDF24, 免费工具, 在线工具
+- [EPUB 转 PDF 免费在线：用 CloudConvert 把电子书转成方便打印和批注的 PDF](https://www.mmfei.com/2026/12/epub%E8%BD%ACpdf%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/) — 2026-12-21 · 分类: 办公效率 · 标签: EPUB转PDF, 电子书转PDF, 格式转换, CloudConvert, 免费工具, 在线工具
+- [AI 优化简历怎么用：用 Duck.ai 对照岗位要求改写工作经历与项目亮点](https://www.mmfei.com/2026/12/ai%E4%BC%98%E5%8C%96%E7%AE%80%E5%8E%86%E6%80%8E%E4%B9%88%E7%94%A8duckai/) — 2026-12-21 · 分类: AI · 标签: AI优化简历, 简历修改, AI写简历, Duck.ai, AI实践, 免费工具
 - [AI 把杂乱文字整理成表格：用 Duck.ai 把聊天记录或零散清单转成可粘贴进 Excel 的表格](https://www.mmfei.com/2026/12/ai%E6%8A%8A%E6%9D%82%E4%B9%B1%E6%96%87%E5%AD%97%E6%95%B4%E7%90%86%E6%88%90%E8%A1%A8%E6%A0%BCduckai/) — 2026-12-20 · 分类: AI · 标签: AI文字转表格, AI整理表格, 聊天记录转Excel, Duck.ai, AI实践, 免费工具
 - [FLAC 转 MP3 免费在线：用 CloudConvert 把无损音乐转成车载和手机通用格式](https://www.mmfei.com/2026/12/flac%E8%BD%ACmp3%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/) — 2026-12-20 · 分类: 办公效率 · 标签: FLAC转MP3, 无损音乐转MP3, 音频格式转换, CloudConvert, 免费工具, 在线工具
 - [多张图片合成 GIF 动图免费在线：用 Ezgif 调好切换速度和尺寸并导出](https://www.mmfei.com/2026/12/%E5%A4%9A%E5%BC%A0%E5%9B%BE%E7%89%87%E5%90%88%E6%88%90gif%E5%8A%A8%E5%9B%BE%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFezgif/) — 2026-12-20 · 分类: 办公效率 · 标签: 图片合成GIF, 多图转GIF, 制作GIF动图, Ezgif, 免费工具, 在线工具
