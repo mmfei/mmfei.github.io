@@ -12,6 +12,13 @@
     <guid>https://www.mmfei.com/2026/12/svg%E8%BD%ACpng%E9%AB%98%E6%B8%85%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</guid>
     <description><![CDATA[设计师发来的图标是 SVG，Word、PPT 旧版本或上传入口却不认，就需要转成 PNG。关键一步是转换前先设好宽度。SVG 放大不会糊，PNG 会；]]></description>
 </item><item>
+    <title>WEBP 转 PNG 透明背景免费在线：用 CloudConvert 保留透明底且兼容 Office 与微信</title>
+    <link>https://www.mmfei.com/2026/12/webp%E8%BD%ACpng%E9%80%8F%E6%98%8E%E8%83%8C%E6%99%AF%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</link>
+    <pubDate>Wed, 23 Dec 2026 09:03:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/webp%E8%BD%ACpng%E9%80%8F%E6%98%8E%E8%83%8C%E6%99%AF%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</guid>
+    <description><![CDATA[现在很多网站为了加载快，默认把图片存成 .webp 格式。右键保存下来后，想直接插进 Word、PPT、旧版看图软件，或者发给同事当 Logo 和贴纸素材，常常遇到]]></description>
+</item><item>
     <title>MKV 转 MP4 免费在线：用 CloudConvert 把无法在手机或微信播放的 MKV 视频转成 MP4</title>
     <link>https://www.mmfei.com/2026/12/mkv%E8%BD%ACmp4%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</link>
     <pubDate>Tue, 22 Dec 2026 09:03:00 &#43;0700</pubDate>
@@ -67,12 +74,5 @@
     <author>作者</author>
     <guid>https://www.mmfei.com/2026/12/excel%E8%BD%ACcsv%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</guid>
     <description><![CDATA[手里是一份 Excel 表格，想导出成用逗号分隔的 CSV，方便导入别的系统或发给只要文本表的人，就需要先转格式。这篇按本机实测，走通 CloudConvert 的网页版「XLSX]]></description>
-</item><item>
-    <title>视频转 GIF 免费在线：用网页工具把短视频做成动图（实测）</title>
-    <link>https://www.mmfei.com/2026/12/%E8%A7%86%E9%A2%91%E8%BD%ACgif%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFezgif/</link>
-    <pubDate>Fri, 04 Dec 2026 09:56:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/12/%E8%A7%86%E9%A2%91%E8%BD%ACgif%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFezgif/</guid>
-    <description><![CDATA[要把一段很短的自制视频做成可循环播放的 GIF，可以用网页工具来做。这篇按本机实测，走通 Ezgif 的「MP4 video to GIF converter」：不用注册，不用]]></description>
 </item></channel>
 </rss>
