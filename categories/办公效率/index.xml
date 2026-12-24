@@ -4,7 +4,28 @@
         <link>https://www.mmfei.com/categories/%E5%8A%9E%E5%85%AC%E6%95%88%E7%8E%87/</link>
         <description>办公效率 - 分类 - 木木飞</description>
         <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
-            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Tue, 22 Dec 2026 09:03:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/categories/%E5%8A%9E%E5%85%AC%E6%95%88%E7%8E%87/" rel="self" type="application/rss+xml" /><item>
+            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Thu, 24 Dec 2026 09:15:50 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/categories/%E5%8A%9E%E5%85%AC%E6%95%88%E7%8E%87/" rel="self" type="application/rss+xml" /><item>
+    <title>PDF 扁平化怎么弄：用 PDF24 把填好的表单固定下来再发送（实测）</title>
+    <link>https://www.mmfei.com/2026/12/pdf%E6%89%81%E5%B9%B3%E5%8C%96%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/</link>
+    <pubDate>Thu, 24 Dec 2026 09:15:50 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/pdf%E6%89%81%E5%B9%B3%E5%8C%96%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/</guid>
+    <description><![CDATA[填好一份 PDF 表格发给别人，对方一点输入框就能把内容改掉。扁平化就是把输入框里的内容「印」到页面上：看起来一样，但不能再点进去改。 先说清楚界限：]]></description>
+</item><item>
+    <title>SVG 转 PNG 高清免费在线：用 CloudConvert 设好宽度再导出（实测）</title>
+    <link>https://www.mmfei.com/2026/12/svg%E8%BD%ACpng%E9%AB%98%E6%B8%85%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</link>
+    <pubDate>Thu, 24 Dec 2026 09:13:50 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/svg%E8%BD%ACpng%E9%AB%98%E6%B8%85%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</guid>
+    <description><![CDATA[设计师发来的图标是 SVG，Word、PPT 旧版本或上传入口却不认，就需要转成 PNG。关键一步是转换前先设好宽度。SVG 放大不会糊，PNG 会；]]></description>
+</item><item>
+    <title>GIF 加文字免费在线：用 Ezgif 给动图配中文，字不显示怎么办（实测）</title>
+    <link>https://www.mmfei.com/2026/12/gif%E5%8A%A0%E6%96%87%E5%AD%97%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFezgif/</link>
+    <pubDate>Thu, 24 Dec 2026 09:11:50 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/gif%E5%8A%A0%E6%96%87%E5%AD%97%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFezgif/</guid>
+    <description><![CDATA[给动图配一句中文，用网页就能做，不用装软件。要留意的是字体：Ezgif 有两种处理方式，换成上传到服务器处理时，默认字体会让中文直接消失。 测试]]></description>
+</item><item>
     <title>MKV 转 MP4 免费在线：用 CloudConvert 把无法在手机或微信播放的 MKV 视频转成 MP4</title>
     <link>https://www.mmfei.com/2026/12/mkv%E8%BD%ACmp4%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</link>
     <pubDate>Tue, 22 Dec 2026 09:03:00 &#43;0700</pubDate>
@@ -53,26 +74,5 @@
     <author>作者</author>
     <guid>https://www.mmfei.com/2026/12/flac%E8%BD%ACmp3%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</guid>
     <description><![CDATA[很多无损音乐包或 CD 抓轨文件都是 .flac 格式。FLAC 属于无损压缩，音质完整，但一首歌动辄 30–50MB，插进老款车载 U 盘、普通 MP3 播放器或部分手机剪]]></description>
-</item><item>
-    <title>多张图片合成 GIF 动图免费在线：用 Ezgif 调好切换速度和尺寸并导出</title>
-    <link>https://www.mmfei.com/2026/12/%E5%A4%9A%E5%BC%A0%E5%9B%BE%E7%89%87%E5%90%88%E6%88%90gif%E5%8A%A8%E5%9B%BE%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFezgif/</link>
-    <pubDate>Sun, 20 Dec 2026 09:02:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/12/%E5%A4%9A%E5%BC%A0%E5%9B%BE%E7%89%87%E5%90%88%E6%88%90gif%E5%8A%A8%E5%9B%BE%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFezgif/</guid>
-    <description><![CDATA[写教程时有四五张操作截图，或者拍了一组产品多角度照片，一张张发太占屏，做成视频又要用户点播放，把多张静态图合成一张自动循环的 GIF 动图最省事。本]]></description>
-</item><item>
-    <title>PDF 对比差异免费在线：用 PDF24 快速找出两份合同或文档改了哪里</title>
-    <link>https://www.mmfei.com/2026/12/pdf%E5%AF%B9%E6%AF%94%E5%B7%AE%E5%BC%82%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/</link>
-    <pubDate>Sun, 20 Dec 2026 09:01:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/12/pdf%E5%AF%B9%E6%AF%94%E5%B7%AE%E5%BC%82%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/</guid>
-    <description><![CDATA[改合同、核报价、审标书或对制度文件时，最怕对方发来一份「微调过」的 PDF，却没说具体改了哪一行。靠肉眼一页页对照，很容易漏掉改了一个字或一个]]></description>
-</item><item>
-    <title>照片清除拍摄定位与 EXIF 信息：发原图前免费在线去掉 GPS 位置和设备信息</title>
-    <link>https://www.mmfei.com/2026/12/%E7%85%A7%E7%89%87%E6%B8%85%E9%99%A4exif%E4%BF%A1%E6%81%AF%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFjimpl/</link>
-    <pubDate>Sat, 19 Dec 2026 09:03:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/12/%E7%85%A7%E7%89%87%E6%B8%85%E9%99%A4exif%E4%BF%A1%E6%81%AF%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFjimpl/</guid>
-    <description><![CDATA[手机拍的照片，除了画面本身，文件里还常常带着一些附加信息，比如拍摄地点的 GPS 位置、拍摄时间、手机或相机型号。平时在手机上看不出来，但把原图发给]]></description>
 </item></channel>
 </rss>

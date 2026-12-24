@@ -1,0 +1,15 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>透明背景 - 标签 - 木木飞</title>
+        <link>https://www.mmfei.com/tags/%E9%80%8F%E6%98%8E%E8%83%8C%E6%99%AF/</link>
+        <description>透明背景 - 标签 - 木木飞</description>
+        <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
+            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Thu, 24 Dec 2026 09:13:50 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/tags/%E9%80%8F%E6%98%8E%E8%83%8C%E6%99%AF/" rel="self" type="application/rss+xml" /><item>
+    <title>SVG 转 PNG 高清免费在线：用 CloudConvert 设好宽度再导出（实测）</title>
+    <link>https://www.mmfei.com/2026/12/svg%E8%BD%ACpng%E9%AB%98%E6%B8%85%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</link>
+    <pubDate>Thu, 24 Dec 2026 09:13:50 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/svg%E8%BD%ACpng%E9%AB%98%E6%B8%85%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</guid>
+    <description><![CDATA[设计师发来的图标是 SVG，Word、PPT 旧版本或上传入口却不认，就需要转成 PNG。关键一步是转换前先设好宽度。SVG 放大不会糊，PNG 会；]]></description>
+</item></channel>
+</rss>

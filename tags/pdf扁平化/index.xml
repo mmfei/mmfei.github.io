@@ -1,0 +1,15 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>PDF扁平化 - 标签 - 木木飞</title>
+        <link>https://www.mmfei.com/tags/pdf%E6%89%81%E5%B9%B3%E5%8C%96/</link>
+        <description>PDF扁平化 - 标签 - 木木飞</description>
+        <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
+            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Thu, 24 Dec 2026 09:15:50 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/tags/pdf%E6%89%81%E5%B9%B3%E5%8C%96/" rel="self" type="application/rss+xml" /><item>
+    <title>PDF 扁平化怎么弄：用 PDF24 把填好的表单固定下来再发送（实测）</title>
+    <link>https://www.mmfei.com/2026/12/pdf%E6%89%81%E5%B9%B3%E5%8C%96%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/</link>
+    <pubDate>Thu, 24 Dec 2026 09:15:50 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/pdf%E6%89%81%E5%B9%B3%E5%8C%96%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/</guid>
+    <description><![CDATA[填好一份 PDF 表格发给别人，对方一点输入框就能把内容改掉。扁平化就是把输入框里的内容「印」到页面上：看起来一样，但不能再点进去改。 先说清楚界限：]]></description>
+</item></channel>
+</rss>
