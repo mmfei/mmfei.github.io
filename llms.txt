@@ -11,7 +11,12 @@
 - [RSS 订阅](https://www.mmfei.com/index.xml): 站点 RSS Feed
 - [JSON Feed](https://www.mmfei.com/index.json): 结构化订阅
 
-## 文章索引（共 172 篇）
+## 文章索引（共 177 篇）
+- [AI 写英文自我介绍怎么写：给真实经历，免登录出 1 分钟面试口语稿（实测）](https://www.mmfei.com/2026/12/ai%E5%86%99%E8%8B%B1%E6%96%87%E8%87%AA%E6%88%91%E4%BB%8B%E7%BB%8D%E6%80%8E%E4%B9%88%E5%86%99duckai/) — 2026-12-25 · 分类: AI · 标签: AI写英文自我介绍, 英文面试, Duck.ai, AI实践, 免费工具
+- [AI 写活动策划方案怎么写：给足预算和限制，免登录出落地流程（实测）](https://www.mmfei.com/2026/12/ai%E5%86%99%E6%B4%BB%E5%8A%A8%E7%AD%96%E5%88%92%E6%96%B9%E6%A1%88%E6%80%8E%E4%B9%88%E5%86%99duckai/) — 2026-12-25 · 分类: AI · 标签: AI写活动策划方案, 活动策划, Duck.ai, AI实践, 免费工具
+- [GIF 怎么调整播放速度：用 Ezgif 免费在线加速或放慢动图（实测）](https://www.mmfei.com/2026/12/gif%E8%B0%83%E6%95%B4%E6%92%AD%E6%94%BE%E9%80%9F%E5%BA%A6%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFezgif/) — 2026-12-25 · 分类: 办公效率 · 标签: GIF调速, GIF加速, Ezgif, 在线工具, 免费工具
+- [PNG 转 ICO 格式图标怎么弄：用 CloudConvert 免费在线生成 favicon（实测）](https://www.mmfei.com/2026/12/png%E8%BD%ACico%E6%A0%BC%E5%BC%8F%E5%9B%BE%E6%A0%87%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/) — 2026-12-25 · 分类: 办公效率 · 标签: PNG转ICO, favicon图标, CloudConvert, 在线工具, 免费工具
+- [AVIF 转 JPG 最简单方法：用 CloudConvert 免费在线转换，保留原尺寸（实测）](https://www.mmfei.com/2026/12/avif%E8%BD%ACjpg%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/) — 2026-12-25 · 分类: 办公效率 · 标签: AVIF转JPG, 图片格式转换, CloudConvert, 在线工具, 免费工具
 - [AI 写小红书文案怎么写：给真实素材，免登录出标题和正文（实测）](https://www.mmfei.com/2026/12/ai%E5%86%99%E5%B0%8F%E7%BA%A2%E4%B9%A6%E6%96%87%E6%A1%88%E6%80%8E%E4%B9%88%E5%86%99duckai/) — 2026-12-24 · 分类: AI · 标签: AI写小红书文案, 小红书笔记, Duck.ai, AI实践, 免费工具
 - [PDF 扁平化怎么弄：用 PDF24 把填好的表单固定下来再发送（实测）](https://www.mmfei.com/2026/12/pdf%E6%89%81%E5%B9%B3%E5%8C%96%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/) — 2026-12-24 · 分类: 办公效率 · 标签: PDF扁平化, PDF表单, PDF24, 在线工具, 免费工具
 - [SVG 转 PNG 高清免费在线：用 CloudConvert 设好宽度再导出（实测）](https://www.mmfei.com/2026/12/svg%E8%BD%ACpng%E9%AB%98%E6%B8%85%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/) — 2026-12-24 · 分类: 办公效率 · 标签: SVG转PNG, 图片格式转换, 透明背景, CloudConvert, 免费工具
