@@ -4,7 +4,14 @@
         <link>https://www.mmfei.com/tags/ezgif/</link>
         <description>Ezgif - 标签 - 木木飞</description>
         <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
-            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Fri, 25 Dec 2026 09:07:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/tags/ezgif/" rel="self" type="application/rss+xml" /><item>
+            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Sat, 26 Dec 2026 09:05:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/tags/ezgif/" rel="self" type="application/rss+xml" /><item>
+    <title>GIF 裁剪怎么弄：用 Ezgif 免费在线裁掉多余边缘，动画不丢帧（实测）</title>
+    <link>https://www.mmfei.com/2026/12/gif%E8%A3%81%E5%89%AA%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFezgif/</link>
+    <pubDate>Sat, 26 Dec 2026 09:05:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/gif%E8%A3%81%E5%89%AA%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFezgif/</guid>
+    <description><![CDATA[录屏转成的 GIF 或网上存的动图，四周常有一圈用不上的边。用普通看图软件裁剪，有时只会剩下一张静止图。用支持动图的裁剪工具，可以一次裁好所有帧。 测]]></description>
+</item><item>
     <title>GIF 怎么调整播放速度：用 Ezgif 免费在线加速或放慢动图（实测）</title>
     <link>https://www.mmfei.com/2026/12/gif%E8%B0%83%E6%95%B4%E6%92%AD%E6%94%BE%E9%80%9F%E5%BA%A6%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFezgif/</link>
     <pubDate>Fri, 25 Dec 2026 09:07:00 &#43;0700</pubDate>
@@ -67,12 +74,5 @@
     <author>作者</author>
     <guid>https://www.mmfei.com/2026/12/%E8%A7%86%E9%A2%91%E5%8E%BB%E6%8E%89%E5%A3%B0%E9%9F%B3%E5%9C%A8%E7%BA%BFezgif/</guid>
     <description><![CDATA[手里有一段短视频，里面有不想保留的声音，想在网页上去掉声音、只留下画面再下载，就需要先把音轨去掉。这篇按本机实测，走通 Ezgif 的网页版「Mute v]]></description>
-</item><item>
-    <title>GIF 压缩在线：用网页工具把动图体积压小（实测）</title>
-    <link>https://www.mmfei.com/2026/12/gif%E5%8E%8B%E7%BC%A9%E5%9C%A8%E7%BA%BF%E5%85%8D%E8%B4%B9ezgif/</link>
-    <pubDate>Tue, 08 Dec 2026 09:56:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/12/gif%E5%8E%8B%E7%BC%A9%E5%9C%A8%E7%BA%BF%E5%85%8D%E8%B4%B9ezgif/</guid>
-    <description><![CDATA[手里已经有一份 GIF 动图，体积偏大，想在网页上压小再保存或发出去，而不是把视频做成动图，也不是压缩普通静态图，就需要专门压 GIF。这篇按本机实测]]></description>
 </item></channel>
 </rss>

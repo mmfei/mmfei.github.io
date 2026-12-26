@@ -11,7 +11,12 @@
 - [RSS 订阅](https://www.mmfei.com/index.xml): 站点 RSS Feed
 - [JSON Feed](https://www.mmfei.com/index.json): 结构化订阅
 
-## 文章索引（共 177 篇）
+## 文章索引（共 182 篇）
+- [AI 写辞职信怎么写：语气平和不撕破脸，附当面开场白（实测）](https://www.mmfei.com/2026/12/ai%E5%86%99%E8%BE%9E%E8%81%8C%E4%BF%A1%E6%80%8E%E4%B9%88%E5%86%99duckai/) — 2026-12-26 · 分类: AI · 标签: AI写辞职信, 辞职信怎么写, Duck.ai, AI实践, 免费工具
+- [AI 写年会主持词怎么写：给清流程，免登录出开场白和串词（实测）](https://www.mmfei.com/2026/12/ai%E5%86%99%E5%B9%B4%E4%BC%9A%E4%B8%BB%E6%8C%81%E8%AF%8D%E6%80%8E%E4%B9%88%E5%86%99duckai/) — 2026-12-26 · 分类: AI · 标签: AI写年会主持词, 年会串词, Duck.ai, AI实践, 免费工具
+- [OGG 转 MP3 最简单方法：用 CloudConvert 免费在线转换，不用装软件（实测）](https://www.mmfei.com/2026/12/ogg%E8%BD%ACmp3%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/) — 2026-12-26 · 分类: 办公效率 · 标签: OGG转MP3, 音频格式转换, CloudConvert, 在线工具, 免费工具
+- [GIF 裁剪怎么弄：用 Ezgif 免费在线裁掉多余边缘，动画不丢帧（实测）](https://www.mmfei.com/2026/12/gif%E8%A3%81%E5%89%AA%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFezgif/) — 2026-12-26 · 分类: 办公效率 · 标签: GIF裁剪, 动图裁剪, Ezgif, 在线工具, 免费工具
+- [PDF 怎么涂黑文字：用 PDF24 免费在线遮住隐私，涂完复制不出来（实测）](https://www.mmfei.com/2026/12/pdf%E6%B6%82%E9%BB%91%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/) — 2026-12-26 · 分类: 办公效率 · 标签: PDF涂黑, PDF遮盖文字, PDF24, 隐私保护, 免费工具
 - [AI 写英文自我介绍怎么写：给真实经历，免登录出 1 分钟面试口语稿（实测）](https://www.mmfei.com/2026/12/ai%E5%86%99%E8%8B%B1%E6%96%87%E8%87%AA%E6%88%91%E4%BB%8B%E7%BB%8D%E6%80%8E%E4%B9%88%E5%86%99duckai/) — 2026-12-25 · 分类: AI · 标签: AI写英文自我介绍, 英文面试, Duck.ai, AI实践, 免费工具
 - [AI 写活动策划方案怎么写：给足预算和限制，免登录出落地流程（实测）](https://www.mmfei.com/2026/12/ai%E5%86%99%E6%B4%BB%E5%8A%A8%E7%AD%96%E5%88%92%E6%96%B9%E6%A1%88%E6%80%8E%E4%B9%88%E5%86%99duckai/) — 2026-12-25 · 分类: AI · 标签: AI写活动策划方案, 活动策划, Duck.ai, AI实践, 免费工具
 - [GIF 怎么调整播放速度：用 Ezgif 免费在线加速或放慢动图（实测）](https://www.mmfei.com/2026/12/gif%E8%B0%83%E6%95%B4%E6%92%AD%E6%94%BE%E9%80%9F%E5%BA%A6%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFezgif/) — 2026-12-25 · 分类: 办公效率 · 标签: GIF调速, GIF加速, Ezgif, 在线工具, 免费工具
