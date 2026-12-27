@@ -11,7 +11,12 @@
 - [RSS 订阅](https://www.mmfei.com/index.xml): 站点 RSS Feed
 - [JSON Feed](https://www.mmfei.com/index.json): 结构化订阅
 
-## 文章索引（共 182 篇）
+## 文章索引（共 187 篇）
+- [AI 写感谢信怎么写：说出具体帮了什么，不写假大空套话（实测）](https://www.mmfei.com/2026/12/ai%E5%86%99%E6%84%9F%E8%B0%A2%E4%BF%A1%E6%80%8E%E4%B9%88%E5%86%99duckai/) — 2026-12-27 · 分类: AI · 标签: AI写感谢信, 感谢信怎么写, Duck.ai, AI实践, 免费工具
+- [AI 写请假条怎么写：病假事假礼貌说清，附工作群报备语（实测）](https://www.mmfei.com/2026/12/ai%E5%86%99%E8%AF%B7%E5%81%87%E6%9D%A1%E6%80%8E%E4%B9%88%E5%86%99duckai/) — 2026-12-27 · 分类: AI · 标签: AI写请假条, 请假条怎么写, Duck.ai, AI实践, 免费工具
+- [AAC 转 MP3 怎么弄：用 CloudConvert 免费在线转换，默认设置实测](https://www.mmfei.com/2026/12/aac%E8%BD%ACmp3%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/) — 2026-12-27 · 分类: 办公效率 · 标签: AAC转MP3, 音频格式转换, CloudConvert, 在线工具, 免费工具
+- [GIF 怎么倒放：用 Ezgif 免费在线反转播放顺序，帧数和时长不变（实测）](https://www.mmfei.com/2026/12/gif%E5%80%92%E6%94%BE%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFezgif/) — 2026-12-27 · 分类: 办公效率 · 标签: GIF倒放, 动图反转, Ezgif, 在线工具, 免费工具
+- [PDF 页面大小不统一怎么调成 A4：用 PDF24 免费在线统一尺寸（实测）](https://www.mmfei.com/2026/12/pdf%E8%B0%83%E6%95%B4%E9%A1%B5%E9%9D%A2%E5%A4%A7%E5%B0%8F%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFpdf24/) — 2026-12-27 · 分类: 办公效率 · 标签: PDF调整页面大小, PDF统一A4, PDF24, 办公技巧, 免费工具
 - [AI 写辞职信怎么写：语气平和不撕破脸，附当面开场白（实测）](https://www.mmfei.com/2026/12/ai%E5%86%99%E8%BE%9E%E8%81%8C%E4%BF%A1%E6%80%8E%E4%B9%88%E5%86%99duckai/) — 2026-12-26 · 分类: AI · 标签: AI写辞职信, 辞职信怎么写, Duck.ai, AI实践, 免费工具
 - [AI 写年会主持词怎么写：给清流程，免登录出开场白和串词（实测）](https://www.mmfei.com/2026/12/ai%E5%86%99%E5%B9%B4%E4%BC%9A%E4%B8%BB%E6%8C%81%E8%AF%8D%E6%80%8E%E4%B9%88%E5%86%99duckai/) — 2026-12-26 · 分类: AI · 标签: AI写年会主持词, 年会串词, Duck.ai, AI实践, 免费工具
 - [OGG 转 MP3 最简单方法：用 CloudConvert 免费在线转换，不用装软件（实测）](https://www.mmfei.com/2026/12/ogg%E8%BD%ACmp3%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/) — 2026-12-26 · 分类: 办公效率 · 标签: OGG转MP3, 音频格式转换, CloudConvert, 在线工具, 免费工具
