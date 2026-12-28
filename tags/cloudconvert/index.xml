@@ -4,7 +4,14 @@
         <link>https://www.mmfei.com/tags/cloudconvert/</link>
         <description>CloudConvert - 标签 - 木木飞</description>
         <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>wlfkongl@gmail.com (mmfei)</managingEditor>
-            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Sun, 27 Dec 2026 09:06:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/tags/cloudconvert/" rel="self" type="application/rss+xml" /><item>
+            <webMaster>wlfkongl@gmail.com (mmfei)</webMaster><lastBuildDate>Mon, 28 Dec 2026 09:04:00 &#43;0700</lastBuildDate><atom:link href="https://www.mmfei.com/tags/cloudconvert/" rel="self" type="application/rss+xml" /><item>
+    <title>WEBM 转 MP4 怎么转：用 CloudConvert 免费在线转换，保留音画（实测）</title>
+    <link>https://www.mmfei.com/2026/12/webm%E8%BD%ACmp4%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</link>
+    <pubDate>Mon, 28 Dec 2026 09:04:00 &#43;0700</pubDate>
+    <author>作者</author>
+    <guid>https://www.mmfei.com/2026/12/webm%E8%BD%ACmp4%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</guid>
+    <description><![CDATA[用 Chrome、Edge 录屏插件录下来的教学视频，或者从网页保存的短视频，后缀经常是 .webm。在电脑浏览器里能播，一旦发到微信、传到 iPhone 相册]]></description>
+</item><item>
     <title>AAC 转 MP3 怎么弄：用 CloudConvert 免费在线转换，默认设置实测</title>
     <link>https://www.mmfei.com/2026/12/aac%E8%BD%ACmp3%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</link>
     <pubDate>Sun, 27 Dec 2026 09:06:00 &#43;0700</pubDate>
@@ -67,12 +74,5 @@
     <author>作者</author>
     <guid>https://www.mmfei.com/2026/12/flac%E8%BD%ACmp3%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</guid>
     <description><![CDATA[很多无损音乐包或 CD 抓轨文件都是 .flac 格式。FLAC 属于无损压缩，音质完整，但一首歌动辄 30–50MB，插进老款车载 U 盘、普通 MP3 播放器或部分手机剪]]></description>
-</item><item>
-    <title>WAV 转 MP3 免费在线：用网页工具把 WAV 音频转成 MP3 并下载（实测）</title>
-    <link>https://www.mmfei.com/2026/12/wav%E8%BD%ACmp3%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</link>
-    <pubDate>Fri, 11 Dec 2026 09:17:00 &#43;0700</pubDate>
-    <author>作者</author>
-    <guid>https://www.mmfei.com/2026/12/wav%E8%BD%ACmp3%E5%85%8D%E8%B4%B9%E5%9C%A8%E7%BA%BFcloudconvert/</guid>
-    <description><![CDATA[手里有一份 WAV 音频，想转成更常见、体积更小的 MP3，又不想装软件，可以在网页上完成。这篇按本机实测，走通 CloudConvert 的「WAV to MP3」：不用注册，不用]]></description>
 </item></channel>
 </rss>
